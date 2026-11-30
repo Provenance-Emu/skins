@@ -1,0 +1,25 @@
+{
+  "author": "starvingartist",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.snes",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": null,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "deltastyles:559",
+  "groupOrder": 8,
+  "name": "SNES Pocket — snes-pocket-famicom-delta-ver2",
+  "downloadURL": "https://deltastyles.com/files/skins/559/snes-pocket-famicom-delta-ver2.deltaskin",
+  "systems": [
+    "snes"
+  ],
+  "source": "deltastyles.com",
+  "variantLabel": "snes-pocket-famicom-delta-ver2",
+  "id": "2bf177723d55357a"
+}
