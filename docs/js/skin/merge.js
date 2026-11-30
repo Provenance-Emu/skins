@@ -6,7 +6,12 @@ const layouts = tree => new Map(listLayouts(tree).map(({ path, layout }) => [JSO
 const normal = item => item?.asset?.normal;
 const bytes = (m, name) => name && m.files[findAsset(Object.keys(m.files), name)] || null;
 const sameBytes = (a, b) => a === b || !!(a && b && a.length === b.length && a.every((v, i) => v === b[i]));
-const artNames = item => [...Object.values(item?.asset || {}), item?.thumbstick?.name].filter(n => typeof n === "string" && n);
+const artNames = item => [
+  ...Object.values(item?.asset || {}),
+  ...Object.values(item?.assets || {}),
+  ...Object.values(item?.states || {}).map(state => state?.image),
+  item?.thumbstick?.name,
+].filter(n => typeof n === "string" && n);
 
 function equal(a, b) {
   if (a === b) return true;
@@ -141,6 +146,10 @@ export function mergeFamily(members, { mode, titles = [], itemArt = false } = {}
         rename(layout.assets);
         for (const item of layout.items || []) {
           rename(item?.asset);
+          rename(item?.assets);
+          for (const state of Object.values(item?.states || {})) {
+            if (typeof state?.image === "string") state.image = copy(state.image) || state.image;
+          }
           if (item?.thumbstick?.name) item.thumbstick.name = copy(item.thumbstick.name) || item.thumbstick.name;
         }
       }
