@@ -5049,10 +5049,10 @@
     "fff08115b43e9a72"
   ],
   "stats": {
-    "releases": 1729,
+    "releases": 1,
     "lines": 1,
     "files": 5028,
-    "variantsCompleted": 3300,
+    "variantsCompleted": 5028,
     "systems": 1,
     "dualScreen": 0,
     "firstAddedAt": "2026-04-02",
