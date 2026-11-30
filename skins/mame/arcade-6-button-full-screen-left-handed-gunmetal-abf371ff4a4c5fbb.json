@@ -16,8 +16,8 @@
   "fileSize": 1551407,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7436e2716a91f8e6",
+  "groupOrder": 3804,
   "id": "abf371ff4a4c5fbb",
   "name": "Arcade 6-Button Full Screen Left-Handed - Gunmetal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/abf371ff4a4c5fbb.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Gunmetal"
 }

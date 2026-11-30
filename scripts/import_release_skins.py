@@ -12,7 +12,7 @@ import os
 from pathlib import Path, PurePosixPath
 import re
 import tempfile
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 from zipfile import ZipFile
 
 import blocklist
@@ -23,7 +23,7 @@ from link_health import MAX_FULL_DOWNLOAD, classify_archive, load_skins, parse_i
 from process_submission import gh_api
 from repack_skins import MIRROR_BASE, upload
 from thumbnail_shards import REPO, list_release_assets
-from skin_schema import make_id, normalize_entry, slugify, system_from_gti, validate_entry
+from skin_schema import derive_variant_label, fit_variant_label, make_id, normalize_entry, slugify, system_from_gti, validate_entry
 from variants_sidecar import flush_imports, note_import
 
 MAX_EXPANDED = 512 * 1024 * 1024
@@ -104,6 +104,24 @@ def name_key(info):
     name = re.sub(r"\s+", " ", str(info.get("name") or "")).strip().casefold()
     gti = str(info.get("gameTypeIdentifier") or "")
     return (system_from_gti(gti) or gti, name) if name else None
+
+
+def group_plans(repo, plans, *, start_order=0):
+    groups = {}
+    for index, plan in enumerate(plans, start_order + 1):
+        entry = plan["entry"]
+        asset_name = Path(unquote(urlsplit(entry["originalURL"]).path)).name
+        group_name = re.sub(r"[._]+", " ", Path(asset_name).stem)
+        group_name = re.sub(r"\s*-?\s*Part\s+\d+$", "", group_name, flags=re.I).strip()
+        entry["groupId"] = make_id(repo, "release-group:" + group_name.casefold())
+        entry["groupOrder"] = index
+        groups.setdefault(entry["groupId"], []).append(entry)
+    for entries in groups.values():
+        base = os.path.commonprefix([entry["name"] for entry in entries]).rstrip(" -_")
+        for entry in entries:
+            entry["variantLabel"] = fit_variant_label(
+                derive_variant_label(entry["name"], base) or entry["name"]
+            )
 
 
 def plan_import(source, existing, assets, read, baseline_dir=None, stage_dir=None):
@@ -290,6 +308,9 @@ def run_source(source, existing, skins_dir, publish, tags=None, baseline_dir=Non
         if not plans:
             return
         if source.get("canonical"):
+            start_order = max((entry.get("groupOrder") or 0 for entry in existing
+                               if entry.get("source") == source["repo"]), default=0)
+            group_plans(source["repo"], plans, start_order=start_order)
             upload_creator_packs(plans, source["attribution"], token)
         else:
             upload([str(plan["skin"]["staged"]) for plan in plans])

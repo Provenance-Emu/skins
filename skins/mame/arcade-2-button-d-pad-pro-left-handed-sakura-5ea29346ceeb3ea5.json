@@ -16,8 +16,8 @@
   "fileSize": 1310251,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "9e0c4ad7823c6fed",
+  "groupOrder": 3427,
   "id": "5ea29346ceeb3ea5",
   "name": "Arcade 2-Button D-Pad Pro Left-Handed - Sakura",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/5ea29346ceeb3ea5.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1612120,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "5af07f4eb8d9ab70",
+  "groupOrder": 4036,
   "id": "9942de8ea675c288",
   "name": "Arcade iPad 2-Button Handheld D-Pad Left-Handed - Ultraviolet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/9942de8ea675c288.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Ultraviolet"
 }

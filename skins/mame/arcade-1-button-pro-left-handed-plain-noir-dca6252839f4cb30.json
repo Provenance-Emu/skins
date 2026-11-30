@@ -16,8 +16,8 @@
   "fileSize": 1006681,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "9cc1d77a0c8cae90",
+  "groupOrder": 3379,
   "id": "dca6252839f4cb30",
   "name": "Arcade 1-Button Pro Left-Handed - Plain Noir",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/dca6252839f4cb30.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
 }

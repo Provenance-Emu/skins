@@ -16,8 +16,8 @@
   "fileSize": 1491771,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c1519f7d624ff969",
+  "groupOrder": 4160,
   "id": "1f0705ab4a242764",
   "name": "Arcade iPad 3-Button Handheld D-Pad Left-Handed - Plain (No Glow)",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/1f0705ab4a242764.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.3.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.3.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Plain (No Glow)"
 }

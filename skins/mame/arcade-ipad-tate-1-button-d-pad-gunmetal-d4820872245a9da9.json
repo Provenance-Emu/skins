@@ -16,8 +16,8 @@
   "fileSize": 1336888,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "afc9b9afbf2595d1",
+  "groupOrder": 4640,
   "id": "d4820872245a9da9",
   "name": "Arcade iPad Tate 1-Button D-Pad - Gunmetal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/d4820872245a9da9.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.1.Button.D-Pad.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.1.Button.D-Pad.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
 }

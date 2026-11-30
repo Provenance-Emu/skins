@@ -16,8 +16,8 @@
   "fileSize": 1809609,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "1071dff2c95641f4",
+  "groupOrder": 4449,
   "id": "60294efbd1002689",
   "name": "Arcade iPad 5-Button Handheld Left-Handed - Rose Gold",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/60294efbd1002689.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.5.Button.Handheld.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.5.Button.Handheld.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
 }

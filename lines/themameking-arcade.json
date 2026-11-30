@@ -93,6 +93,14 @@
           "from": "name",
           "values": [
             {
+              "id": "4-button-tekken-rival-combo",
+              "label": "4-button Tekken-Rival Combo",
+              "tokens": [
+                "4-Button Tekken-Rival Combo"
+              ],
+              "order": 11
+            },
+            {
               "id": "twin-stick-balanced",
               "label": "Twin stick (balanced)",
               "tokens": [

@@ -16,8 +16,8 @@
   "fileSize": 1050572,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e8b9e879afed8449",
+  "groupOrder": 4403,
   "id": "88a4f3bd1994b51b",
   "name": "Arcade iPad 5-Button Full Screen Left-Handed - Plain Noir",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/88a4f3bd1994b51b.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.5.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.5.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
 }

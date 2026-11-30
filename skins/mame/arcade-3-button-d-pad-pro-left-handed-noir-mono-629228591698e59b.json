@@ -16,8 +16,8 @@
   "fileSize": 1120430,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "41fdab1cdfca30c6",
+  "groupOrder": 3509,
   "id": "629228591698e59b",
   "name": "Arcade 3-Button D-Pad Pro Left-Handed - Noir Mono",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/629228591698e59b.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/3-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/3-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
 }

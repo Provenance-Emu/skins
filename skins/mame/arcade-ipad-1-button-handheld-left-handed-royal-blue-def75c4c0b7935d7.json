@@ -16,8 +16,8 @@
   "fileSize": 1703757,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b82f287c43627cb6",
+  "groupOrder": 3922,
   "id": "def75c4c0b7935d7",
   "name": "Arcade iPad 1-Button Handheld Left-Handed - Royal Blue",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/def75c4c0b7935d7.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Handheld.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Handheld.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
 }

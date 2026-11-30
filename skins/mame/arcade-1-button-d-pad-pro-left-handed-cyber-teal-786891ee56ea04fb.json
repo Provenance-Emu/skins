@@ -16,8 +16,8 @@
   "fileSize": 1299070,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "59425170e0c2a3c6",
+  "groupOrder": 3328,
   "id": "786891ee56ea04fb",
   "name": "Arcade 1-Button D-Pad Pro Left-Handed - Cyber Teal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/786891ee56ea04fb.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
 }

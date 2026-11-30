@@ -16,8 +16,8 @@
   "fileSize": 1634565,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "cb510cc3cfb101b8",
+  "groupOrder": 4824,
   "id": "3921e3c309194d1c",
   "name": "Arcade iPad Tate 3-Button Left-Handed - Royal Blue",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/3921e3c309194d1c.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.3.Button.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.3.Button.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
 }

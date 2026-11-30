@@ -16,8 +16,8 @@
   "fileSize": 1896369,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "f9b393678f137fc1",
+  "groupOrder": 4322,
   "id": "a295aebfe5ae4f4d",
   "name": "Arcade iPad 4-Button Handheld Left-Handed - Ultraviolet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/a295aebfe5ae4f4d.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Handheld.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Handheld.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Ultraviolet"
 }

@@ -16,8 +16,8 @@
   "fileSize": 3543609,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b82f287c43627cb6",
+  "groupOrder": 3910,
   "id": "9b826ec5109e7f40",
   "name": "Arcade iPad 1-Button Handheld Left-Handed - Completely Rainbow",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/9b826ec5109e7f40.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Handheld.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Handheld.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Completely Rainbow"
 }

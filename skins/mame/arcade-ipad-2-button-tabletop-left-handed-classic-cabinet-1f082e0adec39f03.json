@@ -16,8 +16,8 @@
   "fileSize": 1471060,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "beaa65e0edce6e91",
+  "groupOrder": 4085,
   "id": "1f082e0adec39f03",
   "name": "Arcade iPad 2-Button Tabletop Left-Handed - Classic Cabinet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/1f082e0adec39f03.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Tabletop.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Tabletop.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
 }

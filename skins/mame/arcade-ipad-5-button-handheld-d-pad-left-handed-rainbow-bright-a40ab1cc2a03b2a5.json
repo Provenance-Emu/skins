@@ -16,8 +16,8 @@
   "fileSize": 1677774,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b8380a057adb80a1",
+  "groupOrder": 4426,
   "id": "a40ab1cc2a03b2a5",
   "name": "Arcade iPad 5-Button Handheld D-Pad Left-Handed - Rainbow Bright",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/a40ab1cc2a03b2a5.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rainbow Bright"
 }

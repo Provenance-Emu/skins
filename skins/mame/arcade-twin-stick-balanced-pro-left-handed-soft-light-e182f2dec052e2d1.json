@@ -16,8 +16,8 @@
   "fileSize": 1041709,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "d74e2f17d370e86d",
+  "groupOrder": 4980,
   "id": "e182f2dec052e2d1",
   "name": "Arcade Twin Stick Balanced Pro Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/e182f2dec052e2d1.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/Twin.Stick.Balanced.Pro.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/Twin.Stick.Balanced.Pro.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

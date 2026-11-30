@@ -16,8 +16,8 @@
   "fileSize": 1245101,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c7f4e619bc6a3b11",
+  "groupOrder": 4375,
   "id": "60d31719425fc169",
   "name": "Arcade iPad 5-Button Full Screen D-Pad Left-Handed - Emerald",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/60d31719425fc169.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Emerald"
 }

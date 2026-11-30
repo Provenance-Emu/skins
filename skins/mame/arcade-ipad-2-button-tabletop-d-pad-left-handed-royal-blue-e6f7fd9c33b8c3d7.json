@@ -16,8 +16,8 @@
   "fileSize": 1645656,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e50a7d7da27befcc",
+  "groupOrder": 4076,
   "id": "e6f7fd9c33b8c3d7",
   "name": "Arcade iPad 2-Button Tabletop D-Pad Left-Handed - Royal Blue",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/e6f7fd9c33b8c3d7.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
 }

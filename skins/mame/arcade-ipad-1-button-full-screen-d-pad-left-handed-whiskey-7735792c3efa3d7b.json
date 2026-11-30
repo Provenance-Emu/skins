@@ -16,8 +16,8 @@
   "fileSize": 1118208,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "ed7b31d5a772cf34",
+  "groupOrder": 3862,
   "id": "7735792c3efa3d7b",
   "name": "Arcade iPad 1-Button Full Screen D-Pad Left-Handed - Whiskey",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/7735792c3efa3d7b.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.1.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.1.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Whiskey"
 }

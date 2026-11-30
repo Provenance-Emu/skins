@@ -16,8 +16,8 @@
   "fileSize": 1801359,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7ed8930db0a10ed6",
+  "groupOrder": 4044,
   "id": "2f9d295353584be0",
   "name": "Arcade iPad 2-Button Handheld Left-Handed - Cyber Teal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/2f9d295353584be0.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Handheld.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Handheld.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
 }

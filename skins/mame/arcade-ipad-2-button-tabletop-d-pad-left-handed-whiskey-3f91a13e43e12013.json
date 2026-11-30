@@ -16,8 +16,8 @@
   "fileSize": 1631757,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e50a7d7da27befcc",
+  "groupOrder": 4082,
   "id": "3f91a13e43e12013",
   "name": "Arcade iPad 2-Button Tabletop D-Pad Left-Handed - Whiskey",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/3f91a13e43e12013.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Whiskey"
 }

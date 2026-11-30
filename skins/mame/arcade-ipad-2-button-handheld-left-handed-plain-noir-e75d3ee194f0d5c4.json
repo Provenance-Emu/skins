@@ -16,8 +16,8 @@
   "fileSize": 1385210,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7ed8930db0a10ed6",
+  "groupOrder": 4051,
   "id": "e75d3ee194f0d5c4",
   "name": "Arcade iPad 2-Button Handheld Left-Handed - Plain Noir",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/e75d3ee194f0d5c4.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Handheld.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Handheld.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
 }

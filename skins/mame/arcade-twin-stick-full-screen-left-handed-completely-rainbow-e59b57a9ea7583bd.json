@@ -16,8 +16,8 @@
   "fileSize": 2586188,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "48015b09b9230b2f",
+  "groupOrder": 4988,
   "id": "e59b57a9ea7583bd",
   "name": "Arcade Twin Stick Full Screen Left-Handed - Completely Rainbow",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/e59b57a9ea7583bd.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Completely Rainbow"
 }

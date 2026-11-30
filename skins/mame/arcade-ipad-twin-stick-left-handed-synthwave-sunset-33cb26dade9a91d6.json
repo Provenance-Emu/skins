@@ -16,8 +16,8 @@
   "fileSize": 1676830,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "f0c4aa4139778a76",
+  "groupOrder": 4937,
   "id": "33cb26dade9a91d6",
   "name": "Arcade iPad Twin Stick Left-Handed - Synthwave Sunset",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/33cb26dade9a91d6.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
 }

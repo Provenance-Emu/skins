@@ -16,8 +16,8 @@
   "fileSize": 1597300,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7436e2716a91f8e6",
+  "groupOrder": 3803,
   "id": "95d52b0ec26e4b3f",
   "name": "Arcade 6-Button Full Screen Left-Handed - Emerald",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/95d52b0ec26e4b3f.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Emerald"
 }

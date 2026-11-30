@@ -16,8 +16,8 @@
   "fileSize": 1640956,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c1519f7d624ff969",
+  "groupOrder": 4154,
   "id": "f7c5ff9ca5b8d8b9",
   "name": "Arcade iPad 3-Button Handheld D-Pad Left-Handed - Cyber Teal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/f7c5ff9ca5b8d8b9.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.3.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.3.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
 }

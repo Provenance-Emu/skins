@@ -16,8 +16,8 @@
   "fileSize": 1288841,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "08882be33c854a84",
+  "groupOrder": 3641,
   "id": "9ac1ae9496476fdf",
   "name": "Arcade 4-Button Classic Pro Left-Handed - Noir Mono",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/9ac1ae9496476fdf.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
 }

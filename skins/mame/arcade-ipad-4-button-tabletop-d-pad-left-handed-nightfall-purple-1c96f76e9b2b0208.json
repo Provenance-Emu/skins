@@ -16,8 +16,8 @@
   "fileSize": 1824655,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "f28a74c2514edcf3",
+  "groupOrder": 4334,
   "id": "1c96f76e9b2b0208",
   "name": "Arcade iPad 4-Button Tabletop D-Pad Left-Handed - Nightfall Purple",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/1c96f76e9b2b0208.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.4.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.4.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
 }

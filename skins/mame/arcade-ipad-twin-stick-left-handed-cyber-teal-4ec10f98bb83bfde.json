@@ -16,8 +16,8 @@
   "fileSize": 1692646,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "f0c4aa4139778a76",
+  "groupOrder": 4924,
   "id": "4ec10f98bb83bfde",
   "name": "Arcade iPad Twin Stick Left-Handed - Cyber Teal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/4ec10f98bb83bfde.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
 }

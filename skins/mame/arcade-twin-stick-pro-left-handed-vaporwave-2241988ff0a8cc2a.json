@@ -16,8 +16,8 @@
   "fileSize": 1272173,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "0178348e1300e15c",
+  "groupOrder": 5027,
   "id": "2241988ff0a8cc2a",
   "name": "Arcade Twin Stick Pro Left-Handed - Vaporwave",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/2241988ff0a8cc2a.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Vaporwave"
 }

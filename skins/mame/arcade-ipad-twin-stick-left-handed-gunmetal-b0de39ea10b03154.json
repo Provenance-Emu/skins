@@ -16,8 +16,8 @@
   "fileSize": 1644931,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "f0c4aa4139778a76",
+  "groupOrder": 4926,
   "id": "b0de39ea10b03154",
   "name": "Arcade iPad Twin Stick Left-Handed - Gunmetal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/b0de39ea10b03154.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
 }

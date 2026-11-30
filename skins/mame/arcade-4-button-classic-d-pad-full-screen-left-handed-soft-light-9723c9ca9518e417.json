@@ -16,8 +16,8 @@
   "fileSize": 1152197,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "33422d6ab55fcfdb",
+  "groupOrder": 3582,
   "id": "9723c9ca9518e417",
   "name": "Arcade 4-Button Classic D-Pad Full Screen Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/9723c9ca9518e417.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

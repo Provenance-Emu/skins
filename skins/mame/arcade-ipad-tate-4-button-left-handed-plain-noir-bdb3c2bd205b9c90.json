@@ -16,8 +16,8 @@
   "fileSize": 1274719,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "43f13079b8b22f40",
+  "groupOrder": 4887,
   "id": "bdb3c2bd205b9c90",
   "name": "Arcade iPad Tate 4-Button Left-Handed - Plain Noir",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/bdb3c2bd205b9c90.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.4.Button.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.4.Button.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
 }

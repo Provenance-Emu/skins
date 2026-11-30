@@ -16,8 +16,8 @@
   "fileSize": 1268119,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "d74e2f17d370e86d",
+  "groupOrder": 4977,
   "id": "d6a312e762f998e9",
   "name": "Arcade Twin Stick Balanced Pro Left-Handed - Rose Gold",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/d6a312e762f998e9.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/Twin.Stick.Balanced.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/Twin.Stick.Balanced.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
 }

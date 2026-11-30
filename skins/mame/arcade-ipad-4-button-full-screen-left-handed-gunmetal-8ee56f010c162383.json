@@ -16,8 +16,8 @@
   "fileSize": 1383167,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "a74cb021a62a8209",
+  "groupOrder": 4266,
   "id": "8ee56f010c162383",
   "name": "Arcade iPad 4-Button Full Screen Left-Handed - Gunmetal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/8ee56f010c162383.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
 }

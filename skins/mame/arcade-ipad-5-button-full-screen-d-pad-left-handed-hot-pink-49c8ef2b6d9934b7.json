@@ -16,8 +16,8 @@
   "fileSize": 1237516,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c7f4e619bc6a3b11",
+  "groupOrder": 4377,
   "id": "49c8ef2b6d9934b7",
   "name": "Arcade iPad 5-Button Full Screen D-Pad Left-Handed - Hot Pink",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/49c8ef2b6d9934b7.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Hot Pink"
 }

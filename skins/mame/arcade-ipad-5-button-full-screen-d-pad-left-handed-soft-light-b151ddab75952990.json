@@ -16,8 +16,8 @@
   "fileSize": 1024932,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c7f4e619bc6a3b11",
+  "groupOrder": 4386,
   "id": "b151ddab75952990",
   "name": "Arcade iPad 5-Button Full Screen D-Pad Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/b151ddab75952990.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

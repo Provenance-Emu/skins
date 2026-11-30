@@ -16,8 +16,8 @@
   "fileSize": 1370345,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "8102de00b00e16f5",
+  "groupOrder": 4833,
   "id": "1e9dc95959790fd4",
   "name": "Arcade iPad Tate 4-Button D-Pad - Classic Cabinet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/1e9dc95959790fd4.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.4.Button.D-Pad.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.4.Button.D-Pad.Zip.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
 }

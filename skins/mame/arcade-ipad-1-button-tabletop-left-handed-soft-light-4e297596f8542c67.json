@@ -16,8 +16,8 @@
   "fileSize": 1379432,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c509b5741ef255b5",
+  "groupOrder": 3968,
   "id": "4e297596f8542c67",
   "name": "Arcade iPad 1-Button Tabletop Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/4e297596f8542c67.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Tabletop.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Tabletop.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

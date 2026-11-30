@@ -16,8 +16,8 @@
   "fileSize": 1287358,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7b0b150468b04e11",
+  "groupOrder": 4141,
   "id": "c2b8ce4ebb6b25cd",
   "name": "Arcade iPad 3-Button Full Screen Left-Handed - Rose Gold",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/c2b8ce4ebb6b25cd.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1531556,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "08882be33c854a84",
+  "groupOrder": 3647,
   "id": "06728d6a6bce56e3",
   "name": "Arcade 4-Button Classic Pro Left-Handed - Sakura",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/06728d6a6bce56e3.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Sakura"
 }

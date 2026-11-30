@@ -16,8 +16,8 @@
   "fileSize": 1271495,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "662e4066b8c690c8",
+  "groupOrder": 3867,
   "id": "9b7f102c65731237",
   "name": "Arcade iPad 1-Button Full Screen Left-Handed - Crimson Classic",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/9b7f102c65731237.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Crimson Classic"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1351246,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "9a74a097eb6dd8ff",
+  "groupOrder": 3451,
   "id": "565ff7c3f91feb6a",
   "name": "Arcade 2-Button Full Screen Left-Handed - Synthwave Sunset",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/565ff7c3f91feb6a.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Synthwave Sunset"
 }

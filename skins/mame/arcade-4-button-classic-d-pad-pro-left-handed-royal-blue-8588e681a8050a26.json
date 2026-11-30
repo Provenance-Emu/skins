@@ -16,8 +16,8 @@
   "fileSize": 1468343,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "bfdaaf287e4129b6",
+  "groupOrder": 3602,
   "id": "8588e681a8050a26",
   "name": "Arcade 4-Button Classic D-Pad Pro Left-Handed - Royal Blue",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/8588e681a8050a26.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.D-Pad.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.D-Pad.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
 }

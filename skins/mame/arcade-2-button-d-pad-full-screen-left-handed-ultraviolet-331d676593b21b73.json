@@ -16,8 +16,8 @@
   "fileSize": 1245623,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b411e6d0207deac3",
+  "groupOrder": 3408,
   "id": "331d676593b21b73",
   "name": "Arcade 2-Button D-Pad Full Screen Left-Handed - Ultraviolet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/331d676593b21b73.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Ultraviolet"
 }

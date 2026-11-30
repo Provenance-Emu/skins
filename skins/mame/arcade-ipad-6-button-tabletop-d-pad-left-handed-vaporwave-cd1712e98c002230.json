@@ -16,8 +16,8 @@
   "fileSize": 1975610,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "289cc77c5c22f6d1",
+  "groupOrder": 4609,
   "id": "cd1712e98c002230",
   "name": "Arcade iPad 6-Button Tabletop D-Pad Left-Handed - Vaporwave",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/cd1712e98c002230.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Vaporwave"
 }

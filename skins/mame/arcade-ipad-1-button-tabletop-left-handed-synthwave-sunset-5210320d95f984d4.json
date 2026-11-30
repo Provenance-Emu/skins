@@ -16,8 +16,8 @@
   "fileSize": 1752712,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c509b5741ef255b5",
+  "groupOrder": 3969,
   "id": "5210320d95f984d4",
   "name": "Arcade iPad 1-Button Tabletop Left-Handed - Synthwave Sunset",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/5210320d95f984d4.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Tabletop.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Tabletop.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
 }

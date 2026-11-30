@@ -16,8 +16,8 @@
   "fileSize": 1272470,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "d74e2f17d370e86d",
+  "groupOrder": 4971,
   "id": "f5b4a0acb8b3e563",
   "name": "Arcade Twin Stick Balanced Pro Left-Handed - Hot Pink",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/f5b4a0acb8b3e563.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/Twin.Stick.Balanced.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/Twin.Stick.Balanced.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Hot Pink"
 }

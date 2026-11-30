@@ -16,8 +16,8 @@
   "fileSize": 1789965,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7f7a6ba9d2c7d48f",
+  "groupOrder": 4231,
   "id": "f434b5ae01b7f86e",
   "name": "Arcade iPad 3-Button Tabletop Left-Handed - Sakura",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/f434b5ae01b7f86e.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Tabletop.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Tabletop.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
 }

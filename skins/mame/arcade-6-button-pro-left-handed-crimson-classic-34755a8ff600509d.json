@@ -16,8 +16,8 @@
   "fileSize": 1648655,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e09d2ea1b6211051",
+  "groupOrder": 3823,
   "id": "34755a8ff600509d",
   "name": "Arcade 6-Button Pro Left-Handed - Crimson Classic",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/34755a8ff600509d.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Crimson Classic"
 }

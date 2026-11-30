@@ -16,8 +16,8 @@
   "fileSize": 1085070,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "cee891ff7cb38292",
+  "groupOrder": 4237,
   "id": "ec16e92816be46a9",
   "name": "Arcade iPad 4-Button Full Screen D-Pad Left-Handed - Blackout",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/ec16e92816be46a9.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.4.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.4.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Blackout"
 }

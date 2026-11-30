@@ -16,8 +16,8 @@
   "fileSize": 1701428,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "43f13079b8b22f40",
+  "groupOrder": 4894,
   "id": "a870829615f1edb3",
   "name": "Arcade iPad Tate 4-Button Left-Handed - Ultraviolet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/a870829615f1edb3.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.4.Button.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.4.Button.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Ultraviolet"
 }

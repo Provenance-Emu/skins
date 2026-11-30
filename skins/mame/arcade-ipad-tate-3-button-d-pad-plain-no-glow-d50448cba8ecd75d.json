@@ -16,8 +16,8 @@
   "fileSize": 1337372,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "4baa3fc64e50de3c",
+  "groupOrder": 4798,
   "id": "d50448cba8ecd75d",
   "name": "Arcade iPad Tate 3-Button D-Pad - Plain (No Glow)",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/d50448cba8ecd75d.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.3.Button.D-Pad.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.3.Button.D-Pad.Zip.-.Part.1.zip",
+  "variantLabel": "Plain (No Glow)"
 }

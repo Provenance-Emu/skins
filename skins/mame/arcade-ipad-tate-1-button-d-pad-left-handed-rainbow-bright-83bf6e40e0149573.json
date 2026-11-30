@@ -16,8 +16,8 @@
   "fileSize": 1360251,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "edd419cdbe01329c",
+  "groupOrder": 4655,
   "id": "83bf6e40e0149573",
   "name": "Arcade iPad Tate 1-Button D-Pad Left-Handed - Rainbow Bright",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/83bf6e40e0149573.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.1.Button.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.1.Button.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rainbow Bright"
 }

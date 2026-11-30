@@ -16,8 +16,8 @@
   "fileSize": 1319115,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "2aef982094776b49",
+  "groupOrder": 3466,
   "id": "216b2554b216d100",
   "name": "Arcade 2-Button Pro Left-Handed - Plain (No Glow)",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/216b2554b216d100.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Plain (No Glow)"
 }

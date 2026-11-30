@@ -16,8 +16,8 @@
   "fileSize": 1396537,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "8dd0e8ff9a7fe776",
+  "groupOrder": 4735,
   "id": "37b9f4935edbce35",
   "name": "Arcade iPad Tate 2-Button D-Pad - Rose Gold",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/37b9f4935edbce35.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.2.Button.D-Pad.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.2.Button.D-Pad.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
 }

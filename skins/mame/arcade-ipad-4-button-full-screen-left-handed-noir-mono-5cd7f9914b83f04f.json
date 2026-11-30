@@ -16,8 +16,8 @@
   "fileSize": 1158378,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "a74cb021a62a8209",
+  "groupOrder": 4269,
   "id": "5cd7f9914b83f04f",
   "name": "Arcade iPad 4-Button Full Screen Left-Handed - Noir Mono",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/5cd7f9914b83f04f.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
 }

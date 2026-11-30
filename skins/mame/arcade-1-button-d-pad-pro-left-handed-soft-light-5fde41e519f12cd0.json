@@ -16,8 +16,8 @@
   "fileSize": 1009541,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "59425170e0c2a3c6",
+  "groupOrder": 3340,
   "id": "5fde41e519f12cd0",
   "name": "Arcade 1-Button D-Pad Pro Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/5fde41e519f12cd0.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

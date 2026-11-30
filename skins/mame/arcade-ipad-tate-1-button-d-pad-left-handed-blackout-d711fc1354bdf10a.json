@@ -16,8 +16,8 @@
   "fileSize": 1129772,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "edd419cdbe01329c",
+  "groupOrder": 4642,
   "id": "d711fc1354bdf10a",
   "name": "Arcade iPad Tate 1-Button D-Pad Left-Handed - Blackout",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/d711fc1354bdf10a.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.1.Button.D-Pad.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.1.Button.D-Pad.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Blackout"
 }

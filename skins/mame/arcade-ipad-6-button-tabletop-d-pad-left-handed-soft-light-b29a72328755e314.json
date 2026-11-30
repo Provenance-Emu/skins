@@ -16,8 +16,8 @@
   "fileSize": 1584112,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "289cc77c5c22f6d1",
+  "groupOrder": 4606,
   "id": "b29a72328755e314",
   "name": "Arcade iPad 6-Button Tabletop D-Pad Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/b29a72328755e314.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

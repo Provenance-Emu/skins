@@ -16,8 +16,8 @@
   "fileSize": 1474679,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "f3e10eafeb95ec5d",
+  "groupOrder": 3773,
   "id": "7405b67bf93c57a6",
   "name": "Arcade 6-Button D-Pad Full Screen Left-Handed - Vaporwave",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/7405b67bf93c57a6.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Vaporwave"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1622641,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e09d2ea1b6211051",
+  "groupOrder": 3839,
   "id": "6509f86c41274846",
   "name": "Arcade 6-Button Pro Left-Handed - Vaporwave",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/6509f86c41274846.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Vaporwave"
 }

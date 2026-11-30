@@ -16,8 +16,8 @@
   "fileSize": 1332032,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "9a74a097eb6dd8ff",
+  "groupOrder": 3441,
   "id": "c2ee98c747788b08",
   "name": "Arcade 2-Button Full Screen Left-Handed - Hot Pink",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/c2ee98c747788b08.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Hot Pink"
 }

@@ -11,22 +11,21 @@ import hashlib
 import json
 import os
 from pathlib import Path
-import re
 import subprocess
 import threading
 import time
-from urllib.parse import unquote, urlsplit
+from urllib.parse import urlsplit
 from zipfile import ZipFile
 
 import blocklist
 from creator_policy import author_slug
 from generate_thumbnails import upload_release_asset, delete_cached_asset
-from import_release_skins import MAX_FULL_DOWNLOAD, name_key, plan_import, release_assets, unpack_skins
+from import_release_skins import MAX_FULL_DOWNLOAD, group_plans, name_key, plan_import, release_assets, unpack_skins
 from link_health import classify_archive, load_skins
 import polite_http
 from repack_skins import MIRROR_BASE
 from thumbnail_shards import list_release_assets, http_get_json
-from skin_schema import derive_variant_label, fit_variant_label, make_id, slugify, validate_entry
+from skin_schema import slugify, validate_entry
 from variants_sidecar import flush_imports, note_import
 
 
@@ -81,24 +80,6 @@ def reconcile(source, existing, plans, evidence=None):
     retired = [{**entry, "_replacement_id": replacements.get(entry["id"])}
                for entry in old if entry["id"] not in retained]
     return old, retained, retired
-
-
-def group_plans(repo, plans):
-    groups = {}
-    for index, plan in enumerate(plans, 1):
-        entry = plan["entry"]
-        asset_name = Path(unquote(urlsplit(entry["originalURL"]).path)).name
-        group_name = re.sub(r"[._]+", " ", Path(asset_name).stem)
-        group_name = re.sub(r"\s*-?\s*Part\s+\d+$", "", group_name, flags=re.I).strip()
-        entry["groupId"] = make_id(repo, "release-group:" + group_name.casefold())
-        entry["groupOrder"] = index
-        groups.setdefault(entry["groupId"], []).append(entry)
-    for entries in groups.values():
-        base = os.path.commonprefix([entry["name"] for entry in entries]).rstrip(" -_")
-        for entry in entries:
-            entry["variantLabel"] = fit_variant_label(
-                derive_variant_label(entry["name"], base) or entry["name"]
-            )
 
 
 def duplicate_evidence(source, existing, plans, read):

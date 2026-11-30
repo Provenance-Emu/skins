@@ -16,8 +16,8 @@
   "fileSize": 1394820,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "afc9b9afbf2595d1",
+  "groupOrder": 4638,
   "id": "f2ca8db2c09c48ac",
   "name": "Arcade iPad Tate 1-Button D-Pad - Cyber Teal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/f2ca8db2c09c48ac.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.1.Button.D-Pad.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.1.Button.D-Pad.Zip.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
 }

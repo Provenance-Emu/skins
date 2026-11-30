@@ -16,8 +16,8 @@
   "fileSize": 1886400,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "ec34eb87e48a3476",
+  "groupOrder": 4583,
   "id": "6200b16d21da1ee8",
   "name": "Arcade iPad 6-Button Handheld Left-Handed - Sakura",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/6200b16d21da1ee8.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.6.Button.Handheld.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.6.Button.Handheld.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
 }

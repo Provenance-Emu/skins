@@ -16,8 +16,8 @@
   "fileSize": 1153380,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "0a5050e8ebd2f272",
+  "groupOrder": 4913,
   "id": "ca5ff93ae3fc584d",
   "name": "Arcade iPad Twin Stick Full Screen Left-Handed - Sakura",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/ca5ff93ae3fc584d.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
 }

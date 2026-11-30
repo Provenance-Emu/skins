@@ -16,8 +16,8 @@
   "fileSize": 1297125,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "cb510cc3cfb101b8",
+  "groupOrder": 4826,
   "id": "6a06dd05aec6077a",
   "name": "Arcade iPad Tate 3-Button Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/6a06dd05aec6077a.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.3.Button.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.3.Button.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1214126,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "9cc1d77a0c8cae90",
+  "groupOrder": 3368,
   "id": "ca8bdb513f95e405",
   "name": "Arcade 1-Button Pro Left-Handed - Blood & Bone",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/ca8bdb513f95e405.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Blood & Bone"
 }
