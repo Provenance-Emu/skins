@@ -1,0 +1,48 @@
+{
+  "slug": "darknessblend",
+  "displayName": "Darknessblend",
+  "aliases": [
+    "Darknessblend"
+  ],
+  "claimed": false,
+  "avatarURL": null,
+  "skinIds": [
+    "0a0dff9e4f8dde73",
+    "2253a34547a69a28",
+    "2f36d6f75095266b",
+    "762210c05ee01072",
+    "77e45c3c2c18a44e",
+    "b606b4c213e89c36",
+    "c76529ad40b6edb9",
+    "d6fe70949afa0c42",
+    "d80cdc4999784ba9"
+  ],
+  "stats": {
+    "releases": 9,
+    "lines": 0,
+    "files": 9,
+    "variantsCompleted": 0,
+    "systems": 4,
+    "dualScreen": 3,
+    "firstAddedAt": "2026-04-02",
+    "lastAddedAt": "2026-04-02",
+    "reachTier": 0
+  },
+  "badges": [
+    {
+      "id": "creator.first-release",
+      "title": "First release",
+      "description": "Published a skin on EmuSkins.",
+      "symbol": "sparkles",
+      "earnedAt": "2026-11-30"
+    },
+    {
+      "id": "creator.systems.3",
+      "title": "Three systems",
+      "description": "Working skins for three different systems.",
+      "symbol": "square.grid.3x3",
+      "tier": 1,
+      "earnedAt": "2026-11-30"
+    }
+  ]
+}

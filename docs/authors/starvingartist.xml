@@ -6,6 +6,30 @@
     <description>Latest controller skins by starvingartist</description>
     <atom:link href="https://emuskins.com/authors/starvingartist.xml" rel="self" type="application/rss+xml"/>
     <item>
+        <title>SNES Pocket — snes-pocket-famicom-delta-ver2</title>
+        <link>https://emuskins.com/s/2bf177723d55357a.html</link>
+        <description>Author: starvingartist | Systems: snes</description>
+        <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/2bf177723d55357a.html</guid>
+
+    </item>
+    <item>
+        <title>SNES Pocket — snes-pocket-joycon-delta-ver2</title>
+        <link>https://emuskins.com/s/e36ea2360b445a29.html</link>
+        <description>Author: starvingartist | Systems: snes</description>
+        <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/e36ea2360b445a29.html</guid>
+
+    </item>
+    <item>
+        <title>SNES Pocket — snes-pocket-joystick-delta-ver2</title>
+        <link>https://emuskins.com/s/ef44d58f6d58e670.html</link>
+        <description>Author: starvingartist | Systems: snes</description>
+        <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/ef44d58f6d58e670.html</guid>
+
+    </item>
+    <item>
         <title>Atomic Advance — aa-atomicpurple</title>
         <link>https://emuskins.com/s/7d0d2f9fdebf3530.html</link>
         <description>Author: starvingartist | Systems: gba</description>
@@ -140,30 +164,6 @@
         <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/497bdb4cf563d3b7.html</guid>
         <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/497bdb4cf563d3b7.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>ClearDoom by NostromoCrew01</title>
-        <link>https://emuskins.com/s/2c4a828741b3ac3f.html</link>
-        <description>Author: starvingartist | Systems: dos</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/2c4a828741b3ac3f.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/2c4a828741b3ac3f.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>GameCube Pocket</title>
-        <link>https://emuskins.com/s/ea60f2003d82ac9e.html</link>
-        <description>Author: starvingartist | Systems: gamecube</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/ea60f2003d82ac9e.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/ea60f2003d82ac9e.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>GameCube Pocket — gamecubepocket-overlay</title>
-        <link>https://emuskins.com/s/cdc130811aeec332.html</link>
-        <description>Author: starvingartist | Systems: gamecube</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/cdc130811aeec332.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/cdc130811aeec332.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

@@ -8,18 +8,19 @@
   "avatarURL": null,
   "skinIds": [
     "39d1fc8b25c96da7",
+    "59fa051551c1c4d5",
     "877e8211163c307f",
     "948f25ee63df0fb8",
     "e3b376069b72b31a",
     "f8c974a744fc951a"
   ],
   "stats": {
-    "releases": 4,
+    "releases": 5,
     "lines": 0,
-    "files": 5,
+    "files": 6,
     "variantsCompleted": 2,
-    "systems": 3,
-    "dualScreen": 3,
+    "systems": 4,
+    "dualScreen": 4,
     "firstAddedAt": "2026-04-02",
     "lastAddedAt": "2026-04-02",
     "reachTier": 0
