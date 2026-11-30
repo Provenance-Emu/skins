@@ -90,8 +90,9 @@ def test_cases_exercise_every_verdict():
 # ---------------------------------------------------------------------------
 
 def test_pure_modules_have_no_browser_or_network_code():
-    pure = [SKIN_JS / n for n in ("info.js", "validate.js", "zip.js", "retroarch-convert.js")]
-    pure += [p for p in EDITOR_JS.glob("*.js") if p.name not in ("surface.js", "draft.js")]  # surface: DOM; draft: IndexedDB
+    pure = [SKIN_JS / n for n in ("info.js", "validate.js", "zip.js", "retroarch-convert.js", "merge.js")]
+    browser_modules = {"surface.js", "draft.js", "merge.js", "toggle.js"}  # DOM or IndexedDB adapters
+    pure += [p for p in EDITOR_JS.glob("*.js") if p.name not in browser_modules]
     for path in pure:
         name = path.name
         src = path.read_text(encoding="utf-8")

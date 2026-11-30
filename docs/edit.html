@@ -80,6 +80,27 @@
     </div>
   </div>
 
+  <!-- SkinKit#77: families can be opened before loading a single skin. -->
+  <details class="card-form" id="ed-merge-slot">
+    <summary>Merge a skin family</summary>
+    <fieldset id="merge-source">
+      <label>Catalog family <select id="merge-family"><option value="">Choose a family</option></select></label>
+      <label class="ra-drop" id="merge-drop">Drop or choose two or more skin files
+        <input id="merge-files" type="file" multiple accept=".deltaskin,.manicskin,.zip">
+      </label>
+    </fieldset>
+    <p id="merge-status" role="status"></p>
+    <div id="merge-downloads"></div>
+    <div id="merge-options" hidden>
+      <label>Base skin <select id="merge-base"></select></label>
+      <label><input type="checkbox" id="merge-item-art"> Allow themes to replace button artwork</label>
+      <p id="merge-verdict"></p>
+      <label>Merge as <select id="merge-mode"></select></label>
+      <div id="merge-settings"></div>
+      <button type="button" class="btn btn-primary" id="merge-open">Open merged skin in editor</button>
+    </div>
+  </details>
+
   <!-- Step 2: the editor -->
   <div id="ed-workspace" hidden>
     <div class="alert alert-info" id="ed-readonly">This is a read-only view on iPhone: the canvas and the panels do not fit together. Open the page on a desktop or an iPad to edit. To adjust a button on your phone, use Edit controls in the app.</div>
@@ -134,9 +155,7 @@
           <div id="ed-p-check"></div>
           <div class="ed-actions"><button class="btn btn-outline btn-sm" id="ed-download-anyway" hidden>Download anyway</button></div>
         </details>
-        <!-- HOOK for the merge tool (SkinKit#77): a "Merge" mode mounts its UI here and hands its result to
-             window.emuskinsEditor.openSkin({ info, files, label }) (see docs/js/edit-page.js). -->
-        <div id="ed-merge-slot" hidden></div>
+
       </aside>
     </div>
   </div>

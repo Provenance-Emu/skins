@@ -152,9 +152,14 @@ def _item_art(item) -> list[str]:
     """File names an item draws itself: Manic's per-item `asset`, a thumbstick image."""
     names = []
     if isinstance(item, dict):
-        asset = item.get("asset")
-        if isinstance(asset, dict):
-            names += [v for _, v in sorted(asset.items()) if isinstance(v, str) and v]
+        for field in ("asset", "assets"):
+            asset = item.get(field)
+            if isinstance(asset, dict):
+                names += [v for _, v in sorted(asset.items()) if isinstance(v, str) and v]
+        states = item.get("states")
+        if isinstance(states, dict):
+            names += [state["image"] for state in states.values() if isinstance(state, dict)
+                      and isinstance(state.get("image"), str) and state["image"]]
         stick = item.get("thumbstick")
         if isinstance(stick, dict) and isinstance(stick.get("name"), str) and stick["name"]:
             names.append(stick["name"])
@@ -384,10 +389,17 @@ def merge_family(members: list[Member], item_art_themes: bool = False) -> Merge:
             for item in layout.get("items") or []:
                 if not isinstance(item, dict):
                     continue
-                if isinstance(item.get("asset"), dict):
-                    for key, name in list(item["asset"].items()):
-                        if isinstance(name, str) and name:
-                            item["asset"][key] = out.add(alt_member, name, ALT_PREFIX) or name
+                for field in ("asset", "assets"):
+                    if isinstance(item.get(field), dict):
+                        for key, name in list(item[field].items()):
+                            if isinstance(name, str) and name:
+                                item[field][key] = out.add(alt_member, name, ALT_PREFIX) or name
+                states = item.get("states")
+                if isinstance(states, dict):
+                    for state in states.values():
+                        image = state.get("image") if isinstance(state, dict) else None
+                        if isinstance(image, str) and image:
+                            state["image"] = out.add(alt_member, image, ALT_PREFIX) or image
                 stick = item.get("thumbstick")
                 if isinstance(stick, dict) and isinstance(stick.get("name"), str) and stick["name"]:
                     stick["name"] = out.add(alt_member, stick["name"], ALT_PREFIX) or stick["name"]

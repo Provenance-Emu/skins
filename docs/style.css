@@ -1389,6 +1389,12 @@ button.creator-badge:hover, button.creator-badge:focus-visible { border-color: v
 .ed-guide-x { width: 1px; }
 .ed-guide-y { height: 1px; }
 .ed-input-wrap { margin-top: 16px; }
+#ed-merge-slot > summary { cursor: pointer; font-weight: 600; }
+#merge-source { border: 0; padding: 0; min-width: 0; }
+#ed-merge-slot label { display: block; margin: 12px 0; }
+#ed-merge-slot select, #merge-settings input:not([type="checkbox"]) { display: block; max-width: 100%; }
+#merge-settings canvas { display: block; margin: 6px 0 12px; }
+#merge-status, #merge-verdict { margin: 10px 0; }
 .ed-input-wrap h3 { font-size: 14px; margin-bottom: 2px; }
 .ed-stage-input { margin: 8px 0 0; background: #111; border: 1px solid var(--border-subtle); }
 .ed-keys { margin-top: 12px; }
