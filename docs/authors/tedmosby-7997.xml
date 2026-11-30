@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>tedmosby#7997 | EmuSkins</title>
+    <link>https://emuskins.com/authors/tedmosby-7997.html</link>
+    <description>Latest controller skins by tedmosby#7997</description>
+    <atom:link href="https://emuskins.com/authors/tedmosby-7997.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Dark Classic NDS</title>
+        <link>https://emuskins.com/s/9c39878952c7d1a2.html</link>
+        <description>Author: tedmosby#7997 | Systems: nds</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/9c39878952c7d1a2.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/9c39878952c7d1a2.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

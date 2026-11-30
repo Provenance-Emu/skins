@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hazykey | EmuSkins</title>
+    <link>https://emuskins.com/authors/hazykey.html</link>
+    <description>Latest controller skins by Hazykey</description>
+    <atom:link href="https://emuskins.com/authors/hazykey.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Sega Genesis Pocket Taco Minimal</title>
+        <link>https://emuskins.com/s/c5f09bc7fd1b23c1.html</link>
+        <description>Author: Hazykey | Systems: genesis</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/c5f09bc7fd1b23c1.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/c5f09bc7fd1b23c1.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>PS1 Pocket Taco Minimal</title>
+        <link>https://emuskins.com/s/4f7d2de6300f6abf.html</link>
+        <description>Author: Hazykey | Systems: psx</description>
+        <pubDate>Tue, 17 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/4f7d2de6300f6abf.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/4f7d2de6300f6abf.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

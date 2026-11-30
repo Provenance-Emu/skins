@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>pr0killerQ | EmuSkins</title>
+    <link>https://emuskins.com/authors/pr0killerq.html</link>
+    <description>Latest controller skins by pr0killerQ</description>
+    <atom:link href="https://emuskins.com/authors/pr0killerq.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Genshin Furina GBA Portrait Skin</title>
+        <link>https://emuskins.com/s/be03cd29f1be172c.html</link>
+        <description>Author: pr0killerQ | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/be03cd29f1be172c.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/be03cd29f1be172c.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

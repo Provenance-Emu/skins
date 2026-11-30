@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Stragest | EmuSkins</title>
+    <link>https://emuskins.com/authors/stragest.html</link>
+    <description>Latest controller skins by Stragest</description>
+    <atom:link href="https://emuskins.com/authors/stragest.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Blue Steel NDS for iPad</title>
+        <link>https://emuskins.com/s/f10a4b93e967c03b.html</link>
+        <description>Author: Stragest | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f10a4b93e967c03b.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f10a4b93e967c03b.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

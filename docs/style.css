@@ -446,6 +446,9 @@ nav {
 }
 
 /* ── Skin Grid ── */
+#follow-shelf { max-width: 1200px; margin: 20px auto; padding: 0 24px; }
+#follow-skins { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 8px 20px; list-style: none; padding: 0; }
+#follow-shelf .btn { margin-bottom: 4px; }
 .grid-wrap { max-width: 1200px; margin: 20px auto; padding: 0 24px 48px; }
 .skin-grid {
   display: grid;

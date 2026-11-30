@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>MalikChildish | EmuSkins</title>
+    <link>https://emuskins.com/authors/malikchildish.html</link>
+    <description>Latest controller skins by MalikChildish</description>
+    <atom:link href="https://emuskins.com/authors/malikchildish.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Childish Landscape With Fast Forward</title>
+        <link>https://emuskins.com/s/f0de7089624c40f5.html</link>
+        <description>Author: MalikChildish | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f0de7089624c40f5.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f0de7089624c40f5.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Childish Portrait With Fast Forward</title>
+        <link>https://emuskins.com/s/98c3d5c7fd6c5d98.html</link>
+        <description>Author: MalikChildish | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/98c3d5c7fd6c5d98.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/98c3d5c7fd6c5d98.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

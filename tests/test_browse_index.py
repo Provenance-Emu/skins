@@ -63,6 +63,12 @@ class TestBrowseIndexEntry:
         entry = browse_index_entry({**FULL_SKIN, "variantLabel": "Dark"})
         assert entry["variantLabel"] == "Dark"
 
+    def test_follow_shelf_has_canonical_creator_and_effective_date(self):
+        skin = {**FULL_SKIN, "creator": "canonical", "addedAt": "2026-11-01", "lastUpdated": "2026-11-02"}
+        entry = browse_index_entry(skin)
+        for field in ("creator", "addedAt", "lastUpdated"):
+            assert entry[field] == skin[field]
+
     def test_key_order_is_stable(self):
         keys = list(browse_index_entry(FULL_SKIN))
         assert keys[:3] == ["id", "name", "author"]

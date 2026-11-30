@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JanZa | EmuSkins</title>
+    <link>https://emuskins.com/authors/janza.html</link>
+    <description>Latest controller skins by JanZa</description>
+    <atom:link href="https://emuskins.com/authors/janza.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>3DS Controller</title>
+        <link>https://emuskins.com/s/f68e4aabb347bd7c.html</link>
+        <description>Author: JanZa | Systems: threeDS</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f68e4aabb347bd7c.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f68e4aabb347bd7c.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>DS Controller</title>
+        <link>https://emuskins.com/s/dd6011e4bbd2070c.html</link>
+        <description>Author: JanZa | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/dd6011e4bbd2070c.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/dd6011e4bbd2070c.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>GB Controller</title>
+        <link>https://emuskins.com/s/b887877b1c0001be.html</link>
+        <description>Author: JanZa | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b887877b1c0001be.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/b887877b1c0001be.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>M-Gage Nintendo 3DS Gamepad</title>
+        <link>https://emuskins.com/s/a845e913cad0c960.html</link>
+        <description>Author: JanZa | Systems: threeDS</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/a845e913cad0c960.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/a845e913cad0c960.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>PSP Controller</title>
+        <link>https://emuskins.com/s/e94eb4d8bcb28a10.html</link>
+        <description>Author: JanZa | Systems: psp</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/e94eb4d8bcb28a10.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/e94eb4d8bcb28a10.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>PSP Dark Controller SCE (Skin Competition Edition)</title>
+        <link>https://emuskins.com/s/ec9b4b46acfaaaff.html</link>
+        <description>Author: JanZa | Systems: psp</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/ec9b4b46acfaaaff.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/ec9b4b46acfaaaff.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>PSP Dark Touchscreen SCE (Skin Competition Edition)</title>
+        <link>https://emuskins.com/s/2540c8ee10e3e19a.html</link>
+        <description>Author: JanZa | Systems: psp</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/2540c8ee10e3e19a.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/2540c8ee10e3e19a.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>M-Gage Playstation Gamepad</title>
+        <link>https://emuskins.com/s/9ccd566cd5efc318.html</link>
+        <description>Author: JanZa | Systems: psx</description>
+        <pubDate>Tue, 17 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/9ccd566cd5efc318.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/9ccd566cd5efc318.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>PS1 Controller</title>
+        <link>https://emuskins.com/s/c2450d3da0ca1208.html</link>
+        <description>Author: JanZa | Systems: psx</description>
+        <pubDate>Tue, 17 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/c2450d3da0ca1208.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/c2450d3da0ca1208.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>M-Gage Dreamcast Gamepad</title>
+        <link>https://emuskins.com/s/cc0d4148aecb1099.html</link>
+        <description>Author: JanZa | Systems: dreamcast | Tags: landscape, for-controllers, quick-save-load</description>
+        <pubDate>Mon, 29 Sep 2025 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/cc0d4148aecb1099.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/cc0d4148aecb1099.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>PS1 Dark Controller SCE</title>
+        <link>https://emuskins.com/s/53319a03417cd681.html</link>
+        <description>Author: JanZa | Systems: psx | Tags: dark, controller-only, minimalist, edge-to-edge</description>
+        <pubDate>Mon, 25 Aug 2025 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/53319a03417cd681.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/53319a03417cd681.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

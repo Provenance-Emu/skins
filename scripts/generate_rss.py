@@ -6,7 +6,7 @@ import os
 import sys
 from datetime import datetime, timezone
 from email.utils import format_datetime
-from xml.sax.saxutils import escape
+from xml.sax.saxutils import escape, quoteattr
 
 sys.path.insert(0, os.path.dirname(__file__))
 from added_dates import effective_date, sort_recent  # noqa: E402
@@ -89,14 +89,17 @@ def feed_items(skins: list[dict], lines: list[dict], limit: int = MAX_ITEMS) -> 
     return items
 
 
-def render_feed(items: list[dict]) -> str:
-    now_rfc = format_datetime(datetime.now(timezone.utc))
+def build_feed(skins, title, description, self_url, max_items=MAX_ITEMS, *, lines=(), page_url=SITE_URL):
+    return render_feed(feed_items(skins, lines, max_items), title, description, self_url, page_url)
+
+
+def render_feed(items, title=FEED_TITLE, description=FEED_DESC, self_url=SITE_URL + "feed.xml", page_url=SITE_URL):
     items_xml = []
     for item in items:
         link = escape(item["link"])
         enclosure = ""
         if item.get("thumbnail"):
-            enclosure = f'        <enclosure url="{escape(item["thumbnail"])}" type="image/png" length="0"/>'
+            enclosure = f'        <enclosure url={quoteattr(item["thumbnail"])} type="image/png" length="0"/>'
         guid = (f'<guid isPermaLink="true">{link}</guid>' if item["permalink"]
                 else f'<guid isPermaLink="false">{escape(item["guid"])}</guid>')
         items_xml.append(f"""    <item>
@@ -108,14 +111,15 @@ def render_feed(items: list[dict]) -> str:
 {enclosure}
     </item>""")
 
+    build_date = (f"    <lastBuildDate>{format_datetime(datetime.now(timezone.utc))}</lastBuildDate>\n"
+                  if self_url == SITE_URL + "feed.xml" else "")
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>{escape(FEED_TITLE)}</title>
-    <link>{escape(SITE_URL)}</link>
-    <description>{escape(FEED_DESC)}</description>
-    <lastBuildDate>{now_rfc}</lastBuildDate>
-    <atom:link href="{escape(SITE_URL)}feed.xml" rel="self" type="application/rss+xml"/>
+    <title>{escape(title)}</title>
+    <link>{escape(page_url)}</link>
+    <description>{escape(description)}</description>
+{build_date}    <atom:link href={quoteattr(self_url)} rel="self" type="application/rss+xml"/>
 {chr(10).join(items_xml)}
   </channel>
 </rss>
@@ -130,12 +134,12 @@ def main():
 
     # Newest first by lastUpdated, else addedAt (the date the skin file entered the
     # repo); equal dates order by name so the feed is stable.
-    items = feed_items(skins, data.get("lines") or [], MAX_ITEMS)
+    xml = build_feed(skins, FEED_TITLE, FEED_DESC, SITE_URL + "feed.xml", lines=data.get("lines"))
 
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        f.write(render_feed(items))
+        f.write(xml)
 
-    print(f"Generated RSS feed with {len(items)} items → {OUTPUT_PATH}")
+    print(f"Generated RSS feed → {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":

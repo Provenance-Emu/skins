@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Raj Sodhi | EmuSkins</title>
+    <link>https://emuskins.com/authors/raj-sodhi.html</link>
+    <description>Latest controller skins by Raj Sodhi</description>
+    <atom:link href="https://emuskins.com/authors/raj-sodhi.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>PinkJoystick</title>
+        <link>https://emuskins.com/s/72bccc3b51fcea3b.html</link>
+        <description>Author: Raj Sodhi | Systems: nds</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/72bccc3b51fcea3b.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/72bccc3b51fcea3b.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

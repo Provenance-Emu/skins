@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Delta-J | EmuSkins</title>
+    <link>https://emuskins.com/authors/delta-j.html</link>
+    <description>Latest controller skins by Delta-J</description>
+    <atom:link href="https://emuskins.com/authors/delta-j.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Black DS (iPhone Duo)</title>
+        <link>https://emuskins.com/s/9245388bd55c025b.html</link>
+        <description>Author: Delta-J | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/9245388bd55c025b.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/9245388bd55c025b.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

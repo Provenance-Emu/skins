@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>JBulseco | EmuSkins</title>
+    <link>https://emuskins.com/authors/jbulseco.html</link>
+    <description>Latest controller skins by JBulseco</description>
+    <atom:link href="https://emuskins.com/authors/jbulseco.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Retromash [made for iPad mini 8th generation] — Retromash i Padmini A20 H01Giratina</title>
+        <link>https://emuskins.com/s/244f94adbda69681.html</link>
+        <description>Author: JBulseco | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/244f94adbda69681.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-3/244f94adbda69681.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

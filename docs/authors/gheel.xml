@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gheel | EmuSkins</title>
+    <link>https://emuskins.com/authors/gheel.html</link>
+    <description>Latest controller skins by Gheel</description>
+    <atom:link href="https://emuskins.com/authors/gheel.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Simple DS</title>
+        <link>https://emuskins.com/s/0744c63259b1153e.html</link>
+        <description>Author: Gheel | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/0744c63259b1153e.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/0744c63259b1153e.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Simple DS Inverse</title>
+        <link>https://emuskins.com/s/c13c399ae296ce9a.html</link>
+        <description>Author: Gheel | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/c13c399ae296ce9a.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/c13c399ae296ce9a.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

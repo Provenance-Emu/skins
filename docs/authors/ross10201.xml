@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ross10201 | EmuSkins</title>
+    <link>https://emuskins.com/authors/ross10201.html</link>
+    <description>Latest controller skins by Ross10201</description>
+    <atom:link href="https://emuskins.com/authors/ross10201.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Ice Blue Skin for Game Boy Color</title>
+        <link>https://emuskins.com/s/4ed34de2cef9a646.html</link>
+        <description>Author: Ross10201 | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/4ed34de2cef9a646.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/4ed34de2cef9a646.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

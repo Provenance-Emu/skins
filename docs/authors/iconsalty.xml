@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>iconsalty | EmuSkins</title>
+    <link>https://emuskins.com/authors/iconsalty.html</link>
+    <description>Latest controller skins by iconsalty</description>
+    <atom:link href="https://emuskins.com/authors/iconsalty.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>GBA - Diagonal D-Pad</title>
+        <link>https://emuskins.com/s/68fe3a86ec534127.html</link>
+        <description>Author: iconsalty | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/68fe3a86ec534127.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/68fe3a86ec534127.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>gray nds - thumbstick</title>
+        <link>https://emuskins.com/s/a3bdaadf1b9deba8.html</link>
+        <description>Author: iconsalty | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/a3bdaadf1b9deba8.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/a3bdaadf1b9deba8.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>NES - Minecraft Bedrock</title>
+        <link>https://emuskins.com/s/ddab942f88570366.html</link>
+        <description>Author: iconsalty | Systems: nes</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/ddab942f88570366.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/ddab942f88570366.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Nintendo 64 - aEndMUroid Control</title>
+        <link>https://emuskins.com/s/e72e1b4df919bb10.html</link>
+        <description>Author: iconsalty | Systems: n64</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/e72e1b4df919bb10.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/e72e1b4df919bb10.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Nintendo DS - RetroArch</title>
+        <link>https://emuskins.com/s/653bc1554d70d16b.html</link>
+        <description>Author: iconsalty | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/653bc1554d70d16b.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/653bc1554d70d16b.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Simple64 1.0 Black</title>
+        <link>https://emuskins.com/s/6403b8491a403de4.html</link>
+        <description>Author: iconsalty | Systems: n64</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/6403b8491a403de4.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/6403b8491a403de4.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Simple64 1.0 White</title>
+        <link>https://emuskins.com/s/149d952a9d5b477a.html</link>
+        <description>Author: iconsalty | Systems: n64</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/149d952a9d5b477a.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/149d952a9d5b477a.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>SimpleNES — Simple NES Dark ULDR</title>
+        <link>https://emuskins.com/s/db63051a7243c3e7.html</link>
+        <description>Author: iconsalty | Systems: nes</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/db63051a7243c3e7.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/db63051a7243c3e7.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>SimpleNES — Simple NES Dark URDL</title>
+        <link>https://emuskins.com/s/3a325a61f4744a5b.html</link>
+        <description>Author: iconsalty | Systems: nes</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/3a325a61f4744a5b.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/3a325a61f4744a5b.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>SimpleNES — Simple NES Light ULDR</title>
+        <link>https://emuskins.com/s/1f33265342062f87.html</link>
+        <description>Author: iconsalty | Systems: nes</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/1f33265342062f87.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/1f33265342062f87.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>SimpleNES — Simple NES Light URDL</title>
+        <link>https://emuskins.com/s/bca9c984db1b5244.html</link>
+        <description>Author: iconsalty | Systems: nes</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/bca9c984db1b5244.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/bca9c984db1b5244.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>SNES - Multifunction</title>
+        <link>https://emuskins.com/s/17b61caa0fec5f0e.html</link>
+        <description>Author: iconsalty | Systems: snes</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/17b61caa0fec5f0e.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/17b61caa0fec5f0e.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

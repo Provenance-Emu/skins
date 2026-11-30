@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>moulinsoki | EmuSkins</title>
+    <link>https://emuskins.com/authors/moulinsoki.html</link>
+    <description>Latest controller skins by moulinsoki</description>
+    <atom:link href="https://emuskins.com/authors/moulinsoki.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>One Handed Master System</title>
+        <link>https://emuskins.com/s/7594002224508649.html</link>
+        <description>Author: moulinsoki | Systems: masterSystem</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/7594002224508649.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/7594002224508649.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Touch-Centric, Edge-to-Edge</title>
+        <link>https://emuskins.com/s/d199153e6e4b1116.html</link>
+        <description>Author: moulinsoki | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/d199153e6e4b1116.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/d199153e6e4b1116.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

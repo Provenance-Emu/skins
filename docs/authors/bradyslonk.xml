@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>bradyslonk | EmuSkins</title>
+    <link>https://emuskins.com/authors/bradyslonk.html</link>
+    <description>Latest controller skins by bradyslonk</description>
+    <atom:link href="https://emuskins.com/authors/bradyslonk.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>slonk</title>
+        <link>https://emuskins.com/s/9bc4ccc88250907c.html</link>
+        <description>Author: bradyslonk | Systems: gba</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/9bc4ccc88250907c.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/9bc4ccc88250907c.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

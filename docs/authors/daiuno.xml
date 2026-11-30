@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daiuno | EmuSkins</title>
+    <link>https://emuskins.com/authors/daiuno.html</link>
+    <description>Latest controller skins by Daiuno</description>
+    <atom:link href="https://emuskins.com/authors/daiuno.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Atomic 3DS</title>
+        <link>https://emuskins.com/s/a32c48c57183ce9e.html</link>
+        <description>Author: Daiuno | Systems: threeDS</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/a32c48c57183ce9e.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/a32c48c57183ce9e.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Manic 3DS</title>
+        <link>https://emuskins.com/s/d802c5dae5ce0e5a.html</link>
+        <description>Author: Daiuno | Systems: threeDS</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/d802c5dae5ce0e5a.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/d802c5dae5ce0e5a.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Manic SS</title>
+        <link>https://emuskins.com/s/dc6c834a957789e0.html</link>
+        <description>Author: Daiuno | Systems: saturn | Tags: standard-screens, edge-to-edge, ipad, fast-forward, quick-save-load, portrait, landscape, manic</description>
+        <pubDate>Fri, 04 Jul 2025 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/dc6c834a957789e0.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/dc6c834a957789e0.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Manic PSP Dark</title>
+        <link>https://emuskins.com/s/064ee37a0531b9f1.html</link>
+        <description>Author: Daiuno | Systems: psp | Tags: edge-to-edge, portrait, dark-mode, manic</description>
+        <pubDate>Wed, 02 Jul 2025 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/064ee37a0531b9f1.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/064ee37a0531b9f1.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Manic MS</title>
+        <link>https://emuskins.com/s/20c59516de4f9361.html</link>
+        <description>Author: Daiuno | Systems: masterSystem | Tags: standard-screens, edge-to-edge, ipad, fast-forward, quick-save-load, portrait, landscape, manic</description>
+        <pubDate>Tue, 01 Jul 2025 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/20c59516de4f9361.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/20c59516de4f9361.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

@@ -7,6 +7,7 @@ can't linger. Also checks the generators prune pages they no longer produce.
 
 import json
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
@@ -49,12 +50,19 @@ def test_author_pages_prune_orphans(tmp_path, monkeypatch):
     out = tmp_path / "authors"
     out.mkdir()
     (out / "gone-author.html").write_text("stale")
+    (out / "gone-author.xml").write_text("stale")
     monkeypatch.setattr(authors, "CATALOG_PATH", _catalog(tmp_path))
     monkeypatch.setattr(authors, "AUTHORS_DIR", out)
     authors.main()
     names = {p.name for p in out.glob("*.html")}
     assert "gone-author.html" not in names
     assert {"kept-author.html", "index.html"} <= names
+    assert not (out / "gone-author.xml").exists()
+    feed_url = "https://emuskins.com/authors/kept-author.xml"
+    assert f'rel="alternate" type="application/rss+xml" href="{feed_url}"' in (out / "kept-author.html").read_text()
+    channel = ET.parse(out / "kept-author.xml").find("channel")
+    assert channel.find("{http://www.w3.org/2005/Atom}link").get("href") == feed_url
+    assert len(channel.findall("item")) == 3
 
 
 def test_system_pages_prune_orphans(tmp_path, monkeypatch):

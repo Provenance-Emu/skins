@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>allgoodnobad | EmuSkins</title>
+    <link>https://emuskins.com/authors/allgoodnobad.html</link>
+    <description>Latest controller skins by allgoodnobad</description>
+    <atom:link href="https://emuskins.com/authors/allgoodnobad.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>8BitDo Micro Compatible DS Skin</title>
+        <link>https://emuskins.com/s/34bcf9d1cb2888ea.html</link>
+        <description>Author: allgoodnobad | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/34bcf9d1cb2888ea.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/34bcf9d1cb2888ea.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>8BitDo Micro Compatible GBA Skin</title>
+        <link>https://emuskins.com/s/130cbb25bae06f08.html</link>
+        <description>Author: allgoodnobad | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/130cbb25bae06f08.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/130cbb25bae06f08.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>8BitDo Micro Compatible GBC Skin</title>
+        <link>https://emuskins.com/s/593672f9668931b8.html</link>
+        <description>Author: allgoodnobad | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/593672f9668931b8.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/593672f9668931b8.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>8BitDo Micro Compatible N64 Skin</title>
+        <link>https://emuskins.com/s/598c913900e17758.html</link>
+        <description>Author: allgoodnobad | Systems: n64</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/598c913900e17758.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/598c913900e17758.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>8BitDo Micro Compatible NES Skin</title>
+        <link>https://emuskins.com/s/7335d72cce544432.html</link>
+        <description>Author: allgoodnobad | Systems: nes</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/7335d72cce544432.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/7335d72cce544432.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>8BitDo Micro Compatible SNES Skin</title>
+        <link>https://emuskins.com/s/74d18712160f4e91.html</link>
+        <description>Author: allgoodnobad | Systems: snes</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/74d18712160f4e91.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/74d18712160f4e91.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

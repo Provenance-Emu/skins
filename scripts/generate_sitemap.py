@@ -3,7 +3,7 @@
 Generate sitemap.xml for the EmuSkins catalog site.
 
 Outputs docs/sitemap.xml covering:
-  - Main pages (index.html, submit.html, systems/index.html, authors/index.html, feed.xml)
+  - Main pages (index.html, submit.html, systems/index.html, authors/index.html)
   - All system pages (systems/{code}.html)
   - All author pages (authors/{slug}.html)
 """
@@ -132,7 +132,6 @@ def main():
         "format/reference.html",
         "systems/",
         "authors/",
-        "feed.xml",
     ]
     for page in main_pages:
         entries.append(url_entry(

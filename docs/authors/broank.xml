@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Broank | EmuSkins</title>
+    <link>https://emuskins.com/authors/broank.html</link>
+    <description>Latest controller skins by Broank</description>
+    <atom:link href="https://emuskins.com/authors/broank.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Lux Max NDS (Broank)</title>
+        <link>https://emuskins.com/s/4dc19b398d87cf7a.html</link>
+        <description>Author: Broank | Systems: nds | Tags: portrait, landscape, dark, minimalist</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/4dc19b398d87cf7a.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/4dc19b398d87cf7a.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Lux Max Night GBC (Broank)</title>
+        <link>https://emuskins.com/s/1f1b1beda73bbb0d.html</link>
+        <description>Author: Broank | Systems: gbc | Tags: portrait, landscape, dark, minimalist</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/1f1b1beda73bbb0d.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/1f1b1beda73bbb0d.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Lux Max Night NDS (Broank)</title>
+        <link>https://emuskins.com/s/072dd3abf774d7b6.html</link>
+        <description>Author: Broank | Systems: nds | Tags: portrait, landscape, dark, minimalist</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/072dd3abf774d7b6.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/072dd3abf774d7b6.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Lux Max SNES (Broank)</title>
+        <link>https://emuskins.com/s/1962cad576ea3106.html</link>
+        <description>Author: Broank | Systems: snes | Tags: portrait, landscape, dark, minimalist</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/1962cad576ea3106.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/1962cad576ea3106.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Lux64 Max (Broank)</title>
+        <link>https://emuskins.com/s/21d733a75c707f7d.html</link>
+        <description>Author: Broank | Systems: n64 | Tags: portrait, landscape, dark, minimalist</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/21d733a75c707f7d.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/21d733a75c707f7d.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Lux64 Max No Util (Broank)</title>
+        <link>https://emuskins.com/s/6c70e64e2b2a8f6f.html</link>
+        <description>Author: Broank | Systems: n64 | Tags: portrait, landscape, dark, minimalist, no-utility-buttons</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/6c70e64e2b2a8f6f.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/6c70e64e2b2a8f6f.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>jhsounds | EmuSkins</title>
+    <link>https://emuskins.com/authors/jhsounds.html</link>
+    <description>Latest controller skins by jhsounds</description>
+    <atom:link href="https://emuskins.com/authors/jhsounds.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>DeltaDo GBA</title>
+        <link>https://emuskins.com/s/c0100c3bf53dca2b.html</link>
+        <description>Author: jhsounds | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/c0100c3bf53dca2b.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/c0100c3bf53dca2b.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

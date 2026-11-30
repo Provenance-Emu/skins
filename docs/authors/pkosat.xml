@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>pkosat | EmuSkins</title>
+    <link>https://emuskins.com/authors/pkosat.html</link>
+    <description>Latest controller skins by pkosat</description>
+    <atom:link href="https://emuskins.com/authors/pkosat.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Transparent - Flipped - pkosat</title>
+        <link>https://emuskins.com/s/a59d51723c320e47.html</link>
+        <description>Author: pkosat | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/a59d51723c320e47.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/a59d51723c320e47.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Transparent - Flipped - pkosat</title>
+        <link>https://emuskins.com/s/e6ecddd32605a879.html</link>
+        <description>Author: pkosat | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/e6ecddd32605a879.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/e6ecddd32605a879.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Transparent - pkosat</title>
+        <link>https://emuskins.com/s/542463ede32479a9.html</link>
+        <description>Author: pkosat | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/542463ede32479a9.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/542463ede32479a9.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Transparent - pkosat</title>
+        <link>https://emuskins.com/s/8d59c4185faa5034.html</link>
+        <description>Author: pkosat | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/8d59c4185faa5034.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/8d59c4185faa5034.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

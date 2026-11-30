@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ruben#7767 | EmuSkins</title>
+    <link>https://emuskins.com/authors/ruben-7767.html</link>
+    <description>Latest controller skins by Ruben#7767</description>
+    <atom:link href="https://emuskins.com/authors/ruben-7767.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Double Thumbstick N64</title>
+        <link>https://emuskins.com/s/b675b79edc01d1a0.html</link>
+        <description>Author: Ruben#7767 | Systems: n64</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b675b79edc01d1a0.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/b675b79edc01d1a0.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>NESimple NES</title>
+        <link>https://emuskins.com/s/f1642b6cc22aed1d.html</link>
+        <description>Author: Ruben#7767 | Systems: nes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f1642b6cc22aed1d.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f1642b6cc22aed1d.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Tetris NES</title>
+        <link>https://emuskins.com/s/9accf9bacb8fd0dc.html</link>
+        <description>Author: Ruben#7767 | Systems: nes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/9accf9bacb8fd0dc.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/9accf9bacb8fd0dc.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Thumbstick and Dpad swap N64</title>
+        <link>https://emuskins.com/s/ef6a63adbaf86c08.html</link>
+        <description>Author: Ruben#7767 | Systems: n64</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/ef6a63adbaf86c08.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/ef6a63adbaf86c08.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Thumbstick GBA</title>
+        <link>https://emuskins.com/s/7bc7cfb65dd87106.html</link>
+        <description>Author: Ruben#7767 | Systems: gba</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/7bc7cfb65dd87106.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/7bc7cfb65dd87106.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Thumbstick GBC</title>
+        <link>https://emuskins.com/s/aa99a83630008d55.html</link>
+        <description>Author: Ruben#7767 | Systems: gbc</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/aa99a83630008d55.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/aa99a83630008d55.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Thumbstick NES</title>
+        <link>https://emuskins.com/s/7baab257e64a681a.html</link>
+        <description>Author: Ruben#7767 | Systems: nes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/7baab257e64a681a.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/7baab257e64a681a.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>White Gold GBA</title>
+        <link>https://emuskins.com/s/867ca545bb8b6f25.html</link>
+        <description>Author: Ruben#7767 | Systems: gba</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/867ca545bb8b6f25.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/867ca545bb8b6f25.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Zelda NES</title>
+        <link>https://emuskins.com/s/47144826090a8311.html</link>
+        <description>Author: Ruben#7767 | Systems: nes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/47144826090a8311.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/47144826090a8311.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

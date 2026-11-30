@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>itephra#1717 | EmuSkins</title>
+    <link>https://emuskins.com/authors/itephra-1717.html</link>
+    <description>Latest controller skins by itephra#1717</description>
+    <atom:link href="https://emuskins.com/authors/itephra-1717.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Original Gameboy GBA</title>
+        <link>https://emuskins.com/s/173b6085896c4989.html</link>
+        <description>Author: itephra#1717 | Systems: gba</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/173b6085896c4989.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/173b6085896c4989.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

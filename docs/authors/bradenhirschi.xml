@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>bradenhirschi | EmuSkins</title>
+    <link>https://emuskins.com/authors/bradenhirschi.html</link>
+    <description>Latest controller skins by bradenhirschi</description>
+    <atom:link href="https://emuskins.com/authors/bradenhirschi.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Classic Retro</title>
+        <link>https://emuskins.com/s/7113d782bf9bec1d.html</link>
+        <description>Author: bradenhirschi | Systems: nds</description>
+        <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/7113d782bf9bec1d.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/7113d782bf9bec1d.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Classic Retro (bottom screen only)</title>
+        <link>https://emuskins.com/s/ef5990b5b97ace04.html</link>
+        <description>Author: bradenhirschi | Systems: nds</description>
+        <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/ef5990b5b97ace04.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/ef5990b5b97ace04.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Classic Retro (top screen only)</title>
+        <link>https://emuskins.com/s/b2b8a1599e1c4647.html</link>
+        <description>Author: bradenhirschi | Systems: nds</description>
+        <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b2b8a1599e1c4647.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/b2b8a1599e1c4647.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>
