@@ -18,6 +18,7 @@ import { urlSource, catalogSource, fileSource, corsFallbackText, sourceParams } 
 import { rasterize, SVG_NOTE, artKind } from "./skin/art.js";
 import { knownInputs } from "./skin/info.js";
 import { classifyInfo, validate, computeVariants, findAsset } from "./skin/validate.js";
+import { mountMerge } from "./editor/merge.js";
 import { SkinDoc, exportFiles } from "./editor/doc.js";
 import { History } from "./editor/history.js";
 import * as M from "./editor/model.js";
@@ -122,8 +123,10 @@ async function loadFromCatalog(id) {
 /** Open a skin built in memory: { info, files: { name: bytes }, label }. The merge tool's way in. */
 export async function openSkin({ info, files, label = "skin" }) {
   const doc = new SkinDoc({ info, names: Object.keys(files), read: async n => files[n] || null, label });
+  const archive = await writeSkin(files, info);
   nextSource = null;
-  return openDoc(doc, null);
+  await openDoc(doc, archive);
+  scheduleDraft();
 }
 window.emuskinsEditor = { openSkin };
 
@@ -740,3 +743,5 @@ if (params.skin) {
   const open = () => fetchArchive(params.url);
   offerDraft(`url:${params.url}`, open).then(shown => { if (!shown) open(); });
 } else offerDraft();
+
+mountMerge(openSkin);
