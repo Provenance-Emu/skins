@@ -4,8 +4,24 @@
     <title>EmuSkins</title>
     <link>https://emuskins.com/</link>
     <description>Latest community controller skins for Provenance, iCube, iFly, Delta and Manic EMU</description>
-    <lastBuildDate>Mon, 30 Nov 2026 04:51:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:08:31 +0000</lastBuildDate>
     <atom:link href="https://emuskins.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>150 new layouts in Arcade Skins for Manic EMU</title>
+        <link>https://emuskins.com/l/themameking-arcade.html</link>
+        <description>Author: TheMameKing | Systems: mame</description>
+        <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">line:themameking-arcade:2026-11-20</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/ea015253626a41f5.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>25 new layouts in Arcade Skins for Manic EMU</title>
+        <link>https://emuskins.com/l/themameking-arcade.html</link>
+        <description>Author: TheMameKing | Systems: mame</description>
+        <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">line:themameking-arcade:2026-11-16</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/72b562f10fddb188.png" type="image/png" length="0"/>
+    </item>
     <item>
         <title>GameWallah Pocket Big Screen · Star White (GBA, Outside)</title>
         <link>https://emuskins.com/s/c7130ae98cf5c919.html</link>
@@ -21,6 +37,14 @@
         <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/144ff9edde32be0b.html</guid>
         <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/144ff9edde32be0b.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>31 new layouts in Arcade Skins for Manic EMU</title>
+        <link>https://emuskins.com/l/themameking-arcade.html</link>
+        <description>Author: TheMameKing | Systems: mame</description>
+        <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">line:themameking-arcade:2026-11-09</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f40b674f7517a251.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>GameWallah Pocket Big Screen · Earth (GBA, Outside)</title>
@@ -141,30 +165,6 @@
         <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/272283894849c2b4.html</guid>
         <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/272283894849c2b4.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>GameWallah Pro - Earth (Manic, DS)</title>
-        <link>https://emuskins.com/s/589b6384babe09cf.html</link>
-        <description>Author: naiem | Systems: nds</description>
-        <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/589b6384babe09cf.html</guid>
-        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/589b6384babe09cf.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>GameWallah Pro - Night Sky (DS)</title>
-        <link>https://emuskins.com/s/a5538760e4393b93.html</link>
-        <description>Author: naiem | Systems: nds</description>
-        <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/a5538760e4393b93.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/a5538760e4393b93.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>GameWallah Pro - Night Sky (Manic, DS)</title>
-        <link>https://emuskins.com/s/6e65f96afc949742.html</link>
-        <description>Author: naiem | Systems: nds</description>
-        <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/6e65f96afc949742.html</guid>
-        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/6e65f96afc949742.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
