@@ -88,6 +88,99 @@ function toggleFav(skinId) {
   return favs.has(skinId);
 }
 
+const FOLLOW_KEY = "prov-follows";
+const isCreatorSlug = slug => typeof slug === "string" && slug !== "index" && /^[a-z0-9-]{1,50}$/.test(slug);
+
+function getFollows() {
+  try {
+    return new Set(JSON.parse(readLocal(FOLLOW_KEY) || "[]").filter(isCreatorSlug));
+  } catch { return new Set(); }
+}
+
+function saveFollows(slugs) {
+  writeLocal(FOLLOW_KEY, JSON.stringify([...slugs].sort()));
+  refreshFollows();
+}
+
+function refreshFollows() {
+  const follows = getFollows();
+  for (const button of document.querySelectorAll(".follow-toggle")) {
+    const following = follows.has(button.dataset.creator);
+    button.hidden = false;
+    button.textContent = following ? "Following" : "Follow";
+    button.setAttribute("aria-pressed", String(following));
+  }
+  const shelf = document.getElementById("follow-shelf");
+  if (!shelf) return;
+  shelf.hidden = !follows.size;
+  if (!follows.size) return;
+  const recent = catalog.filter(s => follows.has(creatorSlug(s))).sort((a, b) =>
+    (effectiveDate(b) || "").localeCompare(effectiveDate(a) || "") || a.name.localeCompare(b.name));
+  const seen = new Set();
+  const list = document.getElementById("follow-skins");
+  list.replaceChildren();
+  for (const skin of recent) {
+    const design = skin.lineId || skin.groupId || skin.id;
+    if (seen.has(design)) continue;
+    seen.add(design);
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = skinPermalink(skin.id);
+    link.textContent = skin.name;
+    item.append(link, " · " + skin.author);
+    if (isNewSkin(skin)) item.append(" · New");
+    list.append(item);
+    if (seen.size === 8) break;
+  }
+  if (!seen.size && follows.size) list.innerHTML = "<li>No visible skins from these creators.</li>";
+}
+
+function offerFollowImport() {
+  const shared = getParams().get("follow");
+  if (!shared) return;
+  const known = new Set(allSkins.filter(s => !isMatureSkin(s)).map(creatorSlug));
+  const follows = getFollows();
+  const additions = [...new Set(shared.split(","))].filter(s => known.has(s) && isCreatorSlug(s) && !follows.has(s));
+  if (additions.length && window.confirm("Add these creators to your follows?\n" + additions.join(", "))) {
+    saveFollows(new Set([...follows, ...additions]));
+  }
+}
+
+document.addEventListener("click", event => {
+  const button = event.target.closest(".follow-toggle");
+  if (!button || !isCreatorSlug(button.dataset.creator)) return;
+  const follows = getFollows();
+  if (!follows.delete(button.dataset.creator)) follows.add(button.dataset.creator);
+  saveFollows(follows);
+});
+
+document.getElementById("copy-follows")?.addEventListener("click", async () => {
+  const url = "https://emuskins.com/?follow=" + [...getFollows()].sort().join(",");
+  try {
+    await navigator.clipboard.writeText(url);
+    document.getElementById("follow-status").textContent = "Link copied.";
+  } catch { window.prompt("Copy follow link", url); }
+});
+
+document.getElementById("export-follows")?.addEventListener("click", () => {
+  const outlines = [...getFollows()].sort().map(slug => {
+    const base = "https://emuskins.com/authors/" + slug;
+    return `<outline text="${slug}" type="rss" xmlUrl="${base}.xml" htmlUrl="${base}.html"/>`;
+  });
+  const xml = '<?xml version="1.0" encoding="UTF-8"?><opml version="2.0"><head><title>EmuSkins follows</title></head><body>' +
+    outlines.join("\n") + "</body></opml>";
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([xml], {type: "application/xml"}));
+  link.download = "emuskins-follows.opml";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+});
+
+window.addEventListener("pageshow", refreshFollows);
+window.addEventListener("storage", event => {
+  if (event.key === FOLLOW_KEY || event.key === null) refreshFollows();
+});
+
 // ---------------------------------------------------------------------------
 // "New since last visit" helpers
 // ---------------------------------------------------------------------------
@@ -425,6 +518,8 @@ async function loadCatalog() {
 
     syncChipActiveState();
     updateChipCounts();
+    offerFollowImport();
+    refreshFollows();
     renderGrid(false);
 
     await openLinkedSkin(p.get("skin"));
@@ -514,6 +609,7 @@ function setShowMature(on) {
   showMature = on;
   saveMaturePref(on);
   catalog = visibleSkins();
+  refreshFollows();
   // Rebuild the chips: their counts and lists come from `catalog`.
   document.querySelectorAll("#system-chips .chip").forEach(c => {
     if (c.dataset.system !== "all" && c.dataset.system !== "featured") c.remove();
@@ -1610,7 +1706,13 @@ function renderModal(skin) {
     : "";
 
   let meta = "";
-  if (authorName) meta += `<div class="modal-meta-row"><span>Author</span><strong class="modal-author-inner">${modalAvatar}${authorLinkHtml(skin, authorName)}</strong></div>`;
+  const slug = creatorSlug(skin);
+  const following = getFollows().has(slug);
+  // A mature-only creator has no public profile feed.
+  const hasFeed = isCreatorSlug(slug) && (!isMatureSkin(skin) ||
+    allSkins.some(entry => !isMatureSkin(entry) && creatorSlug(entry) === slug));
+  const followButton = hasFeed ? `<button type="button" class="chip follow-toggle" data-creator="${escHtml(slug)}" aria-pressed="${following}">${following ? "Following" : "Follow"}</button>` : "";
+  if (authorName) meta += `<div class="modal-meta-row"><span>Author</span><strong class="modal-author-inner">${modalAvatar}${authorLinkHtml(skin, authorName)} ${followButton}</strong></div>`;
   if (skin.version) meta += `<div class="modal-meta-row"><span>Version</span><strong>${escHtml(skin.version)}</strong></div>`;
   if (skin.lastUpdated) {
     const d = new Date(skin.lastUpdated).toLocaleDateString("en-US", {year:"numeric",month:"short",day:"numeric"});
@@ -1995,6 +2097,7 @@ document.getElementById("skin-grid")?.addEventListener("keydown", e => {
   }
 });
 
+refreshFollows();
 setupStoragePrompt();
 loadCatalog();
 

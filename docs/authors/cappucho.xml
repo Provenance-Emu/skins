@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cappucho | EmuSkins</title>
+    <link>https://emuskins.com/authors/cappucho.html</link>
+    <description>Latest controller skins by Cappucho</description>
+    <atom:link href="https://emuskins.com/authors/cappucho.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>DS Thumbstick Classic</title>
+        <link>https://emuskins.com/s/69aed431f4dc4286.html</link>
+        <description>Author: Cappucho | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/69aed431f4dc4286.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/69aed431f4dc4286.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

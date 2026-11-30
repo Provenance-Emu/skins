@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DecaTilde | EmuSkins</title>
+    <link>https://emuskins.com/authors/decatilde.html</link>
+    <description>Latest controller skins by DecaTilde</description>
+    <atom:link href="https://emuskins.com/authors/decatilde.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Standard GBC Poké Crystal</title>
+        <link>https://emuskins.com/s/3772f49b6031bfc9.html</link>
+        <description>Author: DecaTilde | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/3772f49b6031bfc9.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/3772f49b6031bfc9.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Standard GBC Poké Gold</title>
+        <link>https://emuskins.com/s/b56cd0a441456878.html</link>
+        <description>Author: DecaTilde | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b56cd0a441456878.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/b56cd0a441456878.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Standard GBC Poké Silver</title>
+        <link>https://emuskins.com/s/0dc8eaa6ef53fc88.html</link>
+        <description>Author: DecaTilde | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/0dc8eaa6ef53fc88.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/0dc8eaa6ef53fc88.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Standard GBC PPG Blue</title>
+        <link>https://emuskins.com/s/02ba9f9425b64dac.html</link>
+        <description>Author: DecaTilde | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/02ba9f9425b64dac.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/02ba9f9425b64dac.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Standard GBC PPG Green</title>
+        <link>https://emuskins.com/s/7efa6d6dbb98880d.html</link>
+        <description>Author: DecaTilde | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/7efa6d6dbb98880d.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/7efa6d6dbb98880d.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Standard GBC PPG Pink</title>
+        <link>https://emuskins.com/s/8e7f037299a3a6dc.html</link>
+        <description>Author: DecaTilde | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/8e7f037299a3a6dc.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/8e7f037299a3a6dc.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

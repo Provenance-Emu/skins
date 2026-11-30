@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Drowsii#9929 | EmuSkins</title>
+    <link>https://emuskins.com/authors/drowsii-9929.html</link>
+    <description>Latest controller skins by Drowsii#9929</description>
+    <atom:link href="https://emuskins.com/authors/drowsii-9929.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Ahegao GBA</title>
+        <link>https://emuskins.com/s/c277943ab7332ebd.html</link>
+        <description>Author: Drowsii#9929 | Systems: gba</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/c277943ab7332ebd.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/c277943ab7332ebd.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Anomalous Cabbage | EmuSkins</title>
+    <link>https://emuskins.com/authors/anomalous-cabbage.html</link>
+    <description>Latest controller skins by Anomalous Cabbage</description>
+    <atom:link href="https://emuskins.com/authors/anomalous-cabbage.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>BasicSkin NDS, Standard only — Basic Skin</title>
+        <link>https://emuskins.com/s/32306c745c86de52.html</link>
+        <description>Author: Anomalous Cabbage | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/32306c745c86de52.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/32306c745c86de52.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>BasicSkin NDS, Standard only — Basic Skin No Dpad</title>
+        <link>https://emuskins.com/s/4a11f67ce1356b84.html</link>
+        <description>Author: Anomalous Cabbage | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/4a11f67ce1356b84.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/4a11f67ce1356b84.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

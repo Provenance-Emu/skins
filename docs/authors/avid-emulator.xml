@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>avid emulator | EmuSkins</title>
+    <link>https://emuskins.com/authors/avid-emulator.html</link>
+    <description>Latest controller skins by avid emulator</description>
+    <atom:link href="https://emuskins.com/authors/avid-emulator.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Atomic NDS2.0 for Delta — atomic2-onyxblack Big Bottom Screen</title>
+        <link>https://emuskins.com/s/67e2a8a0d65d4f00.html</link>
+        <description>Author: avid emulator | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/67e2a8a0d65d4f00.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/67e2a8a0d65d4f00.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Atomic NDS2.0 for Delta — atomic2-onyxblack Big Top Screen</title>
+        <link>https://emuskins.com/s/0f1bade29c0f867c.html</link>
+        <description>Author: avid emulator | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/0f1bade29c0f867c.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/0f1bade29c0f867c.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

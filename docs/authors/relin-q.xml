@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RELIN-Q | EmuSkins</title>
+    <link>https://emuskins.com/authors/relin-q.html</link>
+    <description>Latest controller skins by RELIN-Q</description>
+    <atom:link href="https://emuskins.com/authors/relin-q.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Carbon GBA</title>
+        <link>https://emuskins.com/s/a018f90e4eb5e5ab.html</link>
+        <description>Author: RELIN-Q | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/a018f90e4eb5e5ab.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/a018f90e4eb5e5ab.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>EON GBA (MOON)</title>
+        <link>https://emuskins.com/s/1182557a415aaf39.html</link>
+        <description>Author: RELIN-Q | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/1182557a415aaf39.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/1182557a415aaf39.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>OBSIDIAN GBA</title>
+        <link>https://emuskins.com/s/52693fd4830aef60.html</link>
+        <description>Author: RELIN-Q | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/52693fd4830aef60.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/52693fd4830aef60.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>OBSIDIAN GBC</title>
+        <link>https://emuskins.com/s/8efe4eb656598df4.html</link>
+        <description>Author: RELIN-Q | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/8efe4eb656598df4.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/8efe4eb656598df4.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>OBSIDIAN NDS</title>
+        <link>https://emuskins.com/s/d0126ad712b23fc3.html</link>
+        <description>Author: RELIN-Q | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/d0126ad712b23fc3.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/d0126ad712b23fc3.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>OBSIDIAN SNES</title>
+        <link>https://emuskins.com/s/21332dadeb7e2122.html</link>
+        <description>Author: RELIN-Q | Systems: snes</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/21332dadeb7e2122.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/21332dadeb7e2122.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>TITANIUM ONE — titanium L nds</title>
+        <link>https://emuskins.com/s/b45357a32ffe8c35.html</link>
+        <description>Author: RELIN-Q | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b45357a32ffe8c35.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/b45357a32ffe8c35.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>TITANIUM ONE — titanium R nds</title>
+        <link>https://emuskins.com/s/de1cdab325543c97.html</link>
+        <description>Author: RELIN-Q | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/de1cdab325543c97.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/de1cdab325543c97.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>SKEUO</title>
+        <link>https://emuskins.com/s/48e6ae4230556be0.html</link>
+        <description>Author: RELIN-Q | Systems: gba</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/48e6ae4230556be0.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/48e6ae4230556be0.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

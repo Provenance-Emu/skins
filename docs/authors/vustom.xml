@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Vustom | EmuSkins</title>
+    <link>https://emuskins.com/authors/vustom.html</link>
+    <description>Latest controller skins by Vustom</description>
+    <atom:link href="https://emuskins.com/authors/vustom.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Dark Mode GBA</title>
+        <link>https://emuskins.com/s/39d4631a01be0ed5.html</link>
+        <description>Author: Vustom | Systems: gba</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/39d4631a01be0ed5.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/39d4631a01be0ed5.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

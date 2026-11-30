@@ -209,9 +209,10 @@ class TestAuthorPages:
                 "downloadURL": f"https://example.com/{i}.deltaskin", "source": "bob/skins"} for i in range(2)]
         catalog.write_text(json.dumps({"skins": two}))
         (authors / "alice.html").write_text("stale")       # alice was opted out, no skins left
+        (authors / "alice.xml").write_text("stale")
         (authors / "solo.html").write_text("stale")        # fewer than 2 skins now
         monkeypatch.setattr(gap, "CATALOG_PATH", catalog)
         monkeypatch.setattr(gap, "AUTHORS_DIR", authors)
         gap.main()
         names = sorted(p.name for p in authors.iterdir())
-        assert names == ["bob.html", "index.html"]
+        assert names == ["bob.html", "bob.xml", "index.html"]

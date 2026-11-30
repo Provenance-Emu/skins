@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ryan.patrick.creates | EmuSkins</title>
+    <link>https://emuskins.com/authors/ryan-patrick-creates.html</link>
+    <description>Latest controller skins by ryan.patrick.creates</description>
+    <atom:link href="https://emuskins.com/authors/ryan-patrick-creates.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Charcoal and Cyan with Quick Save/Load and Fast Forward</title>
+        <link>https://emuskins.com/s/b4f88807a3d8ff72.html</link>
+        <description>Author: ryan.patrick.creates | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b4f88807a3d8ff72.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/b4f88807a3d8ff72.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Minimal Black and Purple, PiP-Ready</title>
+        <link>https://emuskins.com/s/f4e3b7f1c59a047f.html</link>
+        <description>Author: ryan.patrick.creates | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f4e3b7f1c59a047f.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f4e3b7f1c59a047f.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Simple Gray with Quick Save/Load and Fast Forward</title>
+        <link>https://emuskins.com/s/9934ec0cfbf697b6.html</link>
+        <description>Author: ryan.patrick.creates | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/9934ec0cfbf697b6.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/9934ec0cfbf697b6.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Simple Purple with Quick Save/Load and Fast Forward</title>
+        <link>https://emuskins.com/s/d03ac68d8eb25f60.html</link>
+        <description>Author: ryan.patrick.creates | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/d03ac68d8eb25f60.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/d03ac68d8eb25f60.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Thatdud#2036 | EmuSkins</title>
+    <link>https://emuskins.com/authors/thatdud-2036.html</link>
+    <description>Latest controller skins by Thatdud#2036</description>
+    <atom:link href="https://emuskins.com/authors/thatdud-2036.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Dirty Green N64</title>
+        <link>https://emuskins.com/s/2a84c89cfdc37997.html</link>
+        <description>Author: Thatdud#2036 | Systems: n64</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/2a84c89cfdc37997.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/2a84c89cfdc37997.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

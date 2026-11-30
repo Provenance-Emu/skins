@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GameboyAdvance3 | EmuSkins</title>
+    <link>https://emuskins.com/authors/gameboyadvance3.html</link>
+    <description>Latest controller skins by GameboyAdvance3</description>
+    <atom:link href="https://emuskins.com/authors/gameboyadvance3.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>(DYNAMIC ISLAND) YELLOW/PURPLE GBC! — Gameboy C Purple</title>
+        <link>https://emuskins.com/s/8e8ff05d23aeb67c.html</link>
+        <description>Author: GameboyAdvance3 | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/8e8ff05d23aeb67c.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/8e8ff05d23aeb67c.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>(DYNAMIC ISLAND) YELLOW/PURPLE GBC! — gameboy-yellow</title>
+        <link>https://emuskins.com/s/bf8efc0bd4a62871.html</link>
+        <description>Author: GameboyAdvance3 | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/bf8efc0bd4a62871.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/bf8efc0bd4a62871.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>(DYNAMIC ISLAND) YELLOW/PURPLE GBC! — GBCMidnight Purple</title>
+        <link>https://emuskins.com/s/6bad3efccaca213f.html</link>
+        <description>Author: GameboyAdvance3 | Systems: gbc</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/6bad3efccaca213f.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/6bad3efccaca213f.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Controller Skin for Mario Kart DS</title>
+        <link>https://emuskins.com/s/1ba855192db827d9.html</link>
+        <description>Author: GameboyAdvance3 | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/1ba855192db827d9.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/1ba855192db827d9.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

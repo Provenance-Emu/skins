@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Circa#5806 | EmuSkins</title>
+    <link>https://emuskins.com/authors/circa-5806.html</link>
+    <description>Latest controller skins by Circa#5806</description>
+    <atom:link href="https://emuskins.com/authors/circa-5806.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Minimal GBA</title>
+        <link>https://emuskins.com/s/ac488ba9a0f45f8e.html</link>
+        <description>Author: Circa#5806 | Systems: gba</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/ac488ba9a0f45f8e.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/ac488ba9a0f45f8e.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

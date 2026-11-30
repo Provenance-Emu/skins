@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>yunginternet#6280 | EmuSkins</title>
+    <link>https://emuskins.com/authors/yunginternet-6280.html</link>
+    <description>Latest controller skins by yunginternet#6280</description>
+    <atom:link href="https://emuskins.com/authors/yunginternet-6280.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>DMG 01 Fullscreen GBC</title>
+        <link>https://emuskins.com/s/f263c244bbfba237.html</link>
+        <description>Author: yunginternet#6280 | Systems: gbc</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f263c244bbfba237.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f263c244bbfba237.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>DMG 01 GBC</title>
+        <link>https://emuskins.com/s/79738770f39cc688.html</link>
+        <description>Author: yunginternet#6280 | Systems: gbc</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/79738770f39cc688.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/79738770f39cc688.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>DMG 01 NES</title>
+        <link>https://emuskins.com/s/7f4d280afef68c0d.html</link>
+        <description>Author: yunginternet#6280 | Systems: nes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/7f4d280afef68c0d.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/7f4d280afef68c0d.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Famicom Green Buddha NES</title>
+        <link>https://emuskins.com/s/af245e3806b599e2.html</link>
+        <description>Author: yunginternet#6280 | Systems: nes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/af245e3806b599e2.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/af245e3806b599e2.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Famicom Nevermind NES</title>
+        <link>https://emuskins.com/s/f987346f97dbdadb.html</link>
+        <description>Author: yunginternet#6280 | Systems: nes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f987346f97dbdadb.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f987346f97dbdadb.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Famicom Red NES</title>
+        <link>https://emuskins.com/s/b6dc112331f60f55.html</link>
+        <description>Author: yunginternet#6280 | Systems: nes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b6dc112331f60f55.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/b6dc112331f60f55.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Famicom White Ranger NES</title>
+        <link>https://emuskins.com/s/9cf039dddef942ba.html</link>
+        <description>Author: yunginternet#6280 | Systems: nes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/9cf039dddef942ba.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/9cf039dddef942ba.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

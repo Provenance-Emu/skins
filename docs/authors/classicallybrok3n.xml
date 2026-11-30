@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Classicallybrok3n | EmuSkins</title>
+    <link>https://emuskins.com/authors/classicallybrok3n.html</link>
+    <description>Latest controller skins by Classicallybrok3n</description>
+    <atom:link href="https://emuskins.com/authors/classicallybrok3n.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>GAMEBOY ADVANCE MICRO</title>
+        <link>https://emuskins.com/s/f3c67e2b3c9c1bc2.html</link>
+        <description>Author: Classicallybrok3n | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f3c67e2b3c9c1bc2.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f3c67e2b3c9c1bc2.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

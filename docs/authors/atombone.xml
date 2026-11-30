@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>atombone | EmuSkins</title>
+    <link>https://emuskins.com/authors/atombone.html</link>
+    <description>Latest controller skins by atombone</description>
+    <atom:link href="https://emuskins.com/authors/atombone.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>NPXL_MD</title>
+        <link>https://emuskins.com/s/f179bce869082ecb.html</link>
+        <description>Author: atombone | Systems: genesis</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f179bce869082ecb.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f179bce869082ecb.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

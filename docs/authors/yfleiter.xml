@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>YFleiter | EmuSkins</title>
+    <link>https://emuskins.com/authors/yfleiter.html</link>
+    <description>Latest controller skins by YFleiter</description>
+    <atom:link href="https://emuskins.com/authors/yfleiter.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Minimal split screen</title>
+        <link>https://emuskins.com/s/680124f34592d74f.html</link>
+        <description>Author: YFleiter | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/680124f34592d74f.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/680124f34592d74f.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

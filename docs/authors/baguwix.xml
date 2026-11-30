@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Baguwix | EmuSkins</title>
+    <link>https://emuskins.com/authors/baguwix.html</link>
+    <description>Latest controller skins by Baguwix</description>
+    <atom:link href="https://emuskins.com/authors/baguwix.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Cherry DS iPad by Baguwix</title>
+        <link>https://emuskins.com/s/742df24bfcd8708c.html</link>
+        <description>Author: Baguwix | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/742df24bfcd8708c.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/742df24bfcd8708c.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Gray DS iPad by Baguwix</title>
+        <link>https://emuskins.com/s/4428c93240dea8ca.html</link>
+        <description>Author: Baguwix | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/4428c93240dea8ca.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/4428c93240dea8ca.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Nightmare NDS for iPad</title>
+        <link>https://emuskins.com/s/9bcca9afd628f54c.html</link>
+        <description>Author: Baguwix | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/9bcca9afd628f54c.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/9bcca9afd628f54c.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Pink DS iPad by Baguwix</title>
+        <link>https://emuskins.com/s/edfac7b428b26d0b.html</link>
+        <description>Author: Baguwix | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/edfac7b428b26d0b.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/edfac7b428b26d0b.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>White DS iPad by Baguwix</title>
+        <link>https://emuskins.com/s/b6405e141833e4e9.html</link>
+        <description>Author: Baguwix | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b6405e141833e4e9.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/b6405e141833e4e9.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>mavetchi | EmuSkins</title>
+    <link>https://emuskins.com/authors/mavetchi.html</link>
+    <description>Latest controller skins by mavetchi</description>
+    <atom:link href="https://emuskins.com/authors/mavetchi.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Flower 3DS Manic</title>
+        <link>https://emuskins.com/s/e9e694c8aa72f21f.html</link>
+        <description>Author: mavetchi | Systems: threeDS</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/e9e694c8aa72f21f.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/e9e694c8aa72f21f.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

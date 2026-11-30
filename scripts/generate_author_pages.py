@@ -25,6 +25,7 @@ from content_policy import mature_listing_html, report_link_html, split_mature  
 from share_meta import HOME_CARD, SITE_URL, author_card, breadcrumb_jsonld, head_meta  # noqa: E402
 import creator_pages  # noqa: E402
 import creator_profile_html as profile_html  # noqa: E402
+from generate_rss import build_feed  # noqa: E402
 import family_cards  # noqa: E402
 
 REPO_ROOT = Path(__file__).parent.parent
@@ -568,6 +569,7 @@ def generate_author_page(author_name, slug, sk_list, github_user=None, mature_co
             **card_meta,
         )
         + breadcrumb_jsonld([("EmuSkins", ""), ("Contributors", "authors/"), (author_name, f"authors/{slug}.html")])
+        + f'  <link rel="alternate" type="application/rss+xml" href="{SITE_URL}authors/{slug}.xml">\n'
         + profile_html.jsonld_script(profile_html.person_jsonld(profile, page_url))
         + '  <meta name="apple-itunes-app" content="app-id=1596862805">\n'
         '  <link rel="icon" href="../logo.svg" type="image/svg+xml">\n'
@@ -596,6 +598,7 @@ def generate_author_page(author_name, slug, sk_list, github_user=None, mature_co
         '  <div class="hero-actions">\n'
         '    <a href="../submit.html" class="btn btn-primary">&#10133; Submit Your Skin</a>\n'
         '    <a href="index.html" class="btn btn-outline">&#8592; All Authors</a>\n'
+        f'    <button type="button" class="btn btn-outline follow-toggle" data-creator="{slug}" hidden>Follow</button>\n'
         f'    {profile_html.claim_button_html(profile)}\n'
         '  </div>\n'
         f'  {profile_html.report_link_html(profile)}'
@@ -781,6 +784,10 @@ def main():
         html = generate_author_page(name, slug, sk_list, mature_count=mature_counts.get(slug, 0),
                                     profile=profile, lines=catalog.get("lines") or [])
         out_path.write_text(html, encoding="utf-8")
+        feed_url = f"{SITE_URL}authors/{slug}.xml"
+        feed = build_feed(sk_list, f"{name} | EmuSkins", f"Latest controller skins by {name}",
+                          feed_url, lines=catalog.get("lines"), page_url=f"{SITE_URL}authors/{slug}.html")
+        out_path.with_suffix(".xml").write_text(feed, encoding="utf-8")
         generated.append({
             "author": name,
             "slug": slug,
@@ -806,7 +813,8 @@ def main():
     # downloads hidden, or all skins removed by a repo opt-out, SkinKit#34).
     # Otherwise they linger with stale URLs.
     keep = {f"{g['slug']}.html" for g in generated} | {f"{old}.html" for old in redirects} | {"index.html"}
-    for stale in sorted(AUTHORS_DIR.glob("*.html")):
+    keep.update(f"{slug}.xml" for slug in groups)
+    for stale in sorted([*AUTHORS_DIR.glob("*.html"), *AUTHORS_DIR.glob("*.xml")]):
         if stale.name not in keep:
             stale.unlink()
             print(f"  Removed: authors/{stale.name}  (no longer in catalog)")

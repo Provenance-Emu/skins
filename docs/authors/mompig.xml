@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>mompig | EmuSkins</title>
+    <link>https://emuskins.com/authors/mompig.html</link>
+    <description>Latest controller skins by mompig</description>
+    <atom:link href="https://emuskins.com/authors/mompig.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>8bitDo Flip Pad for DS</title>
+        <link>https://emuskins.com/s/99cf8596627f95a5.html</link>
+        <description>Author: mompig | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/99cf8596627f95a5.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/99cf8596627f95a5.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

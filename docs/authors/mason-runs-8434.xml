@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>mason.runs#8434 | EmuSkins</title>
+    <link>https://emuskins.com/authors/mason-runs-8434.html</link>
+    <description>Latest controller skins by mason.runs#8434</description>
+    <atom:link href="https://emuskins.com/authors/mason-runs-8434.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>DBZ GBA</title>
+        <link>https://emuskins.com/s/824856ccb572bd99.html</link>
+        <description>Author: mason.runs#8434 | Systems: gba</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/824856ccb572bd99.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/824856ccb572bd99.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Simple SNES</title>
+        <link>https://emuskins.com/s/1eeb014a83a661f0.html</link>
+        <description>Author: mason.runs#8434 | Systems: snes</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/1eeb014a83a661f0.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/1eeb014a83a661f0.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

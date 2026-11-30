@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>bpmarkowitz | EmuSkins</title>
+    <link>https://emuskins.com/authors/bpmarkowitz.html</link>
+    <description>Latest controller skins by bpmarkowitz</description>
+    <atom:link href="https://emuskins.com/authors/bpmarkowitz.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Void DS Controller Skin for iPhone Duo</title>
+        <link>https://emuskins.com/s/b74da1fa91792afc.html</link>
+        <description>Author: bpmarkowitz | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b74da1fa91792afc.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/b74da1fa91792afc.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

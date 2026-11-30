@@ -67,12 +67,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://emuskins.com/feed.xml</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
     <loc>https://emuskins.com/systems/dreamcast.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>

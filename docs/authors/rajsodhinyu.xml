@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>rajsodhinyu | EmuSkins</title>
+    <link>https://emuskins.com/authors/rajsodhinyu.html</link>
+    <description>Latest controller skins by rajsodhinyu</description>
+    <atom:link href="https://emuskins.com/authors/rajsodhinyu.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Joystick (Pink)</title>
+        <link>https://emuskins.com/s/1efc5ce12c601999.html</link>
+        <description>Author: rajsodhinyu | Systems: nds</description>
+        <pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/1efc5ce12c601999.html</guid>
+        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/1efc5ce12c601999.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

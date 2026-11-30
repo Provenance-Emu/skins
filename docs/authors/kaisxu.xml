@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>kaisxu | EmuSkins</title>
+    <link>https://emuskins.com/authors/kaisxu.html</link>
+    <description>Latest controller skins by kaisxu</description>
+    <atom:link href="https://emuskins.com/authors/kaisxu.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>OneButton — DS (menu-only, 2 screen layouts)</title>
+        <link>https://emuskins.com/s/126a3e60073bf17d.html</link>
+        <description>Author: kaisxu | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/126a3e60073bf17d.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/126a3e60073bf17d.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>OneButton — GBA (menu-only, for controllers)</title>
+        <link>https://emuskins.com/s/f718035a114dd4b8.html</link>
+        <description>Author: kaisxu | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f718035a114dd4b8.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/f718035a114dd4b8.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

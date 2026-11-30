@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Theziggy | EmuSkins</title>
+    <link>https://emuskins.com/authors/theziggy.html</link>
+    <description>Latest controller skins by Theziggy</description>
+    <atom:link href="https://emuskins.com/authors/theziggy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Duo Arctic Pearl (GBA)</title>
+        <link>https://emuskins.com/s/cfff464e12f8bb06.html</link>
+        <description>Author: Theziggy | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/cfff464e12f8bb06.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/cfff464e12f8bb06.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Duo Glacier (GBA)</title>
+        <link>https://emuskins.com/s/2c4647a2cac0a821.html</link>
+        <description>Author: Theziggy | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/2c4647a2cac0a821.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/2c4647a2cac0a821.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Duo Indigo (GBA)</title>
+        <link>https://emuskins.com/s/60331f87bc62bf9b.html</link>
+        <description>Author: Theziggy | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/60331f87bc62bf9b.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/60331f87bc62bf9b.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Duo Kuro (GBA)</title>
+        <link>https://emuskins.com/s/5b393cf9a096a7c8.html</link>
+        <description>Author: Theziggy | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/5b393cf9a096a7c8.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/5b393cf9a096a7c8.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Gameboy Advance iPhone Duo support</title>
+        <link>https://emuskins.com/s/8238aa805f091d70.html</link>
+        <description>Author: Theziggy | Systems: gba</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/8238aa805f091d70.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/8238aa805f091d70.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>

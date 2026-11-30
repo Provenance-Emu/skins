@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>jellykebab | EmuSkins</title>
+    <link>https://emuskins.com/authors/jellykebab.html</link>
+    <description>Latest controller skins by jellykebab</description>
+    <atom:link href="https://emuskins.com/authors/jellykebab.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>MARIO KARTED DS — MARIO KARTED - D-PAD</title>
+        <link>https://emuskins.com/s/2a5ba6a513610b68.html</link>
+        <description>Author: jellykebab | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/2a5ba6a513610b68.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/2a5ba6a513610b68.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>MARIO KARTED DS — MARIO KARTED - JOYSTICK</title>
+        <link>https://emuskins.com/s/20930908287ca9dd.html</link>
+        <description>Author: jellykebab | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/20930908287ca9dd.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/20930908287ca9dd.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Unova PokeDS</title>
+        <link>https://emuskins.com/s/6d5652f3887eaa72.html</link>
+        <description>Author: jellykebab | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/6d5652f3887eaa72.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/6d5652f3887eaa72.png" type="image/png" length="0"/>
+    </item>
+    <item>
+        <title>Hero's Amplifier</title>
+        <link>https://emuskins.com/s/5f3736693dbd9346.html</link>
+        <description>Author: jellykebab | Systems: nds</description>
+        <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/5f3736693dbd9346.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/5f3736693dbd9346.png" type="image/png" length="0"/>
+    </item>
+  </channel>
+</rss>
