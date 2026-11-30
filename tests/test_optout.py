@@ -653,3 +653,13 @@ class TestLineRules:
         mine = self.add_rules(tree, "alice-set", "alice/skins")
         out = run_it(ctx(), self.owner_api(), tree, dry_run=True)
         assert out["lineRulesRemoved"] == ["alice-set.json"] and mine.exists()
+
+
+def test_removal_recognizes_only_the_skins_own_creator_mirror():
+    sid = "aaaa00000000000f"
+    entry = {"id": sid, "author": "TheMameKing"}
+    for tag in ("mirror-themameking-4", "mirror-other-4", "creators"):
+        asset = f"{sid}.manicskin"
+        entry["downloadURL"] = f"https://github.com/Provenance-Emu/skins/releases/download/{tag}/{asset}"
+        assert ((tag, asset) in po.release_assets(entry)) == (tag == "mirror-themameking-4")
+        assert po.release_assets(entry, {sid}) == []
