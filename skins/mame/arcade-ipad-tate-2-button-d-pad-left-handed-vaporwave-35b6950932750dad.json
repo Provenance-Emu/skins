@@ -16,8 +16,8 @@
   "fileSize": 1423972,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c8b4185c32f8c619",
+  "groupOrder": 4728,
   "id": "35b6950932750dad",
   "name": "Arcade iPad Tate 2-Button D-Pad Left-Handed - Vaporwave",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/35b6950932750dad.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.2.Button.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.2.Button.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Vaporwave"
 }

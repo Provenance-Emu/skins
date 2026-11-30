@@ -16,8 +16,8 @@
   "fileSize": 1638092,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e50a7d7da27befcc",
+  "groupOrder": 4065,
   "id": "82c6f34b21aea07a",
   "name": "Arcade iPad 2-Button Tabletop D-Pad Left-Handed - Crimson Classic",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/82c6f34b21aea07a.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Crimson Classic"
 }

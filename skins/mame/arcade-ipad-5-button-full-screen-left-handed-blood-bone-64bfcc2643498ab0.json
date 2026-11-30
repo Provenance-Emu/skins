@@ -16,8 +16,8 @@
   "fileSize": 1268389,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e8b9e879afed8449",
+  "groupOrder": 4392,
   "id": "64bfcc2643498ab0",
   "name": "Arcade iPad 5-Button Full Screen Left-Handed - Blood & Bone",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/64bfcc2643498ab0.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.5.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.5.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Blood & Bone"
 }

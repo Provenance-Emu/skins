@@ -16,8 +16,8 @@
   "fileSize": 1567766,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "5af07f4eb8d9ab70",
+  "groupOrder": 4033,
   "id": "e7f1809f2a18c808",
   "name": "Arcade iPad 2-Button Handheld D-Pad Left-Handed - Sakura",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/e7f1809f2a18c808.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.2.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
 }

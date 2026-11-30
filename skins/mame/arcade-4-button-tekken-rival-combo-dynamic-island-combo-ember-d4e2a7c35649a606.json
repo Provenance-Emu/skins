@@ -16,8 +16,8 @@
   "fileSize": 1659297,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "1becb67d169d37f3",
+  "groupOrder": 3659,
   "id": "d4e2a7c35649a606",
   "name": "Arcade 4-Button Tekken-Rival Combo Dynamic Island - Combo Ember",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/d4e2a7c35649a606.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/4-Button.Tekken-Rival.Combo.Dynamic.Island.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/4-Button.Tekken-Rival.Combo.Dynamic.Island.zip",
+  "variantLabel": "Combo Ember"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1354004,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b8380a057adb80a1",
+  "groupOrder": 4430,
   "id": "53b7b2d58fc18d72",
   "name": "Arcade iPad 5-Button Handheld D-Pad Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/53b7b2d58fc18d72.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.5.Button.Handheld.D-Pad.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

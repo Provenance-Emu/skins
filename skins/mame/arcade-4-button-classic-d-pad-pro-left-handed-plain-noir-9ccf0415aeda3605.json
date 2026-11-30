@@ -16,8 +16,8 @@
   "fileSize": 1057392,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "bfdaaf287e4129b6",
+  "groupOrder": 3599,
   "id": "9ccf0415aeda3605",
   "name": "Arcade 4-Button Classic D-Pad Pro Left-Handed - Plain Noir",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/9ccf0415aeda3605.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
 }

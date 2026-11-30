@@ -16,8 +16,8 @@
   "fileSize": 1417975,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c4c0c77f550145e9",
+  "groupOrder": 4539,
   "id": "cf4f5fb7510e40c6",
   "name": "Arcade iPad 6-Button Full Screen Left-Handed - Sakura",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/cf4f5fb7510e40c6.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.6.Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.6.Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
 }

@@ -16,8 +16,8 @@
   "fileSize": 2060565,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "8a8b16462c2dc42c",
+  "groupOrder": 4484,
   "id": "748636499fbc3877",
   "name": "Arcade iPad 5-Button Tabletop Left-Handed - Cyber Teal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/748636499fbc3877.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.5.Button.Tabletop.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.5.Button.Tabletop.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
 }

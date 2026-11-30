@@ -16,8 +16,8 @@
   "fileSize": 1864891,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "f9b393678f137fc1",
+  "groupOrder": 4323,
   "id": "2d2e9b05aec9c9ac",
   "name": "Arcade iPad 4-Button Handheld Left-Handed - Vaporwave",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/2d2e9b05aec9c9ac.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Handheld.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Handheld.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Vaporwave"
 }

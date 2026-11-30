@@ -16,8 +16,8 @@
   "fileSize": 1412517,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "fac4d839569b0514",
+  "groupOrder": 3786,
   "id": "13816ba3cca53b13",
   "name": "Arcade 6-Button D-Pad Pro Left-Handed - Plain (No Glow)",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/13816ba3cca53b13.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Plain (No Glow)"
 }

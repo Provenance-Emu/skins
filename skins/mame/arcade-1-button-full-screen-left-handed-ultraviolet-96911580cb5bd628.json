@@ -16,8 +16,8 @@
   "fileSize": 1296615,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "76ae6aef1d74628d",
+  "groupOrder": 3364,
   "id": "96911580cb5bd628",
   "name": "Arcade 1-Button Full Screen Left-Handed - Ultraviolet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/96911580cb5bd628.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Ultraviolet"
 }

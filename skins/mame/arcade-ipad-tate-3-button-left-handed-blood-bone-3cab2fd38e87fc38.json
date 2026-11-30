@@ -16,8 +16,8 @@
   "fileSize": 1449487,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "cb510cc3cfb101b8",
+  "groupOrder": 4810,
   "id": "3cab2fd38e87fc38",
   "name": "Arcade iPad Tate 3-Button Left-Handed - Blood & Bone",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/3cab2fd38e87fc38.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.3.Button.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.3.Button.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Blood & Bone"
 }

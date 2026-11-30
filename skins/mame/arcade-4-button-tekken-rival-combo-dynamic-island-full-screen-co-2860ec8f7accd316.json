@@ -16,8 +16,8 @@
   "fileSize": 1684934,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "892438ef8467f75b",
+  "groupOrder": 3663,
   "id": "2860ec8f7accd316",
   "name": "Arcade 4-Button Tekken-Rival Combo Dynamic Island Full Screen - Combo Gold",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/2860ec8f7accd316.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/4-Button.Tekken-Rival.Combo.Dynamic.Island.Full.Screen.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/4-Button.Tekken-Rival.Combo.Dynamic.Island.Full.Screen.zip",
+  "variantLabel": "Combo Gold"
 }

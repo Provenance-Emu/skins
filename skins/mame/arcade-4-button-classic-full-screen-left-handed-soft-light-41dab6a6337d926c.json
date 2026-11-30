@@ -16,8 +16,8 @@
   "fileSize": 1250510,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e1c81fb77b5c5167",
+  "groupOrder": 3626,
   "id": "41dab6a6337d926c",
   "name": "Arcade 4-Button Classic Full Screen Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/41dab6a6337d926c.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Full.Screen.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Full.Screen.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

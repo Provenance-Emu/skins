@@ -16,8 +16,8 @@
   "fileSize": 1536663,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "08882be33c854a84",
+  "groupOrder": 3651,
   "id": "0d907d9d57bc5f24",
   "name": "Arcade 4-Button Classic Pro Left-Handed - Vaporwave",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/0d907d9d57bc5f24.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Vaporwave"
 }

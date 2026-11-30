@@ -16,8 +16,8 @@
   "fileSize": 1045959,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "ed7b31d5a772cf34",
+  "groupOrder": 3857,
   "id": "3e9b37f2d0a8ff19",
   "name": "Arcade iPad 1-Button Full Screen D-Pad Left-Handed - Sakura",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/3e9b37f2d0a8ff19.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.1.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.1.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
 }

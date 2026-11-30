@@ -16,8 +16,8 @@
   "fileSize": 1416983,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e1c81fb77b5c5167",
+  "groupOrder": 3625,
   "id": "ecc698b3d87e36d5",
   "name": "Arcade 4-Button Classic Full Screen Left-Handed - Sakura",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/ecc698b3d87e36d5.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Sakura"
 }

@@ -16,8 +16,8 @@
   "fileSize": 2748071,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b8047001576ca7a0",
+  "groupOrder": 3524,
   "id": "8ae9b0e349826e72",
   "name": "Arcade 3-Button Full Screen Left-Handed - Completely Rainbow",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/8ae9b0e349826e72.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/3-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/3-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Completely Rainbow"
 }

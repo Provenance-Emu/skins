@@ -16,8 +16,8 @@
   "fileSize": 1613303,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "289cc77c5c22f6d1",
+  "groupOrder": 4599,
   "id": "8669e9dcf9a4834e",
   "name": "Arcade iPad 6-Button Tabletop D-Pad Left-Handed - Noir Mono",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/8669e9dcf9a4834e.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
 }

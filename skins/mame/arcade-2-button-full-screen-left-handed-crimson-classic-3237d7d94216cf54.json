@@ -16,8 +16,8 @@
   "fileSize": 1349687,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "9a74a097eb6dd8ff",
+  "groupOrder": 3437,
   "id": "3237d7d94216cf54",
   "name": "Arcade 2-Button Full Screen Left-Handed - Crimson Classic",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/3237d7d94216cf54.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Crimson Classic"
 }

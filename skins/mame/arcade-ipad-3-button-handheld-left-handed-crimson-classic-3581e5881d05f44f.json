@@ -16,8 +16,8 @@
   "fileSize": 1767931,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "a49192c69abb741c",
+  "groupOrder": 4175,
   "id": "3581e5881d05f44f",
   "name": "Arcade iPad 3-Button Handheld Left-Handed - Crimson Classic",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/3581e5881d05f44f.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Handheld.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Handheld.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Crimson Classic"
 }

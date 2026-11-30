@@ -16,8 +16,8 @@
   "fileSize": 1467419,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e1c81fb77b5c5167",
+  "groupOrder": 3630,
   "id": "1aa47822386d451c",
   "name": "Arcade 4-Button Classic Full Screen Left-Handed - Whiskey",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/1aa47822386d451c.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Whiskey"
 }

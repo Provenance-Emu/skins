@@ -16,8 +16,8 @@
   "fileSize": 1539599,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "d35405d941c8af56",
+  "groupOrder": 4757,
   "id": "690a36fb7b3f07da",
   "name": "Arcade iPad Tate 2-Button Left-Handed - Rose Gold",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/690a36fb7b3f07da.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.2.Button.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.2.Button.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
 }

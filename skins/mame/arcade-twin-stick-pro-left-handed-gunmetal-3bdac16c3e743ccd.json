@@ -16,8 +16,8 @@
   "fileSize": 1288919,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "0178348e1300e15c",
+  "groupOrder": 5014,
   "id": "3bdac16c3e743ccd",
   "name": "Arcade Twin Stick Pro Left-Handed - Gunmetal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/3bdac16c3e743ccd.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Gunmetal"
 }

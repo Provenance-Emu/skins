@@ -16,8 +16,8 @@
   "fileSize": 1335915,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "0178348e1300e15c",
+  "groupOrder": 5016,
   "id": "71b9de63d5fb90a6",
   "name": "Arcade Twin Stick Pro Left-Handed - Nightfall Purple",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/71b9de63d5fb90a6.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Nightfall Purple"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1475690,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "43f13079b8b22f40",
+  "groupOrder": 4877,
   "id": "ead954c6464e2347",
   "name": "Arcade iPad Tate 4-Button Left-Handed - Classic Cabinet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/ead954c6464e2347.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.4.Button.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.4.Button.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
 }

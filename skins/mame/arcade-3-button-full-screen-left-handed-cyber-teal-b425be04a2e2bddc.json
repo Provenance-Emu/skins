@@ -16,8 +16,8 @@
   "fileSize": 1406784,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b8047001576ca7a0",
+  "groupOrder": 3526,
   "id": "b425be04a2e2bddc",
   "name": "Arcade 3-Button Full Screen Left-Handed - Cyber Teal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/b425be04a2e2bddc.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/3-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/3-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Cyber Teal"
 }

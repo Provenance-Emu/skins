@@ -16,8 +16,8 @@
   "fileSize": 1268870,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "a8af63f0f9c96aea",
+  "groupOrder": 3931,
   "id": "2ab9dc3e424d40d4",
   "name": "Arcade iPad 1-Button Tabletop D-Pad Left-Handed - Classic Cabinet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/2ab9dc3e424d40d4.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.1.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.1.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
 }

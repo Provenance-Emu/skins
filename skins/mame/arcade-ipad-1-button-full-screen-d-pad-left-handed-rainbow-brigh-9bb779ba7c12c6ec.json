@@ -16,8 +16,8 @@
   "fileSize": 1111176,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "ed7b31d5a772cf34",
+  "groupOrder": 3854,
   "id": "9bb779ba7c12c6ec",
   "name": "Arcade iPad 1-Button Full Screen D-Pad Left-Handed - Rainbow Bright",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/9bb779ba7c12c6ec.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.1.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.1.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rainbow Bright"
 }

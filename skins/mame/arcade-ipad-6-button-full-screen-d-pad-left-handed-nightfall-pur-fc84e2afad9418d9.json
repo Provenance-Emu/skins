@@ -16,8 +16,8 @@
   "fileSize": 1333620,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "ce0195013cf0f92d",
+  "groupOrder": 4510,
   "id": "fc84e2afad9418d9",
   "name": "Arcade iPad 6-Button Full Screen D-Pad Left-Handed - Nightfall Purple",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/fc84e2afad9418d9.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
 }

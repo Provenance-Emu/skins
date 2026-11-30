@@ -16,8 +16,8 @@
   "fileSize": 1459535,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7436e2716a91f8e6",
+  "groupOrder": 3799,
   "id": "48fc86de6340993f",
   "name": "Arcade 6-Button Full Screen Left-Handed - Classic Cabinet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/48fc86de6340993f.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Classic Cabinet"
 }

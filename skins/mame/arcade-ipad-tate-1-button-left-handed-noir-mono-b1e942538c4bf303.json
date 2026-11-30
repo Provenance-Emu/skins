@@ -16,8 +16,8 @@
   "fileSize": 1268384,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "99126b32c56a7661",
+  "groupOrder": 4687,
   "id": "b1e942538c4bf303",
   "name": "Arcade iPad Tate 1-Button Left-Handed - Noir Mono",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/b1e942538c4bf303.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.1.Button.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.1.Button.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
 }

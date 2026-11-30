@@ -16,8 +16,8 @@
   "fileSize": 1336511,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "0b3b014c8c1b4fb1",
+  "groupOrder": 3688,
   "id": "67d80389526de851",
   "name": "Arcade 5-Button D-Pad Pro Left-Handed - Blood & Bone",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/67d80389526de851.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Blood & Bone"
 }

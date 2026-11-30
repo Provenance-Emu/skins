@@ -16,8 +16,8 @@
   "fileSize": 1374679,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "afc9b9afbf2595d1",
+  "groupOrder": 4670,
   "id": "326e69b8171bd6ad",
   "name": "Arcade iPad Tate 1-Button D-Pad - Royal Blue",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/326e69b8171bd6ad.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.1.Button.D-Pad.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.1.Button.D-Pad.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
 }

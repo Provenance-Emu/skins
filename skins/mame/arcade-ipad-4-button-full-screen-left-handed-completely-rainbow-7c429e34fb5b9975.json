@@ -16,8 +16,8 @@
   "fileSize": 2361232,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "a74cb021a62a8209",
+  "groupOrder": 4262,
   "id": "7c429e34fb5b9975",
   "name": "Arcade iPad 4-Button Full Screen Left-Handed - Completely Rainbow",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/7c429e34fb5b9975.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Completely Rainbow"
 }

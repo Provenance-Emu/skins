@@ -16,8 +16,8 @@
   "fileSize": 1169474,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "662e4066b8c690c8",
+  "groupOrder": 3865,
   "id": "b90a6e00877e7853",
   "name": "Arcade iPad 1-Button Full Screen Left-Handed - Classic Cabinet",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/b90a6e00877e7853.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
 }

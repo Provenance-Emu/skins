@@ -16,8 +16,8 @@
   "fileSize": 1580782,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b82f287c43627cb6",
+  "groupOrder": 3918,
   "id": "f3b0a3eb37f62abe",
   "name": "Arcade iPad 1-Button Handheld Left-Handed - Plain (No Glow)",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/f3b0a3eb37f62abe.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Handheld.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Handheld.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Plain (No Glow)"
 }

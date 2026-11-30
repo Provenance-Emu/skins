@@ -16,8 +16,8 @@
   "fileSize": 1779684,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "1becb67d169d37f3",
+  "groupOrder": 3661,
   "id": "5eff2207cd3d27b1",
   "name": "Arcade 4-Button Tekken-Rival Combo Dynamic Island - Combo Neon",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/5eff2207cd3d27b1.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/4-Button.Tekken-Rival.Combo.Dynamic.Island.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/4-Button.Tekken-Rival.Combo.Dynamic.Island.zip",
+  "variantLabel": "Combo Neon"
 }

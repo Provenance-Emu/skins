@@ -16,8 +16,8 @@
   "fileSize": 1141315,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "61d124adfdb61781",
+  "groupOrder": 3308,
   "id": "4d747642da43572c",
   "name": "Arcade 1-Button D-Pad Full Screen Left-Handed - Gunmetal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/4d747642da43572c.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
 }

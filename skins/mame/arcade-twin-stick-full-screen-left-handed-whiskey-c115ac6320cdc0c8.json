@@ -16,8 +16,8 @@
   "fileSize": 1212073,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "48015b09b9230b2f",
+  "groupOrder": 5006,
   "id": "c115ac6320cdc0c8",
   "name": "Arcade Twin Stick Full Screen Left-Handed - Whiskey",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/c115ac6320cdc0c8.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Whiskey"
 }

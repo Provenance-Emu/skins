@@ -16,8 +16,8 @@
   "fileSize": 838330,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "61d124adfdb61781",
+  "groupOrder": 3313,
   "id": "7c80b21496c61c0a",
   "name": "Arcade 1-Button D-Pad Full Screen Left-Handed - Plain Noir",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/7c80b21496c61c0a.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
 }

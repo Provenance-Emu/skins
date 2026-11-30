@@ -16,8 +16,8 @@
   "fileSize": 1693044,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "43f13079b8b22f40",
+  "groupOrder": 4884,
   "id": "d7ed7425ace5771c",
   "name": "Arcade iPad Tate 4-Button Left-Handed - Nightfall Purple",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/d7ed7425ace5771c.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.4.Button.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.4.Button.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1576078,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "08882be33c854a84",
+  "groupOrder": 3649,
   "id": "bbd15968f4639a46",
   "name": "Arcade 4-Button Classic Pro Left-Handed - Synthwave Sunset",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/bbd15968f4639a46.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Synthwave Sunset"
 }

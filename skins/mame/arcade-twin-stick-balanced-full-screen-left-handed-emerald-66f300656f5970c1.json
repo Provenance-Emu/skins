@@ -16,8 +16,8 @@
   "fileSize": 1160960,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "10e9723296b3f0a1",
+  "groupOrder": 4947,
   "id": "66f300656f5970c1",
   "name": "Arcade Twin Stick Balanced Full Screen Left-Handed - Emerald",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/66f300656f5970c1.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/Twin.Stick.Balanced.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/extras/Twin.Stick.Balanced.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Emerald"
 }

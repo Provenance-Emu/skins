@@ -16,8 +16,8 @@
   "fileSize": 1412914,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7ed8930db0a10ed6",
+  "groupOrder": 4056,
   "id": "22311787b7ffda31",
   "name": "Arcade iPad 2-Button Handheld Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/22311787b7ffda31.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Handheld.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Handheld.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

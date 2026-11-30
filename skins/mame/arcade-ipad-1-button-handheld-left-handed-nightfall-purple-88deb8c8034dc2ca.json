@@ -16,8 +16,8 @@
   "fileSize": 1744447,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b82f287c43627cb6",
+  "groupOrder": 3916,
   "id": "88deb8c8034dc2ca",
   "name": "Arcade iPad 1-Button Handheld Left-Handed - Nightfall Purple",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/88deb8c8034dc2ca.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Handheld.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.1.Button.Handheld.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
 }

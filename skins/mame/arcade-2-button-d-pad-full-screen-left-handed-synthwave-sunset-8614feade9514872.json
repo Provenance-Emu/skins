@@ -16,8 +16,8 @@
   "fileSize": 1248472,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "b411e6d0207deac3",
+  "groupOrder": 3407,
   "id": "8614feade9514872",
   "name": "Arcade 2-Button D-Pad Full Screen Left-Handed - Synthwave Sunset",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/8614feade9514872.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1217321,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "bfdaaf287e4129b6",
+  "groupOrder": 3587,
   "id": "f861560da774dd4d",
   "name": "Arcade 4-Button Classic D-Pad Pro Left-Handed - Blackout",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/f861560da774dd4d.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.D-Pad.Pro.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.D-Pad.Pro.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Blackout"
 }

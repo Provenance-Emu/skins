@@ -16,8 +16,8 @@
   "fileSize": 1509108,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "dc5d9761bcee1c34",
+  "groupOrder": 3724,
   "id": "5af0e7b63d2524b1",
   "name": "Arcade 5-Button Full Screen Left-Handed - Royal Blue",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/5af0e7b63d2524b1.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Royal Blue"
 }

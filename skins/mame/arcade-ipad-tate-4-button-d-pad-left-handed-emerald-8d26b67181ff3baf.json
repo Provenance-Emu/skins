@@ -16,8 +16,8 @@
   "fileSize": 1519741,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "a891bdb11b578110",
+  "groupOrder": 4846,
   "id": "8d26b67181ff3baf",
   "name": "Arcade iPad Tate 4-Button D-Pad Left-Handed - Emerald",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/8d26b67181ff3baf.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.4.Button.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.4.Button.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Emerald"
 }

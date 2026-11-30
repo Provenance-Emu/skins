@@ -16,8 +16,8 @@
   "fileSize": 1472694,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "8a2fdc0510324b09",
+  "groupOrder": 4778,
   "id": "b7bbad45edcd4177",
   "name": "Arcade iPad Tate 3-Button D-Pad Left-Handed - Crimson Classic",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/b7bbad45edcd4177.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.3.Button.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.3.Button.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Crimson Classic"
 }

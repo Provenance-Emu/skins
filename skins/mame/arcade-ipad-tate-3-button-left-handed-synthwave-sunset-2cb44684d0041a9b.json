@@ -16,8 +16,8 @@
   "fileSize": 1624963,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "cb510cc3cfb101b8",
+  "groupOrder": 4827,
   "id": "2cb44684d0041a9b",
   "name": "Arcade iPad Tate 3-Button Left-Handed - Synthwave Sunset",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/2cb44684d0041a9b.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.3.Button.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Tate.3.Button.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
 }

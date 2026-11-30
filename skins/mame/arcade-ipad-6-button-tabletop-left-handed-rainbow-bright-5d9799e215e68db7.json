@@ -16,8 +16,8 @@
   "fileSize": 2048705,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "ca0430e3df86e2bb",
+  "groupOrder": 4624,
   "id": "5d9799e215e68db7",
   "name": "Arcade iPad 6-Button Tabletop Left-Handed - Rainbow Bright",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/5d9799e215e68db7.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.6.Button.Tabletop.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.6.Button.Tabletop.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rainbow Bright"
 }

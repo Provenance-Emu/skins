@@ -16,8 +16,8 @@
   "fileSize": 1523035,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "8102de00b00e16f5",
+  "groupOrder": 4839,
   "id": "2ae58bb6c125bbfa",
   "name": "Arcade iPad Tate 4-Button D-Pad - Hot Pink",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/2ae58bb6c125bbfa.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.4.Button.D-Pad.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.4.Button.D-Pad.Zip.-.Part.2.zip",
+  "variantLabel": "Hot Pink"
 }

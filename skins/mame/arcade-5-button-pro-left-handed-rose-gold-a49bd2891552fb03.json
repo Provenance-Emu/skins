@@ -16,8 +16,8 @@
   "fileSize": 1545274,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "2b7718d8f9c755d0",
+  "groupOrder": 3745,
   "id": "a49bd2891552fb03",
   "name": "Arcade 5-Button Pro Left-Handed - Rose Gold",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/a49bd2891552fb03.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Rose Gold"
 }

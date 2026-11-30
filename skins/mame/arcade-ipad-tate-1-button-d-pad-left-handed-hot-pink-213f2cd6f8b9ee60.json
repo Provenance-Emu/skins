@@ -16,8 +16,8 @@
   "fileSize": 1352058,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "edd419cdbe01329c",
+  "groupOrder": 4650,
   "id": "213f2cd6f8b9ee60",
   "name": "Arcade iPad Tate 1-Button D-Pad Left-Handed - Hot Pink",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/213f2cd6f8b9ee60.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.1.Button.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.1.Button.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Hot Pink"
 }

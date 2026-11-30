@@ -16,8 +16,8 @@
   "fileSize": 1213484,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "0a5050e8ebd2f272",
+  "groupOrder": 4903,
   "id": "45f5f0b8b4e2df14",
   "name": "Arcade iPad Twin Stick Full Screen Left-Handed - Emerald",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/45f5f0b8b4e2df14.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Emerald"
 }

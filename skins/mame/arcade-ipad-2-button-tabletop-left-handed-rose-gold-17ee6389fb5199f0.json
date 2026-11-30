@@ -16,8 +16,8 @@
   "fileSize": 1772892,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "beaa65e0edce6e91",
+  "groupOrder": 4097,
   "id": "17ee6389fb5199f0",
   "name": "Arcade iPad 2-Button Tabletop Left-Handed - Rose Gold",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/17ee6389fb5199f0.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Tabletop.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.2.Button.Tabletop.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
 }

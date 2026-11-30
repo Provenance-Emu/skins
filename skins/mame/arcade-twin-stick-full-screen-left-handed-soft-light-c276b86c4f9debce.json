@@ -16,8 +16,8 @@
   "fileSize": 1006407,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "48015b09b9230b2f",
+  "groupOrder": 5002,
   "id": "c276b86c4f9debce",
   "name": "Arcade Twin Stick Full Screen Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/c276b86c4f9debce.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

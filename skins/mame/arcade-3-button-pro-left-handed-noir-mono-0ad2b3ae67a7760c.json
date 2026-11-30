@@ -16,8 +16,8 @@
   "fileSize": 1210747,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "8c0ac7f6903a8e37",
+  "groupOrder": 3553,
   "id": "0ad2b3ae67a7760c",
   "name": "Arcade 3-Button Pro Left-Handed - Noir Mono",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/0ad2b3ae67a7760c.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/3-Button.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/3-Button.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
 }

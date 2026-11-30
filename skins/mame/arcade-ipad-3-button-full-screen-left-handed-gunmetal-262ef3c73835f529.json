@@ -16,8 +16,8 @@
   "fileSize": 1284035,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7b0b150468b04e11",
+  "groupOrder": 4134,
   "id": "262ef3c73835f529",
   "name": "Arcade iPad 3-Button Full Screen Left-Handed - Gunmetal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/262ef3c73835f529.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
 }

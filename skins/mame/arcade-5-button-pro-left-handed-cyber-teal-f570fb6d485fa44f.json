@@ -16,8 +16,8 @@
   "fileSize": 1607725,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "2b7718d8f9c755d0",
+  "groupOrder": 3736,
   "id": "f570fb6d485fa44f",
   "name": "Arcade 5-Button Pro Left-Handed - Cyber Teal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/f570fb6d485fa44f.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Cyber Teal"
 }

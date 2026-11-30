@@ -16,8 +16,8 @@
   "fileSize": 1477638,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "8a2fdc0510324b09",
+  "groupOrder": 4795,
   "id": "00b68a30b05ca44e",
   "name": "Arcade iPad Tate 3-Button D-Pad Left-Handed - Whiskey",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/00b68a30b05ca44e.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.3.Button.D-Pad.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.Tate.3.Button.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Whiskey"
 }

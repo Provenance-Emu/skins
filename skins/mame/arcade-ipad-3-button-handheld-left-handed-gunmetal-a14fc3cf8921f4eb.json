@@ -16,8 +16,8 @@
   "fileSize": 1750422,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "a49192c69abb741c",
+  "groupOrder": 4178,
   "id": "a14fc3cf8921f4eb",
   "name": "Arcade iPad 3-Button Handheld Left-Handed - Gunmetal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/a14fc3cf8921f4eb.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Handheld.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Handheld.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
 }

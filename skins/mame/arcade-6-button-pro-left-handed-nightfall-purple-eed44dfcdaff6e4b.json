@@ -16,8 +16,8 @@
   "fileSize": 1671663,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e09d2ea1b6211051",
+  "groupOrder": 3828,
   "id": "eed44dfcdaff6e4b",
   "name": "Arcade 6-Button Pro Left-Handed - Nightfall Purple",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/eed44dfcdaff6e4b.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Pro.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.Pro.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Nightfall Purple"
 }

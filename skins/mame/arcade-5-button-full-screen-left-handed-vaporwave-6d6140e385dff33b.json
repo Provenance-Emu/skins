@@ -16,8 +16,8 @@
   "fileSize": 1457025,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "dc5d9761bcee1c34",
+  "groupOrder": 3729,
   "id": "6d6140e385dff33b",
   "name": "Arcade 5-Button Full Screen Left-Handed - Vaporwave",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/6d6140e385dff33b.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Vaporwave"
 }

@@ -16,8 +16,8 @@
   "fileSize": 1465887,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "e1c81fb77b5c5167",
+  "groupOrder": 3615,
   "id": "df46deba3677db5b",
   "name": "Arcade 4-Button Classic Full Screen Left-Handed - Emerald",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/df46deba3677db5b.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/4-Button.Classic.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Emerald"
 }

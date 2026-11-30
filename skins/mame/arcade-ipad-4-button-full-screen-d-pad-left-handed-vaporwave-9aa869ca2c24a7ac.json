@@ -16,8 +16,8 @@
   "fileSize": 1250351,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "cee891ff7cb38292",
+  "groupOrder": 4257,
   "id": "9aa869ca2c24a7ac",
   "name": "Arcade iPad 4-Button Full Screen D-Pad Left-Handed - Vaporwave",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/9aa869ca2c24a7ac.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.4.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.4.Button.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Vaporwave"
 }

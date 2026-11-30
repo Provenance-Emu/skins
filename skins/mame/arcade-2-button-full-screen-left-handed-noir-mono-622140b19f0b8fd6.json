@@ -16,8 +16,8 @@
   "fileSize": 1097386,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "9a74a097eb6dd8ff",
+  "groupOrder": 3443,
   "id": "622140b19f0b8fd6",
   "name": "Arcade 2-Button Full Screen Left-Handed - Noir Mono",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/622140b19f0b8fd6.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
 }

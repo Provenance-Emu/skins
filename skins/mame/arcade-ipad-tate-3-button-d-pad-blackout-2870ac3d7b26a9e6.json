@@ -16,8 +16,8 @@
   "fileSize": 1221455,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "4baa3fc64e50de3c",
+  "groupOrder": 4765,
   "id": "2870ac3d7b26a9e6",
   "name": "Arcade iPad Tate 3-Button D-Pad - Blackout",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/2870ac3d7b26a9e6.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.3.Button.D-Pad.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.7/iPad.Tate.3.Button.D-Pad.Zip.-.Part.3.zip",
+  "variantLabel": "Blackout"
 }

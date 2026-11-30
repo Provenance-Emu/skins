@@ -16,8 +16,8 @@
   "fileSize": 1326141,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "9e0c4ad7823c6fed",
+  "groupOrder": 3418,
   "id": "9b90dda38cbc8cd3",
   "name": "Arcade 2-Button D-Pad Pro Left-Handed - Gunmetal",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/9b90dda38cbc8cd3.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
 }

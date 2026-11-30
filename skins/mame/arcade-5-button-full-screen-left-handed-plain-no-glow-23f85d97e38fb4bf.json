@@ -16,8 +16,8 @@
   "fileSize": 1379766,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "dc5d9761bcee1c34",
+  "groupOrder": 3720,
   "id": "23f85d97e38fb4bf",
   "name": "Arcade 5-Button Full Screen Left-Handed - Plain (No Glow)",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/23f85d97e38fb4bf.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Plain (No Glow)"
 }

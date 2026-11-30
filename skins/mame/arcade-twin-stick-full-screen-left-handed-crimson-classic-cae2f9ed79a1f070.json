@@ -16,8 +16,8 @@
   "fileSize": 1216482,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "48015b09b9230b2f",
+  "groupOrder": 4989,
   "id": "cae2f9ed79a1f070",
   "name": "Arcade Twin Stick Full Screen Left-Handed - Crimson Classic",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/cae2f9ed79a1f070.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Crimson Classic"
 }

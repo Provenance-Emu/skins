@@ -16,8 +16,8 @@
   "fileSize": 1632199,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7652d1ba62ab7ac6",
+  "groupOrder": 4199,
   "id": "1244f71d2dda8daf",
   "name": "Arcade iPad 3-Button Tabletop D-Pad Left-Handed - Emerald",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/1244f71d2dda8daf.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.3.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.3.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Emerald"
 }

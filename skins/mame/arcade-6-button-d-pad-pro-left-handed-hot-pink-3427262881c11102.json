@@ -16,8 +16,8 @@
   "fileSize": 1533972,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "fac4d839569b0514",
+  "groupOrder": 3783,
   "id": "3427262881c11102",
   "name": "Arcade 6-Button D-Pad Pro Left-Handed - Hot Pink",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/3427262881c11102.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/6-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Hot Pink"
 }

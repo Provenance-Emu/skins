@@ -16,8 +16,8 @@
   "fileSize": 1164369,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "48015b09b9230b2f",
+  "groupOrder": 4999,
   "id": "f16c9f5ce8b5f4bf",
   "name": "Arcade Twin Stick Full Screen Left-Handed - Rose Gold",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/f16c9f5ce8b5f4bf.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/Twin.Stick.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Rose Gold"
 }

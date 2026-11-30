@@ -16,8 +16,8 @@
   "fileSize": 1849113,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "f9b393678f137fc1",
+  "groupOrder": 4324,
   "id": "e639155f0f05798d",
   "name": "Arcade iPad 4-Button Handheld Left-Handed - Whiskey",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/e639155f0f05798d.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Handheld.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.4.Button.Handheld.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Whiskey"
 }

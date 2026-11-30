@@ -16,8 +16,8 @@
   "fileSize": 1605791,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "289cc77c5c22f6d1",
+  "groupOrder": 4589,
   "id": "b5838aeb5f5de9bd",
   "name": "Arcade iPad 6-Button Tabletop D-Pad Left-Handed - Blackout",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/b5838aeb5f5de9bd.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.6.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Blackout"
 }

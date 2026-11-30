@@ -212,3 +212,24 @@ def test_creator_import_resumes_and_rolls_over_full_shards(monkeypatch, tmp_path
     assert uploads == [(1, "mirror-artist-1"), (1, "mirror-artist-2")]
     assert [p["entry"]["downloadURL"].split("/")[-2] for p in plans] == [
         "mirror-artist-1", "mirror-artist-1", "mirror-artist-2"]
+
+
+def test_canonical_crawl_groups_new_colours_with_existing_release_family(tmp_path, monkeypatch):
+    repo = SOURCE["repo"]
+    old = skin("Pad - Red", "red")
+    existing = [{"id": "old", "source": repo, "groupOrder": 7, "downloadURL": "old"}]
+    url = "https://github.com/Artist/skins/releases/download/v2/Pad.Part.2.zip"
+    new = pack({"blue.manicskin": skin("Pad - Blue", "blue")})
+    class Client:
+        def get_bytes(self, path, **kwargs):
+            return {"old": old, url: new}[path]
+    monkeypatch.setattr(importer.polite_http, "get_client", lambda: Client())
+    monkeypatch.setattr(importer, "release_assets", lambda *args: [{"name": "Pad.Part.2.zip", "browser_download_url": url}])
+    monkeypatch.setattr(importer, "upload_creator_packs", lambda *args: None)
+    monkeypatch.setattr(importer, "note_import", lambda *args: None)
+    monkeypatch.setattr(importer, "flush_imports", lambda *args: None)
+    importer.run_source(dict(SOURCE, canonical=True), existing, tmp_path / "skins", True, ["v2"])
+    entry = json.loads(next((tmp_path / "skins").rglob("*.json")).read_text())
+    assert entry["groupId"] == importer.make_id(repo, "release-group:pad")
+    assert entry["groupOrder"] == 8
+    assert entry["variantLabel"] == "Blue"

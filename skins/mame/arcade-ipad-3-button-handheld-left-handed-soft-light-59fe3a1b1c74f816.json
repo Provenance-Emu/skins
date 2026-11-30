@@ -16,8 +16,8 @@
   "fileSize": 1423682,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "a49192c69abb741c",
+  "groupOrder": 4188,
   "id": "59fe3a1b1c74f816",
   "name": "Arcade iPad 3-Button Handheld Left-Handed - Soft Light",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/59fe3a1b1c74f816.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Handheld.Left-Handed.Zip.-.Part.3.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Handheld.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
 }

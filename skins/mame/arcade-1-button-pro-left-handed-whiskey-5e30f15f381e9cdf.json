@@ -16,8 +16,8 @@
   "fileSize": 1387965,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "9cc1d77a0c8cae90",
+  "groupOrder": 3388,
   "id": "5e30f15f381e9cdf",
   "name": "Arcade 1-Button Pro Left-Handed - Whiskey",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/5e30f15f381e9cdf.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.Pro.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.Pro.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Whiskey"
 }

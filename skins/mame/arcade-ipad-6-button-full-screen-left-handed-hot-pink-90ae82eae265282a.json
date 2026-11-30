@@ -16,8 +16,8 @@
   "fileSize": 1453632,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "c4c0c77f550145e9",
+  "groupOrder": 4531,
   "id": "90ae82eae265282a",
   "name": "Arcade iPad 6-Button Full Screen Left-Handed - Hot Pink",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/90ae82eae265282a.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.6.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.6.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Hot Pink"
 }

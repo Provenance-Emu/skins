@@ -16,8 +16,8 @@
   "fileSize": 1334178,
   "submittedBy": null,
   "submittedAt": null,
-  "groupId": null,
-  "groupOrder": null,
+  "groupId": "7b0b150468b04e11",
+  "groupOrder": 4142,
   "id": "5012acf6445ec9bf",
   "name": "Arcade iPad 3-Button Full Screen Left-Handed - Royal Blue",
   "source": "TheMameKing/manic-emu-arcade-skins",
@@ -25,5 +25,6 @@
     "mame"
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/5012acf6445ec9bf.manicskin",
-  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip"
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
 }
