@@ -195,3 +195,20 @@ def test_mixed_wrapped_and_archived_skins_are_all_indexed():
         {"old": mixed, "release": pack({"Copy.manicskin": second})}.__getitem__)
     assert plans == []
     assert skipped["identical"] == 1
+
+
+def test_creator_import_resumes_and_rolls_over_full_shards(monkeypatch, tmp_path):
+    import hashlib
+
+    staged = tmp_path / "skin"
+    staged.write_bytes(b"contents")
+    digest = "sha256:" + hashlib.sha256(staged.read_bytes()).hexdigest()
+    assets = [{"name": f"{i}.manicskin", "digest": digest} for i in range(899)]
+    monkeypatch.setattr(importer, "gh_api", lambda *args: [{"tag_name": "mirror-artist-1", "assets": assets}])
+    uploads = []
+    monkeypatch.setattr(importer, "upload", lambda files, tag: uploads.append((len(files), tag)))
+    plans = [{"asset": f"{i}.manicskin", "skin": {"staged": staged}, "entry": {}} for i in (898, 899, 900)]
+    importer.upload_creator_packs(plans, "Artist", "")
+    assert uploads == [(1, "mirror-artist-1"), (1, "mirror-artist-2")]
+    assert [p["entry"]["downloadURL"].split("/")[-2] for p in plans] == [
+        "mirror-artist-1", "mirror-artist-1", "mirror-artist-2"]

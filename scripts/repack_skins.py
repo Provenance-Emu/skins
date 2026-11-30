@@ -189,13 +189,14 @@ def plan_entries(parent: dict, skins: list[dict], skins_dir: str = "skins") -> l
     return out
 
 
-def upload(asset_paths: list[str]):
-    if subprocess.run(["gh", "release", "view", MIRROR_TAG], capture_output=True).returncode != 0:
-        subprocess.run(["gh", "release", "create", MIRROR_TAG, "--title", "Skin mirror",
+def upload(asset_paths: list[str], tag: str = MIRROR_TAG):
+    if subprocess.run(["gh", "release", "view", tag], capture_output=True).returncode != 0:
+        subprocess.run(["gh", "release", "create", tag, "--title", "Skin mirror",
                         "--notes", RELEASE_NOTES],
                        check=True)
     for i in range(0, len(asset_paths), 20):
-        subprocess.run(["gh", "release", "upload", MIRROR_TAG, *asset_paths[i:i + 20], "--clobber"], check=True)
+        options = ["--clobber"] if tag == MIRROR_TAG else []
+        subprocess.run(["gh", "release", "upload", tag, *asset_paths[i:i + 20], *options], check=True)
 
 
 def main():

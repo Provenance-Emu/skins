@@ -49,6 +49,7 @@ from urllib.request import urlopen
 
 sys.path.insert(0, str(Path(__file__).parent))
 import blocklist
+from creator_policy import author_slug
 import thumbnail_shards
 # The ownership checks, API client and issue helpers live in github_ownership.py
 # (shared with process_claim.py); the names stay importable from here.
@@ -175,7 +176,7 @@ def find_victims(skins_dir: str, rules: list[dict]) -> list[tuple[Path, dict]]:
 
 
 _MIRROR_RE = re.compile(
-    rf"^https://github\.com/{re.escape(blocklist.SELF_REPO)}/releases/download/mirror/([^/?#]+)$", re.I)
+    rf"^https://github\.com/{re.escape(blocklist.SELF_REPO)}/releases/download/(mirror(?:-[a-z0-9-]+-[1-9][0-9]*)?)/([^/?#]+)$", re.I)
 SKIN_ID_RE = re.compile(r"[0-9a-f]{16}")
 
 
@@ -202,8 +203,11 @@ def release_assets(entry: dict, keep_ids=frozenset()) -> list[tuple[str, str]]:
     assets = [(thumbnail_shards.tag_for_removal(urls, name), name)
               for name in (f"{sid}.png", f"{sid}-landscape.png")]
     m = _MIRROR_RE.match(entry.get("downloadURL", "") or "")
-    if m and unquote(m.group(1)) in (f"{sid}.deltaskin", f"{sid}.manicskin"):
-        assets.append(("mirror", unquote(m.group(1))))
+    if m and unquote(m.group(2)) in (f"{sid}.deltaskin", f"{sid}.manicskin"):
+        tag = m.group(1)
+        author = author_slug(entry.get("author") or "")
+        if tag == "mirror" or (author and re.fullmatch(rf"mirror-{re.escape(author)}-[1-9][0-9]*", tag)):
+            assets.append((tag, unquote(m.group(2))))
     return assets
 
 

@@ -16,12 +16,13 @@ from urllib.parse import quote, urlsplit
 from zipfile import ZipFile
 
 import blocklist
+from creator_policy import author_slug
 from content_policy import apply_mature_tag
 import polite_http
 from link_health import MAX_FULL_DOWNLOAD, classify_archive, load_skins, parse_info_json
 from process_submission import gh_api
 from repack_skins import MIRROR_BASE, upload
-from thumbnail_shards import list_release_assets
+from thumbnail_shards import REPO, list_release_assets
 from skin_schema import make_id, normalize_entry, slugify, system_from_gti, validate_entry
 from variants_sidecar import flush_imports, note_import
 
@@ -217,6 +218,44 @@ def release_assets(repo, tags, token):
     return assets
 
 
+def upload_creator_packs(plans, author, token):
+    """Reuse the creator's mirror shards, including uploads from an interrupted run."""
+    prefix = f"mirror-{author_slug(author)}-"
+    releases_path = f"repos/{REPO}/releases"
+    sizes, remote, batches = {}, {}, {}
+    page = 1
+    while True:
+        releases = gh_api(f"{releases_path}?per_page=100&page={page}", token)
+        for release in releases:
+            tag = release["tag_name"]
+            if not re.fullmatch(re.escape(prefix) + r"[1-9][0-9]*", tag):
+                continue
+            assets = list_release_assets(release, lambda url: gh_api(url.removeprefix("https://api.github.com/"), token))
+            sizes[tag] = len(assets)
+            for asset in assets:
+                remote[asset["name"]] = (tag, asset.get("digest"))
+        if len(releases) < 100:
+            break
+        page += 1
+
+    for plan in plans:
+        name, path = plan["asset"], plan["skin"]["staged"]
+        if name in remote:
+            tag, digest = remote[name]
+            if digest != "sha256:" + hashlib.sha256(path.read_bytes()).hexdigest():
+                raise ValueError(f"Existing mirror asset differs: {tag}/{name}")
+        else:
+            tag = next((tag for tag, count in sizes.items() if count < 900), None)
+            if tag is None:
+                number = max((int(tag.removeprefix(prefix)) for tag in sizes), default=0) + 1
+                tag = f"{prefix}{number}"
+            sizes[tag] = sizes.get(tag, 0) + 1
+            batches.setdefault(tag, []).append(str(path))
+        plan["entry"]["downloadURL"] = f"https://github.com/{REPO}/releases/download/{tag}/{name}"
+    for tag, paths in batches.items():
+        upload(paths, tag)
+
+
 def run_source(source, existing, skins_dir, publish, tags=None, baseline_dir=None):
     if blocklist.is_repo_blocked(source["repo"]):
         raise ValueError(f"{source['repo']}: source is opted out")
@@ -250,7 +289,10 @@ def run_source(source, existing, skins_dir, publish, tags=None, baseline_dir=Non
             paths.append(path)
         if not plans:
             return
-        upload([str(plan["skin"]["staged"]) for plan in plans])
+        if source.get("canonical"):
+            upload_creator_packs(plans, source["attribution"], token)
+        else:
+            upload([str(plan["skin"]["staged"]) for plan in plans])
         for plan in plans:
             note_import(plan["entry"]["downloadURL"], plan["skin"]["info"])
         flush_imports([plan["entry"] for plan in plans])
