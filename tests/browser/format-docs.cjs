@@ -12,7 +12,9 @@ async function testTutorial(page) {
   await canvas.waitFor({ state: "visible" });
   assert.equal(await canvas.getAttribute("width"), "393");
   const landscape = example.getByRole("button", { name: "Landscape" });
-  await landscape.click();
+  // Hosted WebKit can move focus to the button without activating it during a pointer test.
+  await landscape.press("Enter");
+  assert.equal(await landscape.getAttribute("aria-pressed"), "true", "Landscape is selected");
   try {
     await example.locator('canvas[data-orientation="landscape"]').waitFor({ state: "visible" });
   } catch (error) {
