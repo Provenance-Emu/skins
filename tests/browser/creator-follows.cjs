@@ -8,13 +8,27 @@ async function run(engine) {
   const browser = await engine.launch();
   try {
     const page = await browser.newPage({ serviceWorkers: "block" });
-    await page.route("https://**/*", route => route.abort());
+    const requestedImages = [];
+    await page.route("https://**/*", route => {
+      if (route.request().resourceType() === "image") requestedImages.push(route.request().url());
+      return route.abort();
+    });
     const visit = path => page.goto(base + path);
     const follows = () => page.evaluate(() => JSON.parse(localStorage.getItem("prov-follows") || "[]"));
+    const externalAvatar = "https://example.com/creator-profile.png";
+    await page.route("**/creators.json", route => route.fulfill({
+      json: {creators: [{slug: "litritt", avatarURL: externalAvatar}]}
+    }));
     await visit("/authors/litritt.html");
     await page.locator(".hero .follow-toggle").click();
     assert.deepEqual(await follows(), ["litritt"]);
     await page.locator(".skin-card:not(.line-card)").first().click();
+    const modalAvatar = page.locator("#modal-content img.author-avatar");
+    await modalAvatar.waitFor();
+    await page.waitForFunction(() => typeof creatorAvatars !== "undefined" && creatorAvatars !== null);
+    assert.match(await modalAvatar.getAttribute("src"), /^data:image\/svg\+xml/);
+    assert.ok(!requestedImages.includes(externalAvatar));
+    assert.ok(!requestedImages.some(url => /^https:\/\/github\.com\/[^/]+\.png\?size=64$/.test(url)));
     const modalToggle = page.locator("#skin-modal .follow-toggle");
     assert.equal(await modalToggle.textContent(), "Following");
     await modalToggle.click();

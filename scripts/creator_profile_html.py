@@ -22,6 +22,7 @@ from urllib.parse import urlencode
 
 sys.path.insert(0, str(Path(__file__).parent))
 from content_policy import REPORT_ISSUE_URL  # noqa: E402
+from mirror_creator_images import is_mirrored_image  # noqa: E402
 from creator_policy import url_problem  # noqa: E402
 from share_meta import SITE_URL  # noqa: E402
 from skin_schema import SOCIAL_KEYS, social_url  # noqa: E402
@@ -58,13 +59,12 @@ def is_claimed(profile) -> bool:
 
 
 def image_url(profile, field: str) -> "str | None":
-    """The avatar (`avatarURL`) or banner (`bannerURL`) to draw. One place to
-    switch to the mirrored copy once the claim bot publishes the `creators`
-    release (design §1); until then it is the URL the creator supplied."""
+    """The mirrored avatar or banner for a profile, if it has one."""
     if not profile:
         return None
     url = profile.get(field)
-    return url if isinstance(url, str) and not url_problem(url, field) else None
+    kind = {"avatarURL": "avatar", "bannerURL": "banner"}.get(field)
+    return url if kind and is_mirrored_image(url, profile.get("slug"), kind) else None
 
 
 def claim_url(profile: dict) -> str:

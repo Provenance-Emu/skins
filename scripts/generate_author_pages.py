@@ -343,31 +343,8 @@ def prefer_own_thumbnail(skins):
     return next((s["thumbnailURL"] for s in skins if s.get("thumbnailURL")), "")
 
 
-def github_username_from_skins(skins: list[dict]) -> str | None:
-    """Try to derive the GitHub username from the source field of any skin.
-
-    Source field is typically "owner/repo" for GitHub-hosted skins.
-    Returns the repo owner if it looks like a GitHub username, else None.
-    """
-    for s in skins:
-        src = s.get("source") or ""
-        m = re.match(r"^([A-Za-z0-9_-]+)/[A-Za-z0-9_.-]+$", src)
-        if m:
-            return m.group(1)
-    return None
-
-
-def sized_avatar_url(url: str, size: int) -> str:
-    """GitHub avatars (`github.com/<login>.png`) take a `size`; other URLs are used as given."""
-    if re.match(r"^https://github\.com/[A-Za-z0-9_-]+\.png$", url):
-        return f"{url}?size={size * 2}"
-    return url
-
-
-def author_avatar_html(author_name: str, github_user: str | None, size: int = 48,
-                       image_url: str | None = None) -> str:
-    """Return an <img> tag for an author avatar, with colored-initial fallback.
-    `image_url` (a creator's avatar) wins over the GitHub owner guess."""
+def author_avatar_html(author_name: str, size: int, image_url: str | None) -> str:
+    """Show the mirrored avatar, with a local colored initial as fallback."""
     initial = escape(author_name[0].upper()) if author_name else "?"
     # Simple deterministic hue from name
     hue = sum(ord(c) for c in author_name) % 360
@@ -383,10 +360,9 @@ def author_avatar_html(author_name: str, github_user: str | None, size: int = 48
     from urllib.parse import quote
     fallback_url = "data:image/svg+xml;charset=utf-8," + quote(svg)
 
-    if image_url or github_user:
-        gh_url = sized_avatar_url(image_url or f"https://github.com/{github_user}.png", size)
+    if image_url:
         return (
-            f'<img class="author-avatar-lg" src="{escape(gh_url)}" '
+            f'<img class="author-avatar-lg" src="{escape(image_url)}" '
             f'alt="{escape(author_name)}" width="{size}" height="{size}" '
             f"onerror=\"this.onerror=null;this.src='{fallback_url}'\">"
         )
@@ -515,7 +491,7 @@ def build_jsonld_author(author_name, slug, skins):
 # Page generators
 # ---------------------------------------------------------------------------
 
-def generate_author_page(author_name, slug, sk_list, github_user=None, mature_count=0, profile=None, lines=()):
+def generate_author_page(author_name, slug, sk_list, mature_count=0, profile=None, lines=()):
     """Generate a static per-author landing page with all skin cards baked in.
 
     `author_name` is the creator's display name and `slug` their creator slug.
@@ -534,7 +510,7 @@ def generate_author_page(author_name, slug, sk_list, github_user=None, mature_co
         for c in systems
     )
 
-    avatar = author_avatar_html(author_name, github_user, size=80,
+    avatar = author_avatar_html(author_name, size=80,
                                 image_url=profile_html.image_url(profile, "avatarURL"))
     # A line is one card that links to its page; its members stay out of the modal's data.
     clustered = family_cards.split_lines(cluster_groups(sk_list), lines)
@@ -647,7 +623,7 @@ def sort_for_index(authors_data):
 
 def generate_authors_index(authors_data):
     """Generate the authors index page (fully static). Each item is a dict with
-    author (display name), slug, count, systems and optionally github_user,
+    author (display name), slug, count, systems and optionally
     avatar_url (a creator's avatar), claimed, and the computed stats and badges.
     Cards keep the order given; no card shows a rank."""
     cards_html = ""
@@ -656,9 +632,8 @@ def generate_authors_index(authors_data):
         slug = item["slug"]
         count = item["count"]
         systems = item["systems"]
-        github_user = item.get("github_user")
 
-        avatar = author_avatar_html(author, github_user, size=48, image_url=item.get("avatar_url"))
+        avatar = author_avatar_html(author, size=48, image_url=item.get("avatar_url"))
         claimed = '<span class="claimed-check" title="Claimed profile" aria-label="Claimed profile">&#10003;</span>' \
             if item.get("claimed") else ""
         badges = "".join(
