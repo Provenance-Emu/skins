@@ -6,15 +6,19 @@ const base = process.env.BASE_URL || "http://localhost:8765";
 /** The tutorial's finished controller draws when scrolled to, in both orientations, and shows its source. */
 async function testTutorial(page) {
   await page.goto(base + "/format/tutorial.html");
+  // Finish the earlier lazy examples before the pointer interaction lower on the page.
+  for (const source of ["gamecube-screen", "gamecube-sticks"]) {
+    const earlier = page.locator(`figure[data-skin-example="examples/${source}.json"]`);
+    await earlier.scrollIntoViewIfNeeded();
+    await earlier.getByRole("img").waitFor({ state: "visible" });
+  }
   const example = page.locator('figure[data-skin-example="examples/gamecube.json"]');
   await example.scrollIntoViewIfNeeded();
   const canvas = example.getByRole("img");
   await canvas.waitFor({ state: "visible" });
   assert.equal(await canvas.getAttribute("width"), "393");
   const landscape = example.getByRole("button", { name: "Landscape" });
-  // Hosted WebKit can move focus to the button without activating it during a pointer test.
-  await landscape.press("Enter");
-  assert.equal(await landscape.getAttribute("aria-pressed"), "true", "Landscape is selected");
+  await landscape.click();
   try {
     await example.locator('canvas[data-orientation="landscape"]').waitFor({ state: "visible" });
   } catch (error) {
@@ -28,7 +32,13 @@ async function testTutorial(page) {
     console.error("GameCube orientation state", page.context().browser().browserType().name(), state);
     throw error;
   }
+  assert.equal(await landscape.getAttribute("aria-pressed"), "true", "The visible Landscape button was activated");
   assert.equal(await canvas.getAttribute("width"), "852");
+  const portrait = example.getByRole("button", { name: "Portrait" });
+  await portrait.press("Enter");
+  await example.locator('canvas[data-orientation="portrait"]').waitFor({ state: "visible" });
+  assert.equal(await portrait.getAttribute("aria-pressed"), "true", "The Portrait button was activated from the keyboard");
+  assert.equal(await canvas.getAttribute("width"), "393");
   assert.match(await example.locator(".example-source").textContent(), /"use": "std\.stick"/);
 
 
