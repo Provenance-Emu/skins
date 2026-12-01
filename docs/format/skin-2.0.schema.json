@@ -4119,6 +4119,17 @@
       },
       "type" : "object"
     },
+    "display" : {
+      "properties" : {
+        "prefers" : {
+          "items" : {
+            "type" : "string"
+          },
+          "type" : "array"
+        }
+      },
+      "type" : "object"
+    },
     "formatVersion" : {
       "pattern" : "^2\\.[0-9]+$",
       "type" : "string"
