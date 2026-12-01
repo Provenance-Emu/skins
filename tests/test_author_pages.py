@@ -33,11 +33,13 @@ def skin(i, name, author, **extra):
     }
 
 
+RELEASE = "https://github.com/Provenance-Emu/skins/releases/download/creators"
+
 ALICE = {
     "slug": "alice", "displayName": "Alice & Co", "aliases": ["Alice", "alice_old"],
     "githubLogin": "alice-gh",
     "bio": "Soft hardware skins.\nRequests on Discord <3 \"quoted\" & escaped.",
-    "avatarURL": "https://github.com/alice-gh.png", "bannerURL": "https://example.com/banner.png",
+    "avatarURL": f"{RELEASE}/alice-avatar.png", "bannerURL": f"{RELEASE}/alice-banner.png",
     "links": [{"label": "Website", "url": "https://example.com/alice"}],
     "socials": {"github": "alice-gh", "discord": "alice_skins", "bluesky": "alice.bsky.social"},
     "claim": {"issue": 7, "method": "manual", "verifiedAt": "2026-11-10"},
@@ -134,8 +136,8 @@ def test_claimed_page_shows_the_profile(site):
     html = site.page("alice")
     assert "Alice &amp; Co" in html
     assert 'class="claimed-check"' in html
-    assert 'class="creator-banner"' in html and "https://example.com/banner.png" in html
-    assert "https://github.com/alice-gh.png?size=160" in html  # avatar
+    assert 'class="creator-banner"' in html and ALICE["bannerURL"] in html
+    assert ALICE["avatarURL"] in html  # avatar
     assert "Requests on Discord &lt;3 &quot;quoted&quot; &amp; escaped." in html  # bio, escaped
     assert "Claim this page" not in html
 
@@ -168,7 +170,7 @@ def test_claimed_page_json_ld_person_has_same_as(site):
     person = next(b["mainEntity"] for b in blocks if b.get("@type") == "ProfilePage")
     assert person["name"] == "Alice & Co"
     assert person["url"] == "https://emuskins.com/authors/alice.html"
-    assert person["image"] == "https://github.com/alice-gh.png"
+    assert person["image"] == ALICE["avatarURL"]
     assert person["sameAs"] == ["https://github.com/alice-gh", "https://bsky.app/profile/alice.bsky.social",
                                 "https://example.com/alice"]
 
@@ -224,6 +226,23 @@ def test_unsafe_link_and_image_are_not_drawn():
     assert "Good" in html and "Bad" not in html and "Short" not in html
 
 
+@pytest.mark.parametrize("url", [
+    "https://example.com/self.png", "https://github.com/alice-gh.png",
+    f"{RELEASE}/other-avatar.png", f"{RELEASE}/alice-banner.png",
+    f"{RELEASE}/alice-avatar.png?download=1",
+])
+def test_profile_does_not_render_unmirrored_or_mismatched_avatar(url):
+    profile = {**ALICE, "claimed": True, "avatarURL": url, "bannerURL": None}
+    html = authors.generate_author_page("Alice", "alice", [skin(1, "Alpha", "Alice")], profile=profile)
+    assert url not in html
+    assert 'class="author-avatar-lg" src="data:image/svg+xml' in html
+
+
+def test_unmirrored_banner_is_omitted_even_for_an_allowed_https_host():
+    profile = {**ALICE, "claimed": True, "bannerURL": "https://example.com/banner.png"}
+    assert profile_html.banner_html(profile) == ""
+
+
 def test_every_social_key_has_a_label():
     assert set(profile_html.SOCIAL_LABELS) == set(SOCIAL_KEYS)
 
@@ -268,7 +287,7 @@ def test_index_is_most_recent_first_with_claim_marks(site):
     # Solo 2026-09, Bob 2026-06, Alice 2026-02 (her newest listed skin is Beta, 01-02; Bob's override skin is 02-01)
     assert order == ["solo", "bob", "alice"]
     alice_card = html.split('href="alice.html"')[1].split("</a>")[0]
-    assert "claimed-check" in alice_card and "https://github.com/alice-gh.png?size=96" in alice_card
+    assert "claimed-check" in alice_card and ALICE["avatarURL"] in alice_card
     assert "claimed-check" not in html.split('href="solo.html"')[1].split("</a>")[0]
 
 
@@ -324,11 +343,11 @@ def test_card_title_fits_one_line_or_is_cut():
     assert line.endswith("…") and f.getlength(line) <= cards.SAFE_WIDTH
 
 
-def test_card_avatar_fetch_only_trusts_github(monkeypatch):
+def test_card_avatar_fetch_only_uses_its_release_asset(monkeypatch):
     def refuse(*a, **k):
         raise AssertionError("fetched from a host that is not allowed")
     monkeypatch.setattr(cards.urllib.request, "urlopen", refuse)
-    for url in ("https://example.com/me.png", "http://github.com/me.png", None, "file:///etc/passwd"):
+    for url in ("https://example.com/me.png", "https://github.com/me.png", f"{RELEASE}/other-avatar.png", None, "file:///etc/passwd"):
         assert cards.fetch_avatar(url, "me") is None
 
 

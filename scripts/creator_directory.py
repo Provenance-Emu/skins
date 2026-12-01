@@ -186,8 +186,7 @@ def check_resolution(entries: list[dict], creators: list[dict]) -> tuple[list[st
 
 
 def _github_owner(skins: list[dict]) -> "str | None":
-    """Repo owner from a GitHub-style `source` ("owner/repo"), else None.
-    Same rule as generate_author_pages.github_username_from_skins."""
+    """Repo owner from a GitHub-style `source` ("owner/repo"), else None."""
     for s in skins:
         m = _GITHUB_SOURCE.match(s.get("source") or "")
         if m:

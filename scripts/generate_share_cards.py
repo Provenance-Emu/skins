@@ -27,7 +27,6 @@ import json
 import sys
 import urllib.request
 from pathlib import Path
-from urllib.parse import urlsplit
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -36,6 +35,7 @@ REPO_ROOT = SCRIPTS_DIR.parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 
 import creator_pages  # noqa: E402
+from mirror_creator_images import is_mirrored_image  # noqa: E402
 from family_cards import listed  # noqa: E402
 from content_policy import split_mature  # noqa: E402
 from generate_system_pages import FAMILY_APPS_BY_SYSTEM, SYSTEM_LABELS  # noqa: E402
@@ -52,10 +52,6 @@ MIN_SYSTEM_SKINS = 3  # same threshold as generate_system_pages.py
 MIN_AUTHOR_CARD_SKINS = 3  # an unclaimed creator needs this many skins for a card of their own; claimed ones always get one
 AVATAR_SIZE = 120
 AVATAR_MAX_BYTES = 2 * 1024 * 1024
-# Where a card may fetch an avatar from. A creator's own avatarURL is any https URL, so cards
-# take only GitHub's (a login's avatar) until the claim bot mirrors avatars to the `creators`
-# release; any other host gets the initial instead.
-AVATAR_HOSTS = frozenset({"github.com", "avatars.githubusercontent.com"})
 THUMBS_PER_CARD = 5
 THUMB_SIZE = 180
 # Text stays inside this width, centred, so a 630x630 centre crop keeps it.
@@ -213,9 +209,8 @@ def fetch_thumb(skin):
 
 
 def fetch_avatar(url, slug):
-    """A creator's avatar from the local cache or an allowed host; None for any other
-    host, a failed fetch, an oversized file or something that is not an image."""
-    if not isinstance(url, str) or urlsplit(url).scheme != "https" or urlsplit(url).hostname not in AVATAR_HOSTS:
+    """Load the creator's mirrored avatar, or leave the card's colored initial."""
+    if not is_mirrored_image(url, slug, "avatar"):
         return None
     cached = CACHE_DIR.parent / "avatars" / f"{slug}-{hashlib.sha1(url.encode()).hexdigest()[:10]}.img"
     if not cached.exists():

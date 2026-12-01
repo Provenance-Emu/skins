@@ -36,7 +36,7 @@ from urllib.parse import urljoin, urlsplit
 
 sys.path.insert(0, str(Path(__file__).parent))
 import polite_http
-from creator_policy import url_problem
+from creator_policy import SLUG_RE, url_problem
 from github_ownership import default_run
 
 REPO = "Provenance-Emu/skins"
@@ -59,6 +59,12 @@ def asset_name(slug: str, kind: str) -> str:
 
 def mirror_url(slug: str, kind: str, repo: str = REPO) -> str:
     return f"https://github.com/{repo}/releases/download/{RELEASE_TAG}/{asset_name(slug, kind)}"
+
+
+def is_mirrored_image(url, slug, kind: str) -> bool:
+    """Only the release asset published for this creator and kind is a profile image."""
+    return (isinstance(slug, str) and SLUG_RE.fullmatch(slug) is not None
+            and kind in SIZES and url == mirror_url(slug, kind))
 
 
 def _resolve_public(host: str) -> "str | None":
