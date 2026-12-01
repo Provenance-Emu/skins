@@ -42,13 +42,20 @@ async function download(page) {
 
 async function run(name, engine) {
   const browser = await engine.launch({ headless: true });
-  const context = await browser.newContext({ acceptDownloads: true, viewport: { width: 1280, height: 900 } });
+  // The home page registers a service worker. Keep the test's mocked source fetches visible to Playwright.
+  const context = await browser.newContext({
+    acceptDownloads: true,
+    viewport: { width: 1280, height: 900 },
+    serviceWorkers: "block",
+  });
   const page = await context.newPage();
   const errors = [];
   page.on("pageerror", e => errors.push(e.message));
   const { buffer, info: original } = skinWithUnknownKeys();
 
-  await page.goto(`${BASE}/edit.html`);
+  await page.goto(BASE);
+  await page.getByRole("navigation").getByRole("link", { name: "Editor", exact: true }).click();
+  await page.waitForURL("**/edit.html", { waitUntil: "load" });
   assert.ok(await page.locator("#ed-workspace").isHidden(), `${name}: no editor before a skin is loaded`);
   await page.setInputFiles("#ed-file", { name: "sample-nes.deltaskin", mimeType: "application/zip", buffer });
   await page.locator("#ed-workspace").waitFor({ state: "visible" });

@@ -52,6 +52,8 @@ def test_editor_modules_import_only_each_other_and_the_skin_stack():
 
 
 def test_entry_points_lead_to_the_page():
+    nav = re.search(r"<nav>.*?</nav>", (DOCS / "index.html").read_text(encoding="utf-8"), re.DOTALL)
+    assert nav and '<a href="edit.html">Editor</a>' in nav.group()
     modal = (DOCS / "js" / "browse.js").read_text(encoding="utf-8")
     assert "edit.html?skin=${encodeURIComponent(skin.id" in modal
     sys.path.insert(0, str(ROOT / "scripts"))
