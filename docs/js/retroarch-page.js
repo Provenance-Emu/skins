@@ -47,7 +47,7 @@ function fail(msg) { hide("ra-status"); show("ra-error", msg); }
 
 // ── Loading the archive ────────────────────────────────────────────────
 
-async function loadArchive(data, label) {
+async function loadArchive(data, label, source) {
   hide("ra-error");
   show("ra-status", `Reading ${esc(label)}…`);
   let skin;
@@ -61,6 +61,13 @@ async function loadArchive(data, label) {
     return fail(`info.json could not be parsed: ${esc(e.message.replace(/^info\.json could not be (?:parsed|read): /, ""))}`);
   }
   state.skin = skin;
+  const preview = $("ra-format2-preview");
+  preview.hidden = true;
+  if (skin.entries.includes("skin.json")) {
+    void import("./skin2/preview-page.js").then(({ attachToolPreview }) => {
+      if (state.skin === skin) attachToolPreview(preview, { read: () => skin, source });
+    });
+  }
   state.entries = skin.entries;
   state.info = skin.info;
   state.skinLabel = skin.info.name || label;
@@ -79,7 +86,7 @@ function downloadThenDrop(url, label) {
 
 /** Show what a source.js result means: load it, or say how to get the file. */
 async function openSource(result) {
-  if (result.ok) return loadArchive(result.data, result.label);
+  if (result.ok) return loadArchive(result.data, result.label, result.url);
   if (result.reason === "not_in_catalog") return fail(`No skin with id <code>${esc(result.id)}</code> in the catalog. Drop the file above instead.`);
   if (result.reason === "http") return fail(`Download failed: HTTP ${result.status}. <a href="${esc(result.url)}" download>Try it directly</a>, then drop the file above.`);
   return downloadThenDrop(result.url, result.label);

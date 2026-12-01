@@ -57,15 +57,18 @@ function surface(width, height) {
   return canvas;
 }
 
-async function loadPreview(data) {
-  const archive = await readSkin(data, { JSZip: await loadZip() });
-  const source = await readEntry(archive, "skin.json", "string");
-  if (!source || !archive.info.format2) throw new Error("Choose a format 2 skin.");
-  const { theme, variant } = archive.info.format2;
-  return renderFormat2Previews(source, { theme, variant, readAsset: (name) => readEntry(archive, "assets/" + name) });
+export async function readPreviewArchive(data) {
+  return readSkin(data, { JSZip: await loadZip() });
 }
 
-export async function renderFormat2Previews(source, { theme, variant, readAsset = async () => null } = {}) {
+export async function renderArchivePreviews(archive, options) {
+  const source = await readEntry(archive, "skin.json", "string");
+  if (!source) throw new Error("Choose a format 2 skin.");
+  const { theme, variant } = archive.info.format2 ?? {};
+  return renderFormat2Previews(source, { ...options, theme, variant, readAsset: (name) => readEntry(archive, "assets/" + name) });
+}
+
+export async function renderFormat2Previews(source, { theme, variant, readAsset = async () => null, families: selectedFamilies, scale = 1 } = {}) {
   const doc = loadDocument(source, { theme, variant });
   const paths = collectAssetPaths(doc);
   const images = new Map();
@@ -86,9 +89,10 @@ export async function renderFormat2Previews(source, { theme, variant, readAsset 
       if (bytes) families.set(name, parser.parse(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength)));
     }
     const previews = new Map();
-    for (const trait of traitSetsFor(doc.bake?.traits)) {
-      if (trait.family !== "iphone.edgeToEdge") continue;
-      previews.set(trait.orientation, renderToSurface(resolve(doc, trait.environment), 1, {
+    for (const trait of traitSetsFor(selectedFamilies ?? doc.bake?.traits)) {
+      if (!selectedFamilies && trait.family !== "iphone.edgeToEdge") continue;
+      const key = selectedFamilies ? `${trait.family}/${trait.orientation}` : trait.orientation;
+      previews.set(key, renderToSurface(resolve(doc, trait.environment), scale, {
         surface, images, fonts: { regular, bold, families }, screenPlaceholders: true,
       }));
     }
@@ -124,7 +128,7 @@ export function attachFormat2Preview(panel, downloadURL) {
     try {
       const data = await read();
       if (!data) throw new Error("Download the skin, then choose the file to preview it.");
-      const result = await loadPreview(data);
+      const result = await renderArchivePreviews(await readPreviewArchive(data));
       if (ticket !== request || !panel.isConnected) return;
       previews = result;
       orientation.hidden = false;

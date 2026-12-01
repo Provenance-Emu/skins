@@ -73,7 +73,7 @@ function el(tag, attrs = {}, ...children) {
 // The source the next opened archive came from; openDoc() moves it to S.source.
 let nextSource = null;
 
-async function loadArchive(data, label) {
+async function loadArchive(data, label, source) {
   hide("ed-error");
   show("ed-status", `Reading ${esc(label)}…`);
   let buf, skin;
@@ -89,7 +89,7 @@ async function loadArchive(data, label) {
   }
   const doc = new SkinDoc({ info: skin.info, names: skin.entries, read: n => readEntry(skin, n), label });
   hide("ed-status");
-  await openDoc(doc, buf);
+  await openDoc(doc, buf, source);
 }
 
 function downloadThenDrop(url, label) {
@@ -99,7 +99,7 @@ function downloadThenDrop(url, label) {
 }
 
 async function openSource(result) {
-  if (result.ok) return loadArchive(result.data, result.label);
+  if (result.ok) return loadArchive(result.data, result.label, result.url);
   if (result.reason === "not_in_catalog") return fail(`No skin with id <code>${esc(result.id)}</code> in the catalog. Drop the file above instead.`);
   if (result.reason === "http") return fail(`Download failed: HTTP ${result.status}. <a href="${esc(result.url)}" download>Try it directly</a>, then drop the file above.`);
   return downloadThenDrop(result.url, result.label);
@@ -130,10 +130,17 @@ export async function openSkin({ info, files, label = "skin" }) {
 }
 window.emuskinsEditor = { openSkin };
 
-async function openDoc(doc, archive) {
+async function openDoc(doc, archive, source) {
   S.inputsTable = await inputsTable;
   S.doc = doc;
   S.archive = archive;
+  const preview = $("ed-format2-preview");
+  preview.hidden = true;
+  if (doc.baseNames.includes("skin.json")) {
+    void import("./skin2/preview-page.js").then(({ attachToolPreview, readPreviewArchive }) => {
+      if (S.doc === doc) attachToolPreview(preview, { read: () => readPreviewArchive(archive), source });
+    });
+  }
   S.history = new History(doc);
   S.history.subscribe(updateToolbar);
   S.label = doc.label;
