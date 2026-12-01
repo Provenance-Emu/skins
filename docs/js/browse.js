@@ -47,6 +47,7 @@ function reportUrl(skin) {
 // Site root, from this script's own URL (js/browse.js), so author pages in a
 // subfolder build the same links as the home page.
 const SITE_ROOT = new URL("../", document.currentScript ? document.currentScript.src : window.location.href);
+const ON_AUTHOR_PAGE = location.pathname.startsWith(new URL("authors/", SITE_ROOT).pathname);
 
 // ---------------------------------------------------------------------------
 // localStorage keys
@@ -1966,40 +1967,33 @@ function loadCreatorAvatars() {
   (window.requestIdleCallback || (cb => setTimeout(cb, 200)))(() => fetch(new URL("creators.json", SITE_ROOT))
     .then(r => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
     .then(data => {
-      creatorAvatars = {};
+      creatorAvatars = Object.create(null);
       for (const c of data.creators || []) {
-        if (c.slug && typeof c.avatarURL === "string" && c.avatarURL.startsWith("https://")) creatorAvatars[c.slug] = c.avatarURL;
+        if (typeof c.slug === "string" && /^[a-z0-9-]{1,50}$/.test(c.slug) &&
+            c.avatarURL === `https://github.com/Provenance-Emu/skins/releases/download/creators/${c.slug}-avatar.png`) {
+          creatorAvatars[c.slug] = c.avatarURL;
+        }
       }
       // Avatars drawn before the directory arrived.
       document.querySelectorAll("img.author-avatar[data-creator]").forEach(img => {
         const url = creatorAvatars[img.dataset.creator];
-        if (url) img.src = sizedAvatarUrl(url, parseInt(img.getAttribute("width"), 10) || 28);
+        if (url) img.src = url;
       });
     })
-    .catch(() => { /* the GitHub guess stays */ }));
+    .catch(() => { /* Keep the initial avatar or catalog fallback. */ }));
 }
 
-/** GitHub avatars take a size; any other URL is used as published. */
-function sizedAvatarUrl(url, size) {
-  return /^https:\/\/github\.com\/[A-Za-z0-9_-]+\.png$/.test(url) ? `${url}?size=${size * 2}` : url;
-}
-
-/**
- * Build an <img> tag for an author avatar.
- * Prefers the creator's avatar from creators.json (the mirrored copy once the
- * claim bot publishes it), then the GitHub owner of the skin's source; falls
- * back to a colored initial circle on error.
- */
+/** Author pages use mirrored portraits or local initials. The catalog also offers a source-owner fallback. */
 function authorAvatarHtml(authorName, source, size, creatorSlugValue) {
   if (!authorName) return "";
   const sz = size || 28;
   const fallback = makeInitialAvatarUrl(authorName, sz);
-  const ghUser = githubUsernameFromSource(source);
+  const ghUser = ON_AUTHOR_PAGE ? null : githubUsernameFromSource(source);
   const known = creatorSlugValue && creatorAvatars ? creatorAvatars[creatorSlugValue] : null;
   const ghUrl = ghUser
     ? `https://github.com/${ghUser}.png?size=${sz * 2}`
     : null;
-  const src = escHtml(known ? sizedAvatarUrl(known, sz) : (ghUrl || fallback));
+  const src = escHtml(known || ghUrl || fallback);
   const fb = escHtml(fallback);
   if (creatorSlugValue) loadCreatorAvatars();
   return `<img class="author-avatar" src="${src}" alt="${escHtml(authorName)}" ` +
