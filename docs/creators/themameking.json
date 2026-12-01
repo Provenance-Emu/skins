@@ -5047,5 +5047,39 @@
     "ffda142638c2116e",
     "ffdd4faf83a4c2ee",
     "fff08115b43e9a72"
+  ],
+  "stats": {
+    "releases": 1,
+    "lines": 1,
+    "files": 5028,
+    "variantsCompleted": 5028,
+    "systems": 1,
+    "dualScreen": 0,
+    "firstAddedAt": "2026-04-02",
+    "lastAddedAt": "2026-11-30",
+    "reachTier": 0
+  },
+  "badges": [
+    {
+      "id": "creator.first-release",
+      "title": "First release",
+      "description": "Published a skin on EmuSkins.",
+      "symbol": "sparkles",
+      "earnedAt": "2026-11-06"
+    },
+    {
+      "id": "creator.family-builder",
+      "title": "Family builder",
+      "description": "Published a release with three or more variants.",
+      "symbol": "square.stack",
+      "earnedAt": "2026-11-06"
+    },
+    {
+      "id": "creator.claimed",
+      "title": "Claimed profile",
+      "description": "Verified as the person behind these skins.",
+      "symbol": "checkmark.circle",
+      "earnedAt": "2026-11-20"
+    }
   ]
 }
