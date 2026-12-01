@@ -11,8 +11,21 @@ async function testTutorial(page) {
   const canvas = example.getByRole("img");
   await canvas.waitFor({ state: "visible" });
   assert.equal(await canvas.getAttribute("width"), "393");
-  await example.getByRole("button", { name: "Landscape" }).click();
-  await example.locator('canvas[data-orientation="landscape"]').waitFor({ state: "visible" });
+  const landscape = example.getByRole("button", { name: "Landscape" });
+  await landscape.click();
+  try {
+    await example.locator('canvas[data-orientation="landscape"]').waitFor({ state: "visible" });
+  } catch (error) {
+    const state = await example.evaluate((figure) => ({
+      selected: figure.querySelector('[aria-pressed="true"]')?.textContent,
+      canvas: figure.querySelector("canvas")?.dataset.orientation,
+      busy: figure.querySelector(".device")?.classList.contains("is-busy"),
+      status: figure.querySelector(".example-status")?.textContent,
+      focused: document.activeElement?.textContent?.trim().slice(0, 60),
+    }));
+    console.error("GameCube orientation state", page.context().browser().browserType().name(), state);
+    throw error;
+  }
   assert.equal(await canvas.getAttribute("width"), "852");
   assert.match(await example.locator(".example-source").textContent(), /"use": "std\.stick"/);
 
