@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preview a Format 2 Skin · EmuSkins</title>
+  <meta name="description" content="Preview a Format 2 controller skin on iPhone and iPad in portrait or landscape.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../logo.svg" type="image/svg+xml">
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="../" class="nav-logo" title="EmuSkins home"><img src="../logo.svg" alt="" width="28" height="28"><b>Emu<span>Skins</span></b></a>
+    <div class="nav-links">
+      <a href="../">Browse</a>
+      <a href="../format/">Create</a>
+      <a href="../edit.html">Editor</a>
+      <a href="../retroarch.html">RetroArch</a>
+    </div>
+  </div>
+</nav>
+<div class="hero" style="padding-bottom: 32px;">
+  <h1>Preview a <span>Format 2 Skin</span></h1>
+</div>
+<main class="submit-wrap" data-shareable-preview>
+  <section class="card-form">
+    <form>
+      <label for="preview-url">Skin URL</label>
+      <div class="url-row">
+        <input id="preview-url" name="skin" required placeholder="https://example.com/skin.json">
+        <button type="submit" class="btn btn-primary">Preview</button>
+      </div>
+    </form>
+    <p>Share the address of this page after loading a skin by URL.</p>
+    <p><label>Or choose a skin archive <input type="file" accept=".deltaskin,.manicskin,.zip"></label></p>
+    <p role="status"></p>
+    <label hidden>Layout <select></select></label>
+    <div data-preview-output></div>
+  </section>
+</main>
+<script type="module" src="../js/skin2/preview-page.js"></script>
+</body>
+</html>
