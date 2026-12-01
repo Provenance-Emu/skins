@@ -21,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from creator_policy import author_slug
+from mirror_creator_images import mirror_repository
 from skin_schema import validate_creator
 
 CREATORS_DIR = "creators"
@@ -261,6 +262,7 @@ def build_directory(entries: list[dict], creators: list[dict], updated: str) -> 
 
     return {
         "version": DIRECTORY_VERSION,
+        "imageRepository": mirror_repository(),
         "updated": updated,
         "creators": [records[k] for k in sorted(records)],
     }

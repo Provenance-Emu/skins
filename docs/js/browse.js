@@ -1968,9 +1968,13 @@ function loadCreatorAvatars() {
     .then(r => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
     .then(data => {
       creatorAvatars = Object.create(null);
+      // The site build supplies the release repository independently of creator-submitted URLs.
+      const repo = data.imageRepository ?? "Provenance-Emu/skins";
+      if (typeof repo !== "string" || !/^[a-z\d-]+\/(?!\.{1,2}$)[a-z\d._-]+$/i.test(repo)) return;
+      const release = `https://github.com/${repo}/releases/download/creators`;
       for (const c of data.creators || []) {
         if (typeof c.slug === "string" && /^[a-z0-9-]{1,50}$/.test(c.slug) &&
-            c.avatarURL === `https://github.com/Provenance-Emu/skins/releases/download/creators/${c.slug}-avatar.png`) {
+            c.avatarURL === `${release}/${c.slug}-avatar.png`) {
           creatorAvatars[c.slug] = c.avatarURL;
         }
       }

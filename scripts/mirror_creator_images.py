@@ -57,6 +57,11 @@ def asset_name(slug: str, kind: str) -> str:
     return f"{slug}-{kind}.png"
 
 
+def mirror_repository() -> str:
+    """Repository used by the claim and site workflows; set GITHUB_REPOSITORY for a local fork build."""
+    return os.environ.get("GITHUB_REPOSITORY", REPO)
+
+
 def mirror_url(slug: str, kind: str, repo: str = REPO) -> str:
     return f"https://github.com/{repo}/releases/download/{RELEASE_TAG}/{asset_name(slug, kind)}"
 
@@ -64,7 +69,7 @@ def mirror_url(slug: str, kind: str, repo: str = REPO) -> str:
 def is_mirrored_image(url, slug, kind: str) -> bool:
     """Only the release asset published for this creator and kind is a profile image."""
     return (isinstance(slug, str) and SLUG_RE.fullmatch(slug) is not None
-            and kind in SIZES and url == mirror_url(slug, kind))
+            and kind in SIZES and url == mirror_url(slug, kind, mirror_repository()))
 
 
 def _resolve_public(host: str) -> "str | None":
@@ -221,7 +226,7 @@ def main():
     parser.add_argument("slug")
     parser.add_argument("--avatar", help="https URL of the avatar")
     parser.add_argument("--banner", help="https URL of the banner")
-    parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", REPO))
+    parser.add_argument("--repo", default=mirror_repository())
     parser.add_argument("--dry-run", action="store_true", help="fetch and resize, upload nothing")
     args = parser.parse_args()
     if not (args.avatar or args.banner):
