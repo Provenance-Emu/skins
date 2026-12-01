@@ -16,8 +16,11 @@ async function run(engine) {
     const visit = path => page.goto(base + path);
     const follows = () => page.evaluate(() => JSON.parse(localStorage.getItem("prov-follows") || "[]"));
     const externalAvatar = "https://example.com/creator-profile.png";
+    const mirroredAvatar = "https://github.com/fork/skins/releases/download/creators/aphaits-avatar.png";
     await page.route("**/creators.json", route => route.fulfill({
-      json: {creators: [{slug: "litritt", avatarURL: externalAvatar}]}
+      json: {imageRepository: "fork/skins", creators: [
+        {slug: "litritt", avatarURL: externalAvatar}, {slug: "aphaits", avatarURL: mirroredAvatar}
+      ]}
     }));
     await visit("/authors/litritt.html");
     await page.locator(".hero .follow-toggle").click();
@@ -26,6 +29,7 @@ async function run(engine) {
     const modalAvatar = page.locator("#modal-content img.author-avatar");
     await modalAvatar.waitFor();
     await page.waitForFunction(() => typeof creatorAvatars !== "undefined" && creatorAvatars !== null);
+    assert.equal(await page.evaluate(() => creatorAvatars.aphaits), mirroredAvatar);
     assert.match(await modalAvatar.getAttribute("src"), /^data:image\/svg\+xml/);
     assert.ok(!requestedImages.includes(externalAvatar));
     assert.ok(!requestedImages.some(url => /^https:\/\/github\.com\/[^/]+\.png\?size=64$/.test(url)));

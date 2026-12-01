@@ -15,6 +15,7 @@ import pytest
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import creator_directory  # noqa: E402
 import creator_pages  # noqa: E402
 import creator_profile_html as profile_html  # noqa: E402
 import generate_author_pages as authors  # noqa: E402
@@ -31,6 +32,11 @@ def skin(i, name, author, **extra):
         "thumbnailURL": f"https://example.com/thumb-{i}.png", "tags": [],
         "downloadCount": 1, "addedAt": "2026-03-01", **extra,
     }
+
+
+@pytest.fixture(autouse=True)
+def release_repository(monkeypatch):
+    monkeypatch.setenv("GITHUB_REPOSITORY", "Provenance-Emu/skins")
 
 
 RELEASE = "https://github.com/Provenance-Emu/skins/releases/download/creators"
@@ -241,6 +247,15 @@ def test_profile_does_not_render_unmirrored_or_mismatched_avatar(url):
 def test_unmirrored_banner_is_omitted_even_for_an_allowed_https_host():
     profile = {**ALICE, "claimed": True, "bannerURL": "https://example.com/banner.png"}
     assert profile_html.banner_html(profile) == ""
+
+
+def test_fork_directory_and_portrait_use_the_release_repository(monkeypatch):
+    monkeypatch.setenv("GITHUB_REPOSITORY", "owner/custom-skins")
+    url = "https://github.com/owner/custom-skins/releases/download/creators/alice-avatar.png"
+    profile = {**ALICE, "avatarURL": url}
+    assert creator_directory.build_directory([], [profile], "2026-01-01")["imageRepository"] == "owner/custom-skins"
+    assert profile_html.image_url(profile, "avatarURL") == url
+    assert profile_html.image_url(ALICE, "avatarURL") is None
 
 
 def test_every_social_key_has_a_label():

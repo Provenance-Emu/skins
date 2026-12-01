@@ -486,7 +486,7 @@ class Context:
         except json.JSONDecodeError:
             labels = []
         return cls(
-            repo=env.get("GITHUB_REPOSITORY", "Provenance-Emu/skins"),
+            repo=env.get("GITHUB_REPOSITORY", mirror.REPO),
             event=env.get("EVENT_NAME", "issues"),
             issue_number=int(env.get("ISSUE_NUMBER", "0")),
             issue_author=env.get("ISSUE_AUTHOR", ""),
