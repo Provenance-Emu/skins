@@ -156,9 +156,30 @@ jobs:
           # addedAt cache (scripts/added_dates.py); absent only if no date could be read
           if [ -f added-dates.json ]; then git add added-dates.json; fi
           git diff --cached --quiet && echo "Nothing to commit" && exit 0
-          git commit -m "chore(thumbnails): generate ${{ steps.generate.outputs.updated }} skin thumbnail(s) [skip ci]"
-          git pull --rebase origin main
-          git push origin main
+          MSG="chore(thumbnails): generate ${{ steps.generate.outputs.updated }} skin thumbnail(s) [skip ci]"
+          git commit -m "$MSG"
+          # Other bots (build-catalog, crawl) push to main too, and both sides
+          # write catalog.json/docs, so a plain `pull --rebase` can conflict and
+          # a push can still lose the race. On rejection, replay only this run's
+          # thumbnails/skins onto the new main and regenerate the catalog there.
+          for attempt in 1 2 3 4 5; do
+            if git push origin main; then exit 0; fi
+            echo "Push rejected (attempt $attempt); replaying onto the new main"
+            sleep $((attempt * 5))
+            git diff --binary HEAD~1 HEAD -- thumbnails/ skins/ > "$RUNNER_TEMP/thumbs.patch"
+            git fetch origin main
+            git reset --hard origin/main
+            git clean -fd docs/ catalog.json added-dates.json
+            git apply --3way --index "$RUNNER_TEMP/thumbs.patch"
+            python3 scripts/build_catalog.py --output docs/catalog.json
+            cp docs/catalog.json catalog.json
+            git add thumbnails/ skins/ docs/ catalog.json
+            if [ -f added-dates.json ]; then git add added-dates.json; fi
+            git diff --cached --quiet && echo "Nothing to commit" && exit 0
+            git commit -m "$MSG"
+          done
+          echo "::error::Push still rejected after 5 attempts"
+          exit 1
 
       - name: Create or update failure issue
         if: failure()
