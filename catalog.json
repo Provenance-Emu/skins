@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "lastUpdated": "2026-12-01T22:38:20Z",
+  "lastUpdated": "2026-12-02T03:02:37Z",
   "totalSkins": 6444,
   "lines": [
     {
@@ -2573,8 +2573,10 @@
       "author": "Darknessblend",
       "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/762210c05ee01072.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/762210c05ee01072-preview-88387140989a.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -2941,7 +2943,7 @@
       "author": "k0vacs",
       "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
       "version": null,
-      "thumbnailURL": null,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/95a93ecc66950ff6.png",
       "screenshotURLs": [],
       "tags": [],
       "deviceSupport": [
@@ -6686,8 +6688,12 @@
       "author": "kawapad",
       "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/9c18140e309c06c7.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/9c18140e309c06c7-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/9c18140e309c06c7-preview-72a2b2d21b3a.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/9c18140e309c06c7-preview-d9dddc29a91a.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -6717,8 +6723,12 @@
       "author": "Darknessblend",
       "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/b606b4c213e89c36.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/b606b4c213e89c36-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/b606b4c213e89c36-preview-b7b1811c1611.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/b606b4c213e89c36-preview-2f73921cccc5.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -11088,8 +11098,10 @@
       "author": "Darknessblend",
       "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/2253a34547a69a28.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/2253a34547a69a28-preview-ed6d393a0919.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -12551,8 +12563,10 @@
       "author": "Darknessblend",
       "gameTypeIdentifier": "com.rileytestut.delta.game.gbc",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/77e45c3c2c18a44e.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/77e45c3c2c18a44e-preview-4ab7d737dd5e.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -15467,8 +15481,10 @@
       "author": "Darknessblend",
       "gameTypeIdentifier": "com.rileytestut.delta.game.gbc",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/c76529ad40b6edb9.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/c76529ad40b6edb9-preview-2bbb9f235edb.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -242798,8 +242814,12 @@
       "author": "Darknessblend",
       "gameTypeIdentifier": "com.rileytestut.delta.game.n64",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42-preview-78645875086b.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42-preview-28a0abb058c5.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -244131,8 +244151,10 @@
       "author": "Darknessblend",
       "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/2f36d6f75095266b.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/2f36d6f75095266b-preview-af21e15e1b03.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -247650,7 +247672,7 @@
       "author": "k0vacs",
       "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
       "version": null,
-      "thumbnailURL": null,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/a537b69f533fbeb4.png",
       "screenshotURLs": [],
       "tags": [],
       "deviceSupport": [
@@ -250399,8 +250421,10 @@
       "author": "Darknessblend",
       "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d80cdc4999784ba9.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d80cdc4999784ba9-preview-7ea6d2698aae.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -252421,8 +252445,10 @@
       "author": "Darknessblend",
       "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/0a0dff9e4f8dde73.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/0a0dff9e4f8dde73-preview-5f698f393ecf.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -262864,8 +262890,10 @@
       "author": "starvingartist",
       "gameTypeIdentifier": "com.rileytestut.delta.game.snes",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/6b0d54d9fe4f8ccf.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/6b0d54d9fe4f8ccf-landscape.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -262957,8 +262985,10 @@
       "author": "starvingartist",
       "gameTypeIdentifier": "com.rileytestut.delta.game.snes",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/2bf177723d55357a.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/2bf177723d55357a-landscape.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -263050,8 +263080,10 @@
       "author": "starvingartist",
       "gameTypeIdentifier": "com.rileytestut.delta.game.snes",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/e36ea2360b445a29.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/e36ea2360b445a29-landscape.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -263143,8 +263175,10 @@
       "author": "starvingartist",
       "gameTypeIdentifier": "com.rileytestut.delta.game.snes",
       "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/ef44d58f6d58e670.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/ef44d58f6d58e670-landscape.png"
+      ],
       "tags": [],
       "deviceSupport": [
         "iphone",
@@ -264840,7 +264874,7 @@
       "author": "ClearCaseStudio",
       "gameTypeIdentifier": "public.aoshuang.game.3ds",
       "version": null,
-      "thumbnailURL": null,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/59fa051551c1c4d5.png",
       "screenshotURLs": [],
       "tags": [],
       "deviceSupport": [
@@ -267377,7 +267411,7 @@
       "author": "KenpOurs",
       "gameTypeIdentifier": "public.aoshuang.game.3ds",
       "version": null,
-      "thumbnailURL": null,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/b0eb7454c67620c0.png",
       "screenshotURLs": [],
       "tags": [],
       "deviceSupport": [

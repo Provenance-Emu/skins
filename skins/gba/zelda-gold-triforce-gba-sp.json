@@ -2,8 +2,10 @@
   "author": "Darknessblend",
   "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/2253a34547a69a28.png",
+  "screenshotURLs": [
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/2253a34547a69a28-preview-ed6d393a0919.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,

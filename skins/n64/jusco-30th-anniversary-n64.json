@@ -2,8 +2,12 @@
   "author": "Darknessblend",
   "gameTypeIdentifier": "com.rileytestut.delta.game.n64",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42.png",
+  "screenshotURLs": [
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42-landscape.png",
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42-preview-78645875086b.png",
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42-preview-28a0abb058c5.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,

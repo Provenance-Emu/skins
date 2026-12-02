@@ -2,8 +2,10 @@
   "author": "Darknessblend",
   "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/0a0dff9e4f8dde73.png",
+  "screenshotURLs": [
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/0a0dff9e4f8dde73-preview-5f698f393ecf.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,

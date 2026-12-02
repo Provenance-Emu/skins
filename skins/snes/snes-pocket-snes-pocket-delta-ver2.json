@@ -2,8 +2,10 @@
   "author": "starvingartist",
   "gameTypeIdentifier": "com.rileytestut.delta.game.snes",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/6b0d54d9fe4f8ccf.png",
+  "screenshotURLs": [
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/6b0d54d9fe4f8ccf-landscape.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
