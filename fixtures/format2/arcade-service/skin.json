@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2.0",
+  "requires": ["layout.anchors", "shapes.parametric", "paint.gradients", "effects.shadow", "text", "parts", "parts.std@2.2", "states"],
+  "optional": ["capabilities", "panels", "inputs.semantic"],
+  "identifier": "com.skinkit.fixtures.arcade-service",
+  "name": "Arcade service fixture",
+  "gameTypes": ["com.rileytestut.delta.game.dc"],
+  "reference": { "shortSide": 390, "minScale": 1.0, "maxScale": 1.35 },
+  "bake": { "traits": ["iphone.standard", "iphone.edgeToEdge", "ipad.standard"] },
+
+  "root": {
+    "type": "group", "id": "root",
+    "children": [
+      { "type": "screen", "id": "main", "aspect": 1.3333,
+        "layout": { "size": { "width": "100%" }, "anchor": { "x": "center", "y": "top", "to": "safeArea" } },
+        "when": [ { "orientation": "landscape", "layout": { "size": { "width": null, "height": "70%" } } } ] },
+
+      { "type": "group", "id": "cabinet",
+        "panel": { "name": "service", "label": "Service Panel", "needs": ["input.arcade.coin1"] },
+        "layout": { "size": { "width": 240, "height": 72 }, "anchor": { "x": "center", "y": "bottom", "to": "safeArea" }, "offset": { "y": -160 } },
+        "when": [ { "orientation": "landscape", "layout": { "anchor": { "x": "leading", "y": "bottom", "to": "safeArea" }, "offset": { "x": 12, "y": -8 } } } ],
+        "children": [ { "use": "std.arcadeService", "id": "svc" } ] },
+
+      { "type": "control", "id": "a", "kind": "button", "input": "a",
+        "layout": { "size": { "width": 60, "height": 60 }, "anchor": { "x": "trailing", "y": "bottom", "to": "safeArea" }, "offset": { "x": -12, "y": -8 } },
+        "children": [ { "type": "shape", "shape": { "kind": "ellipse" }, "fills": [ { "type": "solid", "color": "#D8362F" } ] } ] },
+      { "type": "control", "id": "b", "kind": "button", "input": "b",
+        "layout": { "size": { "width": 60, "height": 60 }, "anchor": { "x": "trailing", "y": "bottom", "to": "safeArea" }, "offset": { "x": -84, "y": -8 } },
+        "children": [ { "type": "shape", "shape": { "kind": "ellipse" }, "fills": [ { "type": "solid", "color": "#2F7FD8" } ] } ] },
+      { "type": "control", "id": "start", "kind": "button", "input": "start",
+        "layout": { "size": { "width": 64, "height": 44 }, "anchor": { "x": "center", "y": "bottom", "to": "safeArea" }, "offset": { "y": -90 } },
+        "when": [ { "orientation": "landscape", "layout": { "anchor": { "x": "trailing", "y": "bottom", "to": "safeArea" }, "offset": { "x": -160, "y": -26 } } } ],
+        "children": [ { "type": "shape", "shape": { "kind": "capsule" }, "fills": [ { "type": "solid", "color": "#5A5D66" } ] } ] }
+    ]
+  }
+}

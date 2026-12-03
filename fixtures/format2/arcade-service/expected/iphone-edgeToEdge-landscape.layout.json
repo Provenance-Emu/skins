@@ -1,0 +1,17 @@
+{
+  "canvas": {"height":393,"safeArea":{"bottom":21,"left":59,"right":59,"top":0},"width":852},
+  "device": "iphone",
+  "displayType": "edgeToEdge",
+  "orientation": "landscape",
+  "trait": "iphone-edgeToEdge-landscape",
+  "nodes": [
+    {"frame":[0,0,852,393],"id":"root","path":"/root","type":"group"},
+    {"frame":[252.5,0,347,260.5],"id":"main","path":"/root/children/0","type":"screen"},
+    {"frame":[720.5,303.5,60.5,60.5],"hitFrame":[720.5,303.5,60.5,60.5],"id":"a","kind":"button","path":"/root/children/2","type":"control"},
+    {"frame":[720.5,303.5,60.5,60.5],"path":"/root/children/2/children/0","type":"shape"},
+    {"frame":[648,303.5,60.5,60.5],"hitFrame":[648,303.5,60.5,60.5],"id":"b","kind":"button","path":"/root/children/3","type":"control"},
+    {"frame":[648,303.5,60.5,60.5],"path":"/root/children/3/children/0","type":"shape"},
+    {"frame":[567.5,301.5,64.5,44.5],"hitFrame":[567.5,301.5,64.5,44.5],"id":"start","kind":"button","path":"/root/children/4","type":"control"},
+    {"frame":[567.5,301.5,64.5,44.5],"path":"/root/children/4/children/0","type":"shape"}
+  ]
+}

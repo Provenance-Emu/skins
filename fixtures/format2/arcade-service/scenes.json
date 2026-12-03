@@ -1,0 +1,4 @@
+{
+  "wired": { "capabilities": ["input.arcade.coin1", "input.arcade.service", "input.arcade.test"], "flags": [], "pictures": [] },
+  "coinOnly": { "capabilities": ["input.arcade.coin1"], "flags": [], "pictures": [] }
+}
