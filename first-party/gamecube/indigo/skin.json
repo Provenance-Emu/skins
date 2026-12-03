@@ -1,0 +1,148 @@
+{
+  "formatVersion": "2.0",
+  "requires": ["layout.anchors", "layout.stack", "layout.repeat", "shapes.parametric", "shapes.path", "paint.gradients", "effects.shadow", "text",
+               "parts", "parts.std@2.0", "tokens", "themes", "states", "controls.dpad", "controls.thumbstick"],
+  "identifier": "com.provenance-emu.skins.gamecube.indigo",
+  "name": "Indigo",
+  "author": "Provenance Emu",
+  "gameTypes": ["com.provenance.gamecube"],
+  "reference": { "shortSide": 390, "minScale": 1.0, "maxScale": 1.35 },
+  "bake": { "traits": ["iphone.standard", "iphone.edgeToEdge", "ipad.standard"] },
+
+  "tokens": {
+    "deckTop": "#5A4DB8",
+    "deckBottom": "#2B2468",
+    "deckRim": "#FFFFFF47",
+    "deckInk": "#FFFFFF8C",
+    "glow": "#A38BFF",
+    "greyTop": "#F1EFF7",
+    "greyBottom": "#A7A3BA",
+    "greyLabel": "#2A2456D9",
+    "aTop": "#4FD9A0",
+    "aBottom": "#12875F",
+    "bTop": "#F4585A",
+    "bBottom": "#A3161F",
+    "zTop": "#8C7BF0",
+    "zBottom": "#4334A6",
+    "cTop": "#FFD84A",
+    "cBottom": "#C99700",
+    "label": "#FFFFFFF2",
+    "gap": 8,
+    "diagonal": 70,
+    "diagonalBack": -70,
+    "mainStick": 132,
+    "cStick": 100,
+    "dpad": 104,
+    "leadingEdge": { "length": { "sum": [{ "max": [{ "safe": "left" }, 8] }, 8] } },
+    "trailingEdge": { "length": { "sum": [{ "max": [{ "safe": "right" }, 8] }, 8] } },
+    "bottomEdge": { "length": { "sum": [{ "max": [{ "safe": "bottom" }, 8] }, 6] } },
+    "kidney": { "string": "M0.12 0.55 C0.05 0.05 0.60 -0.08 0.88 0.45 C1.05 0.62 0.50 1.08 0.12 0.55 Z" }
+  },
+
+  "themes": {
+    "Jet": { "deckTop": "#3A3A40", "deckBottom": "#131316", "glow": "#B9B9C6", "greyTop": "#D9D9DE", "greyBottom": "#8A8A94",
+             "greyLabel": "#17171AD9", "zTop": "#6F6F7A", "zBottom": "#34343B" },
+    "Spice": { "deckTop": "#FF9A3D", "deckBottom": "#C2500A", "glow": "#FFC58A", "greyLabel": "#5A2606D9",
+               "zTop": "#7A6AE0", "zBottom": "#3D2F9C" },
+    "Platinum": { "deckTop": "#E6E7EC", "deckBottom": "#9EA1AD", "deckRim": "#FFFFFFB3", "deckInk": "#2B2D3699", "glow": "#FFFFFF",
+                  "greyTop": "#FAFAFC", "greyBottom": "#B9BBC6", "greyLabel": "#2B2D36D9" }
+  },
+
+  "root": {
+    "type": "group", "id": "canvas",
+    "children": [
+      { "type": "screen", "id": "screen", "role": "main", "aspect": 1.3333,
+        "layout": { "size": { "width": "100%" }, "anchor": { "x": "center", "y": "top", "to": "safeArea" } },
+        "when": [ { "orientation": "landscape",
+                    "layout": { "size": { "width": null, "height": "100%" }, "anchor": { "x": "center", "y": "center", "to": "parent" } } } ] },
+
+      { "type": "shape", "id": "deck", "visible": { "orientation": "portrait" },
+        "shape": { "kind": "rect", "corners": [24, 24, 0, 0] },
+        "layout": { "size": { "width": "100%", "height": 640 }, "anchor": { "x": "center", "y": "bottom", "to": "#screen" }, "offset": { "y": 646 } },
+        "fills": [
+          { "type": "linear", "start": [0.5, 0], "end": [0.5, 0.8], "stops": [["$deckTop", 0], ["$deckBottom", 1]] },
+          { "type": "linear", "start": [0.5, 0], "end": [0.5, 0.12], "stops": [["#FFFFFF2E", 0], ["#FFFFFF00", 1]] }
+        ],
+        "strokes": [ { "color": "$deckRim", "width": 1.5, "align": "inner" } ] },
+
+      { "type": "group", "id": "badge", "visible": { "orientation": "portrait" },
+        "layout": { "size": { "width": "100%", "height": 52 }, "anchor": { "x": "center", "y": "bottom", "to": "#screen" }, "offset": { "y": 58 } },
+        "children": [
+          { "type": "text", "text": "P R O V E N A N C E", "font": { "size": 9, "weight": "bold" }, "color": "$deckInk", "align": "center",
+            "layout": { "size": { "width": "100%", "height": 14 }, "anchor": { "x": "center", "y": "top" }, "offset": { "y": 16 } } },
+          { "type": "shape", "shape": { "kind": "capsule" }, "fills": [ { "type": "solid", "color": "#00000040" } ],
+            "layout": { "size": { "width": "86%", "height": 2 }, "anchor": { "x": "center", "y": "bottom" }, "offset": { "y": -3 } } },
+          { "type": "shape", "shape": { "kind": "capsule" }, "fills": [ { "type": "solid", "color": "$deckRim", "opacity": 0.6 } ],
+            "layout": { "size": { "width": "86%", "height": 1 }, "anchor": { "x": "center", "y": "bottom" }, "offset": { "y": -2 } } }
+        ] },
+
+      { "type": "group", "id": "controls",
+        "layout": { "inset": { "top": { "safe": "top" }, "left": "$leadingEdge", "right": "$trailingEdge", "bottom": "$bottomEdge" } },
+        "children": [
+          { "type": "group", "id": "leftColumn",
+            "stack": { "axis": "vertical", "spacing": "$gap", "align": "center" },
+            "layout": { "anchor": { "x": "leading", "y": "bottom" } },
+            "children": [
+              { "use": "std.stick", "id": "mainStick", "with": { "input": "leftThumbstick", "top": "$greyTop", "bottom": "$greyBottom", "glow": "$glow" },
+                "layout": { "size": { "width": "$mainStick", "height": "$mainStick" } } },
+              { "use": "std.dpad", "id": "dpad", "with": { "top": "$greyTop", "bottom": "$greyBottom", "glow": "$glow", "arrowColor": "$greyLabel" },
+                "layout": { "size": { "width": "$dpad", "height": "$dpad" } },
+                "when": [ { "orientation": "landscape", "layout": { "offset": { "x": "$diagonal" } } } ] }
+            ] },
+
+          { "type": "group", "id": "rightColumn",
+            "stack": { "axis": "vertical", "spacing": "$gap", "align": "center" },
+            "layout": { "anchor": { "x": "trailing", "y": "bottom" } },
+            "children": [
+              { "type": "group", "id": "face", "layout": { "size": { "width": 170, "height": 134 }, "anchor": { "x": "trailing" } },
+                "children": [
+                  { "use": "std.faceButton", "id": "y", "with": { "input": "y", "label": "Y", "top": "$greyTop", "bottom": "$greyBottom", "glow": "$glow", "labelColor": "$greyLabel",
+                                                                  "shape": { "kind": "path", "box": [0, 0, 1, 1], "d": "$kidney" } },
+                    "layout": { "frame": [49, 0, 64, 44] } },
+                  { "use": "std.faceButton", "id": "x", "with": { "input": "x", "label": "X", "top": "$greyTop", "bottom": "$greyBottom", "glow": "$glow", "labelColor": "$greyLabel",
+                                                                  "shape": { "kind": "path", "box": [0, 0, 1, 1], "d": "$kidney" } },
+                    "layout": { "frame": [126, 48, 44, 64] } },
+                  { "use": "std.faceButton", "id": "a", "with": { "input": "a", "label": "A", "top": "$aTop", "bottom": "$aBottom", "glow": "$glow", "labelColor": "$label" },
+                    "layout": { "frame": [48, 50, 72, 72] } },
+                  { "use": "std.faceButton", "id": "b", "with": { "input": "b", "label": "B", "top": "$bTop", "bottom": "$bBottom", "glow": "$glow", "labelColor": "$label" },
+                    "layout": { "frame": [0, 86, 48, 48] } }
+                ] },
+              { "use": "std.stick", "id": "cStick", "with": { "input": "rightThumbstick", "top": "$cTop", "bottom": "$cBottom", "glow": "$glow" },
+                "layout": { "size": { "width": "$cStick", "height": "$cStick" } },
+                "when": [ { "orientation": "landscape", "layout": { "offset": { "x": "$diagonalBack" } } } ] }
+            ] },
+
+          { "use": "std.pill", "id": "mic", "with": { "input": "mic", "label": "MIC", "top": "$zTop", "bottom": "$zBottom", "glow": "$glow", "labelColor": "$label" },
+            "visible": { "flag": "microphone" },
+            "layout": { "size": { "width": 64, "height": 44 }, "anchor": { "x": "center", "y": "bottom" }, "offset": { "y": -104 } },
+            "when": [ { "orientation": "landscape", "layout": { "offset": { "y": -52 } } } ] },
+          { "type": "control", "id": "menu", "kind": "action", "input": "menu",
+            "layout": { "size": { "width": 64, "height": 44 }, "anchor": { "x": "center", "y": "bottom" }, "offset": { "y": -52 } },
+            "when": [ { "orientation": "landscape", "layout": { "offset": { "x": -38, "y": 0 } } } ],
+            "states": { "pressed": { "scale": 0.92 } },
+            "children": [
+              { "type": "shape", "shape": { "kind": "capsule" },
+                "fills": [ { "type": "solid", "color": "#00000047" } ],
+                "strokes": [ { "color": "$greyTop", "opacity": 0.75, "width": 1.5, "align": "inner" } ] },
+              { "type": "text", "text": "MENU", "font": { "size": 11, "weight": "bold" }, "color": "$greyTop", "align": "center" }
+            ] },
+          { "use": "std.pill", "id": "start", "with": { "input": "start", "label": "START", "top": "$greyTop", "bottom": "$greyBottom", "glow": "$glow", "labelColor": "$greyLabel" },
+            "layout": { "size": { "width": 64, "height": 44 }, "anchor": { "x": "center", "y": "bottom" } },
+            "when": [ { "orientation": "landscape", "layout": { "offset": { "x": 38 } } } ] }
+        ] },
+
+      { "use": "std.triggerBar", "id": "l", "with": { "input": "l", "label": "L", "top": "$greyTop", "bottom": "$greyBottom", "labelColor": "$greyLabel" },
+        "layout": { "size": { "width": 96, "height": 44 }, "anchor": { "x": "leading", "y": "bottom", "to": "#controls" }, "offset": { "x": 0, "y": -252 } },
+        "when": [ { "orientation": "landscape",
+                    "layout": { "anchor": { "x": "leading", "y": "top", "to": "safeArea" }, "offset": { "x": 16, "y": 12 } } } ] },
+      { "use": "std.triggerBar", "id": "r", "with": { "input": "r", "label": "R", "top": "$greyTop", "bottom": "$greyBottom", "labelColor": "$greyLabel" },
+        "layout": { "size": { "width": 96, "height": 44 }, "anchor": { "x": "trailing", "y": "bottom", "to": "#controls" }, "offset": { "x": 0, "y": -252 } },
+        "when": [ { "orientation": "landscape",
+                    "layout": { "anchor": { "x": "trailing", "y": "top", "to": "safeArea" }, "offset": { "x": -16, "y": 12 } } } ] },
+      { "use": "std.triggerBar", "id": "z", "with": { "input": "z", "label": "Z", "kind": "button", "top": "$zTop", "bottom": "$zBottom", "labelColor": "$label" },
+        "layout": { "size": { "width": 72, "height": 44 }, "anchor": { "x": "trailing", "y": "bottom", "to": "#controls" }, "offset": { "x": -104, "y": -252 } },
+        "when": [ { "orientation": "landscape",
+                    "layout": { "anchor": { "x": "trailing", "y": "top", "to": "safeArea" }, "offset": { "x": -120, "y": 12 } } } ] }
+    ]
+  }
+}
