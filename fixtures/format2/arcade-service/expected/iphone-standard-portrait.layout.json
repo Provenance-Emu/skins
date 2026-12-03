@@ -1,0 +1,17 @@
+{
+  "canvas": {"height":736,"safeArea":{"bottom":0,"left":0,"right":0,"top":0},"width":414},
+  "device": "iphone",
+  "displayType": "standard",
+  "orientation": "portrait",
+  "trait": "iphone-standard-portrait",
+  "nodes": [
+    {"frame":[0,0,414,736],"id":"root","path":"/root","type":"group"},
+    {"frame":[0,0,414,310.5],"id":"main","path":"/root/children/0","type":"screen"},
+    {"frame":[337.5,664,64,63.5],"hitFrame":[337.5,664,64,63.5],"id":"a","kind":"button","path":"/root/children/2","type":"control"},
+    {"frame":[337.5,664,64,63.5],"path":"/root/children/2/children/0","type":"shape"},
+    {"frame":[261,664,64,63.5],"hitFrame":[261,664,64,63.5],"id":"b","kind":"button","path":"/root/children/3","type":"control"},
+    {"frame":[261,664,64,63.5],"path":"/root/children/3/children/0","type":"shape"},
+    {"frame":[173,594,68,46.5],"hitFrame":[173,594,68,46.5],"id":"start","kind":"button","path":"/root/children/4","type":"control"},
+    {"frame":[173,594,68,46.5],"path":"/root/children/4/children/0","type":"shape"}
+  ]
+}

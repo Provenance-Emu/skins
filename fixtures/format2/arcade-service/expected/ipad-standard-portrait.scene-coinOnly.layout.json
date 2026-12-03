@@ -1,0 +1,24 @@
+{
+  "canvas": {"height":1194,"safeArea":{"bottom":20,"left":0,"right":0,"top":24},"width":834},
+  "device": "ipad",
+  "displayType": "standard",
+  "orientation": "portrait",
+  "trait": "ipad-standard-portrait",
+  "nodes": [
+    {"frame":[0,0,834,1194],"id":"root","path":"/root","type":"group"},
+    {"frame":[0,24,834,625.5],"id":"main","path":"/root/children/0","type":"screen"},
+    {"frame":[255,861,324,97],"id":"cabinet","path":"/root/children/1","type":"group"},
+    {"frame":[255,861,324,97],"id":"svc","path":"/root/children/1/children/0","type":"group"},
+    {"frame":[255,861,324,97],"id":"svc.plate","path":"/root/children/1/children/0/children/0","type":"shape"},
+    {"frame":[268,874.5,123,70],"hitFrame":[268,874.5,123,70],"id":"svc.coin","kind":"button","path":"/root/children/1/children/0/children/1","type":"control"},
+    {"frame":[268,874.5,123,70],"id":"svc.coinFace","path":"/root/children/1/children/0/children/1/children/0","type":"shape"},
+    {"frame":[280.5,890,7,39],"id":"svc.coinSlot","path":"/root/children/1/children/0/children/1/children/1","type":"shape"},
+    {"frame":[268,874.5,123,70],"path":"/root/children/1/children/0/children/1/children/2","type":"text"},
+    {"frame":[737,1082,81,81],"hitFrame":[737,1082,81,81],"id":"a","kind":"button","path":"/root/children/2","type":"control"},
+    {"frame":[737,1082,81,81],"path":"/root/children/2/children/0","type":"shape"},
+    {"frame":[639.5,1082,81,81],"hitFrame":[639.5,1082,81,81],"id":"b","kind":"button","path":"/root/children/3","type":"control"},
+    {"frame":[639.5,1082,81,81],"path":"/root/children/3/children/0","type":"shape"},
+    {"frame":[374,993,86,59.5],"hitFrame":[374,993,86,59.5],"id":"start","kind":"button","path":"/root/children/4","type":"control"},
+    {"frame":[374,993,86,59.5],"path":"/root/children/4/children/0","type":"shape"}
+  ]
+}

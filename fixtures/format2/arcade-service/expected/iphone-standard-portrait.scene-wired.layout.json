@@ -1,0 +1,30 @@
+{
+  "canvas": {"height":736,"safeArea":{"bottom":0,"left":0,"right":0,"top":0},"width":414},
+  "device": "iphone",
+  "displayType": "standard",
+  "orientation": "portrait",
+  "trait": "iphone-standard-portrait",
+  "nodes": [
+    {"frame":[0,0,414,736],"id":"root","path":"/root","type":"group"},
+    {"frame":[0,0,414,310.5],"id":"main","path":"/root/children/0","type":"screen"},
+    {"frame":[79.5,489.5,255,76.5],"id":"cabinet","path":"/root/children/1","type":"group"},
+    {"frame":[79.5,489.5,255,76.5],"id":"svc","path":"/root/children/1/children/0","type":"group"},
+    {"frame":[79.5,489.5,255,76.5],"id":"svc.plate","path":"/root/children/1/children/0/children/0","type":"shape"},
+    {"frame":[90,500.5,96.5,55],"hitFrame":[90,500.5,96.5,55],"id":"svc.coin","kind":"button","path":"/root/children/1/children/0/children/1","type":"control"},
+    {"frame":[90,500.5,96.5,55],"id":"svc.coinFace","path":"/root/children/1/children/0/children/1/children/0","type":"shape"},
+    {"frame":[99.5,512.5,6,31],"id":"svc.coinSlot","path":"/root/children/1/children/0/children/1/children/1","type":"shape"},
+    {"frame":[90,500.5,96.5,55],"path":"/root/children/1/children/0/children/1/children/2","type":"text"},
+    {"frame":[197,500.5,61,55],"hitFrame":[197,500.5,61,55],"id":"svc.service","kind":"button","path":"/root/children/1/children/0/children/2","type":"control"},
+    {"frame":[197,500.5,61,55],"id":"svc.serviceFace","path":"/root/children/1/children/0/children/2/children/0","type":"shape"},
+    {"frame":[197,500.5,61,55],"path":"/root/children/1/children/0/children/2/children/1","type":"text"},
+    {"frame":[263,500.5,61,55],"hitFrame":[263,500.5,61,55],"id":"svc.test","kind":"button","path":"/root/children/1/children/0/children/3","type":"control"},
+    {"frame":[263,500.5,61,55],"id":"svc.testFace","path":"/root/children/1/children/0/children/3/children/0","type":"shape"},
+    {"frame":[263,500.5,61,55],"path":"/root/children/1/children/0/children/3/children/1","type":"text"},
+    {"frame":[337.5,664,64,63.5],"hitFrame":[337.5,664,64,63.5],"id":"a","kind":"button","path":"/root/children/2","type":"control"},
+    {"frame":[337.5,664,64,63.5],"path":"/root/children/2/children/0","type":"shape"},
+    {"frame":[261,664,64,63.5],"hitFrame":[261,664,64,63.5],"id":"b","kind":"button","path":"/root/children/3","type":"control"},
+    {"frame":[261,664,64,63.5],"path":"/root/children/3/children/0","type":"shape"},
+    {"frame":[173,594,68,46.5],"hitFrame":[173,594,68,46.5],"id":"start","kind":"button","path":"/root/children/4","type":"control"},
+    {"frame":[173,594,68,46.5],"path":"/root/children/4/children/0","type":"shape"}
+  ]
+}

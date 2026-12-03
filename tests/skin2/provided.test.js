@@ -199,4 +199,15 @@ describe("capabilities, panels and semantic inputs", () => {
     assert.equal(resolutionNode(r, "v.lcd").node.source, "vmu.p2");
     assert.deepEqual(provided(r).pictures, ["vmu.p2"]);
   });
+
+  test("std.arcadeService is parts.std@2.2 and its buttons follow their capabilities", () => {
+    const text = skin(`{"use":"std.arcadeService","id":"s","layout":{"size":{"width":240,"height":72}}}`);
+    const doc = loadDocument(text);
+    const used = usedFeatures(parseJSON(text), [doc]);
+    assert.ok(used.has("parts.std@2.2") && used.has("inputs.semantic") && !used.has("parts.std@2.1") && !used.has("parts.std@2.0"));
+    const all = ["input.arcade.coin1", "input.arcade.service", "input.arcade.test"];
+    assert.deepEqual([...provided(resolve(doc, env({ capabilities: all }))).inputs].sort(), ["arcade.coin1", "arcade.service", "arcade.test"]);
+    assert.deepEqual([...provided(resolve(doc, env({ capabilities: ["input.arcade.coin1"] }))).inputs], ["arcade.coin1"]);
+    assert.deepEqual([...provided(resolve(doc, env({ capabilities: [] }))).inputs], []);
+  });
 });

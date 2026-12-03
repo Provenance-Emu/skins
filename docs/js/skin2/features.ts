@@ -19,10 +19,14 @@ export const ALL_FEATURES: string[] = [
   "controls.dpad", "controls.thumbstick", "controls.touchSurface",
   "parts.std@2.0",
   "capabilities", "screens.accessory", "panels", "inputs.semantic", "parts.std@2.1",
+  "parts.std@2.2",
 ];
 
 /** The standard parts added in 2.1: a skin that uses one lists parts.std@2.1. */
 export const STD_PARTS_21: ReadonlySet<string> = new Set(["std.vmu"]);
+
+/** The standard parts added in 2.2: a skin that uses one lists parts.std@2.2. */
+export const STD_PARTS_22: ReadonlySet<string> = new Set(["std.arcadeService"]);
 
 /** The features this TypeScript renderer draws. `effects.ci` is not here: Core Image entries are skipped, so a
     skin that lists it falls back to its bake. */
@@ -35,6 +39,7 @@ export const SUPPORTED_FEATURES: ReadonlySet<string> = new Set([
   "parts", "parts.std@2.0", "tokens", "themes", "variants", "states",
   "controls.dpad", "controls.thumbstick", "controls.touchSurface",
   "capabilities", "screens.accessory", "panels", "inputs.semantic", "parts.std@2.1",
+  "parts.std@2.2",
 ]);
 
 /** True when this renderer draws every feature in `requires`. */
@@ -62,6 +67,7 @@ function scanUses(v: JSONValue, used: Set<string>): void {
     if (typeof v.use === "string") {
       used.add("parts");
       if (STD_PARTS_21.has(v.use)) used.add("parts.std@2.1");
+      else if (STD_PARTS_22.has(v.use)) used.add("parts.std@2.2");
       else if (v.use.startsWith("std.")) used.add("parts.std@2.0");
     }
     for (const value of Object.values(v)) scanUses(value, used);

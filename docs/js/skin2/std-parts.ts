@@ -1602,5 +1602,300 @@ export const STD_PARTS: Record<string, JSONValue> = {
         }
       ]
     }
+  },
+  "std.arcadeService": {
+    "params": {
+      "coin": {
+        "type": "string",
+        "default": "arcade.coin1"
+      },
+      "body": {
+        "type": "color",
+        "default": "#2A2B31"
+      },
+      "bodyShade": {
+        "type": "color",
+        "default": "#17181C"
+      },
+      "button": {
+        "type": "color",
+        "default": "#454852"
+      },
+      "coinColor": {
+        "type": "color",
+        "default": "#C8902A"
+      },
+      "labelColor": {
+        "type": "color",
+        "default": "#FFFFFFE6"
+      }
+    },
+    "node": {
+      "type": "group",
+      "children": [
+        {
+          "type": "shape",
+          "id": "plate",
+          "shape": {
+            "kind": "rect",
+            "cornerRadius": 10
+          },
+          "fills": [
+            {
+              "type": "linear",
+              "start": [
+                0.5,
+                0
+              ],
+              "end": [
+                0.5,
+                1
+              ],
+              "stops": [
+                [
+                  "@body",
+                  0
+                ],
+                [
+                  "@bodyShade",
+                  1
+                ]
+              ]
+            }
+          ],
+          "strokes": [
+            {
+              "color": "#FFFFFF24",
+              "width": 1,
+              "align": "inner"
+            }
+          ],
+          "effects": [
+            {
+              "type": "shadow",
+              "color": "#00000073",
+              "radius": 4,
+              "offset": [
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "id": "coin",
+          "kind": "button",
+          "input": "@coin",
+          "layout": {
+            "frame": [
+              "4%",
+              "14%",
+              "38%",
+              "72%"
+            ]
+          },
+          "states": {
+            "pressed": {
+              "scale": 0.94,
+              "patch": [
+                {
+                  "target": "#coinFace",
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "@coinColor",
+                      "opacity": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "type": "shape",
+              "id": "coinFace",
+              "shape": {
+                "kind": "rect",
+                "cornerRadius": 7
+              },
+              "fills": [
+                {
+                  "type": "solid",
+                  "color": "@coinColor"
+                }
+              ],
+              "strokes": [
+                {
+                  "color": "#FFFFFF59",
+                  "width": 1,
+                  "align": "inner"
+                }
+              ]
+            },
+            {
+              "type": "shape",
+              "id": "coinSlot",
+              "shape": {
+                "kind": "capsule"
+              },
+              "layout": {
+                "frame": [
+                  "10%",
+                  "22%",
+                  "6%",
+                  "56%"
+                ]
+              },
+              "fills": [
+                {
+                  "type": "solid",
+                  "color": "#000000A6"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "COIN",
+              "font": {
+                "size": 13,
+                "weight": "semibold"
+              },
+              "color": "@labelColor",
+              "align": "center"
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "id": "service",
+          "kind": "button",
+          "input": "arcade.service",
+          "layout": {
+            "frame": [
+              "46%",
+              "14%",
+              "24%",
+              "72%"
+            ]
+          },
+          "states": {
+            "pressed": {
+              "scale": 0.94,
+              "patch": [
+                {
+                  "target": "#serviceFace",
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "@button",
+                      "opacity": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "type": "shape",
+              "id": "serviceFace",
+              "shape": {
+                "kind": "rect",
+                "cornerRadius": 7
+              },
+              "fills": [
+                {
+                  "type": "solid",
+                  "color": "@button"
+                }
+              ],
+              "strokes": [
+                {
+                  "color": "#FFFFFF59",
+                  "width": 1,
+                  "align": "inner"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "SERVICE",
+              "font": {
+                "size": 10,
+                "weight": "semibold"
+              },
+              "color": "@labelColor",
+              "align": "center"
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "id": "test",
+          "kind": "button",
+          "input": "arcade.test",
+          "layout": {
+            "frame": [
+              "72%",
+              "14%",
+              "24%",
+              "72%"
+            ]
+          },
+          "states": {
+            "pressed": {
+              "scale": 0.94,
+              "patch": [
+                {
+                  "target": "#testFace",
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "@button",
+                      "opacity": 0.7
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "type": "shape",
+              "id": "testFace",
+              "shape": {
+                "kind": "rect",
+                "cornerRadius": 7
+              },
+              "fills": [
+                {
+                  "type": "solid",
+                  "color": "@button"
+                }
+              ],
+              "strokes": [
+                {
+                  "color": "#FFFFFF59",
+                  "width": 1,
+                  "align": "inner"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "TEST",
+              "font": {
+                "size": 11,
+                "weight": "semibold"
+              },
+              "color": "@labelColor",
+              "align": "center"
+            }
+          ]
+        }
+      ]
+    }
   }
 };

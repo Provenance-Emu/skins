@@ -26,7 +26,7 @@ test("the manifest names the SkinKit commit the fixtures came from", () => {
 
 test("the fixture set is complete", () => {
   assert.deepEqual(fixtureNames, [
-    "accessory-screen", "dreamcast-vmu", "dual-screen", "effects", "gamecube-icube", "layout", "paint", "panels", "paths", "shapes", "stacks-grids", "states", "std-keypad", "std-parts", "strokes", "text", "variants",
+    "accessory-screen", "arcade-service", "dreamcast-vmu", "dual-screen", "effects", "gamecube-icube", "layout", "paint", "panels", "paths", "shapes", "stacks-grids", "states", "std-keypad", "std-parts", "strokes", "text", "variants",
   ]);
 });
 

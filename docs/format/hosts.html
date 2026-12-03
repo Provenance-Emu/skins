@@ -96,6 +96,7 @@ pictures.set(nil, for: "vmu.p1")       // no picture now</code></pre>
 
 <h2>Older readers and classic apps</h2>
 <p>A skin that uses <code>std.vmu</code> lists <code>parts.std@2.1</code> in <code>requires</code>. An app built before that part draws the skin's classic bake, which holds the controller without the panel, and keeps its own memory unit on screen. Delta and Manic read the same bake.</p>
+<p>The same holds for <code>std.arcadeService</code> and <code>parts.std@2.2</code>: an app built before it draws the bake, which leaves out the coin, service and test buttons, so keep your own until <code>provided.inputs</code> reports them.</p>
 </main>
 
 <footer>

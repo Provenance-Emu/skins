@@ -81,7 +81,7 @@ def test_reference_has_panel_sections():
 def test_overview_lists_the_features_readers_need():
     html = (FORMAT / "index.html").read_text(encoding="utf-8")
     section = html[html.index("<h2>What readers need</h2>"):html.index("<h2>What the classic bake carries</h2>")]
-    for feature in ["capabilities", "screens.accessory", "panels", "inputs.semantic", "parts.std@2.1"]:
+    for feature in ["capabilities", "screens.accessory", "panels", "inputs.semantic", "parts.std@2.1", "parts.std@2.2"]:
         assert f"<code>{feature}</code>" in section, feature
     assert "<code>optional</code>" in section
 
