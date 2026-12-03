@@ -4,8 +4,16 @@
     <title>EmuSkins</title>
     <link>https://emuskins.com/</link>
     <description>Latest community controller skins for Provenance, iCube, iFly, Delta and Manic EMU</description>
-    <lastBuildDate>Tue, 01 Dec 2026 22:40:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:16:24 +0000</lastBuildDate>
     <atom:link href="https://emuskins.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Indigo</title>
+        <link>https://emuskins.com/s/f3c9f60e59b7fa03.html</link>
+        <description>Author: Provenance Emu | Systems: gamecube</description>
+        <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f3c9f60e59b7fa03.html</guid>
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03.png" type="image/png" length="0"/>
+    </item>
     <item>
         <title>76 new layouts in Arcade Skins for Manic EMU</title>
         <link>https://emuskins.com/l/themameking-arcade.html</link>
@@ -20,7 +28,7 @@
         <description>Author: starvingartist | Systems: snes</description>
         <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/2bf177723d55357a.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/2bf177723d55357a.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>SNES Pocket — snes-pocket-joycon-delta-ver2</title>
@@ -28,7 +36,7 @@
         <description>Author: starvingartist | Systems: snes</description>
         <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/e36ea2360b445a29.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/e36ea2360b445a29.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>SNES Pocket — snes-pocket-joystick-delta-ver2</title>
@@ -36,7 +44,7 @@
         <description>Author: starvingartist | Systems: snes</description>
         <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/ef44d58f6d58e670.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/ef44d58f6d58e670.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>218 new layouts in Arcade Skins for Manic EMU</title>
@@ -157,14 +165,6 @@
         <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/80677178cf1455d0.html</guid>
         <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/80677178cf1455d0.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>GameWallah Pocket · Star White (DS, Outside)</title>
-        <link>https://emuskins.com/s/fb14a7a53047ce72.html</link>
-        <description>Author: naiem | Systems: nds</description>
-        <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/fb14a7a53047ce72.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/fb14a7a53047ce72.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
