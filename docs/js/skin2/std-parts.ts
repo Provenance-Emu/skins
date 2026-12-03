@@ -1897,5 +1897,1017 @@ export const STD_PARTS: Record<string, JSONValue> = {
         }
       ]
     }
+  },
+  "std.consoleSwitches": {
+    "params": {
+      "body": {
+        "type": "color",
+        "default": "#2B2420"
+      },
+      "bodyShade": {
+        "type": "color",
+        "default": "#16110E"
+      },
+      "lever": {
+        "type": "color",
+        "default": "#E4E6EA"
+      },
+      "leverShade": {
+        "type": "color",
+        "default": "#9EA3AB"
+      },
+      "button": {
+        "type": "color",
+        "default": "#4A4B52"
+      },
+      "labelColor": {
+        "type": "color",
+        "default": "#FFFFFFE6"
+      }
+    },
+    "node": {
+      "type": "group",
+      "children": [
+        {
+          "type": "shape",
+          "id": "plate",
+          "shape": {
+            "kind": "rect",
+            "cornerRadius": 10
+          },
+          "fills": [
+            {
+              "type": "linear",
+              "start": [
+                0.5,
+                0
+              ],
+              "end": [
+                0.5,
+                1
+              ],
+              "stops": [
+                [
+                  "@body",
+                  0
+                ],
+                [
+                  "@bodyShade",
+                  1
+                ]
+              ]
+            }
+          ],
+          "strokes": [
+            {
+              "color": "#FFFFFF24",
+              "width": 1,
+              "align": "inner"
+            }
+          ],
+          "effects": [
+            {
+              "type": "shadow",
+              "color": "#00000073",
+              "radius": 4,
+              "offset": [
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "row",
+          "layout": {
+            "inset": 6
+          },
+          "stack": {
+            "axis": "horizontal",
+            "spacing": 4,
+            "align": "center",
+            "distribute": "spaceBetween"
+          },
+          "children": [
+            {
+              "type": "control",
+              "id": "difficultyLeft",
+              "kind": "switch",
+              "input": "console.difficulty.left",
+              "layout": {
+                "size": {
+                  "width": 52,
+                  "height": "100%"
+                }
+              },
+              "states": {
+                "on": {
+                  "patch": [
+                    {
+                      "target": "#difficultyLeftLeverB",
+                      "opacity": 0
+                    },
+                    {
+                      "target": "#difficultyLeftLeverA",
+                      "opacity": 1
+                    }
+                  ]
+                },
+                "pressed": {
+                  "scale": 0.96
+                }
+              },
+              "children": [
+                {
+                  "type": "shape",
+                  "id": "difficultyLeftSlot",
+                  "shape": {
+                    "kind": "capsule"
+                  },
+                  "layout": {
+                    "frame": [
+                      "38%",
+                      "12%",
+                      "24%",
+                      "56%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "#000000B3"
+                    }
+                  ]
+                },
+                {
+                  "type": "shape",
+                  "id": "difficultyLeftLeverB",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 3
+                  },
+                  "layout": {
+                    "frame": [
+                      "28%",
+                      "46%",
+                      "44%",
+                      "24%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "linear",
+                      "start": [
+                        0.5,
+                        0
+                      ],
+                      "end": [
+                        0.5,
+                        1
+                      ],
+                      "stops": [
+                        [
+                          "@lever",
+                          0
+                        ],
+                        [
+                          "@leverShade",
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#00000066",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ]
+                },
+                {
+                  "type": "shape",
+                  "id": "difficultyLeftLeverA",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 3
+                  },
+                  "layout": {
+                    "frame": [
+                      "28%",
+                      "10%",
+                      "44%",
+                      "24%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "linear",
+                      "start": [
+                        0.5,
+                        0
+                      ],
+                      "end": [
+                        0.5,
+                        1
+                      ],
+                      "stops": [
+                        [
+                          "@lever",
+                          0
+                        ],
+                        [
+                          "@leverShade",
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#00000066",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ],
+                  "opacity": 0
+                },
+                {
+                  "type": "text",
+                  "text": "A",
+                  "font": {
+                    "size": 7,
+                    "weight": "bold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "opacity": 0.7,
+                  "layout": {
+                    "frame": [
+                      "68%",
+                      "8%",
+                      "30%",
+                      "20%"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": "B",
+                  "font": {
+                    "size": 7,
+                    "weight": "bold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "opacity": 0.7,
+                  "layout": {
+                    "frame": [
+                      "68%",
+                      "48%",
+                      "30%",
+                      "20%"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": "L DIFF",
+                  "font": {
+                    "size": 8,
+                    "weight": "semibold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "layout": {
+                    "frame": [
+                      "0%",
+                      "74%",
+                      "100%",
+                      "22%"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "control",
+              "id": "tvType",
+              "kind": "switch",
+              "input": "console.tvType",
+              "layout": {
+                "size": {
+                  "width": 52,
+                  "height": "100%"
+                }
+              },
+              "states": {
+                "on": {
+                  "patch": [
+                    {
+                      "target": "#tvTypeLeverB",
+                      "opacity": 0
+                    },
+                    {
+                      "target": "#tvTypeLeverA",
+                      "opacity": 1
+                    }
+                  ]
+                },
+                "pressed": {
+                  "scale": 0.96
+                }
+              },
+              "children": [
+                {
+                  "type": "shape",
+                  "id": "tvTypeSlot",
+                  "shape": {
+                    "kind": "capsule"
+                  },
+                  "layout": {
+                    "frame": [
+                      "38%",
+                      "12%",
+                      "24%",
+                      "56%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "#000000B3"
+                    }
+                  ]
+                },
+                {
+                  "type": "shape",
+                  "id": "tvTypeLeverB",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 3
+                  },
+                  "layout": {
+                    "frame": [
+                      "28%",
+                      "46%",
+                      "44%",
+                      "24%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "linear",
+                      "start": [
+                        0.5,
+                        0
+                      ],
+                      "end": [
+                        0.5,
+                        1
+                      ],
+                      "stops": [
+                        [
+                          "@lever",
+                          0
+                        ],
+                        [
+                          "@leverShade",
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#00000066",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ]
+                },
+                {
+                  "type": "shape",
+                  "id": "tvTypeLeverA",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 3
+                  },
+                  "layout": {
+                    "frame": [
+                      "28%",
+                      "10%",
+                      "44%",
+                      "24%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "linear",
+                      "start": [
+                        0.5,
+                        0
+                      ],
+                      "end": [
+                        0.5,
+                        1
+                      ],
+                      "stops": [
+                        [
+                          "@lever",
+                          0
+                        ],
+                        [
+                          "@leverShade",
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#00000066",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ],
+                  "opacity": 0
+                },
+                {
+                  "type": "text",
+                  "text": "COL",
+                  "font": {
+                    "size": 7,
+                    "weight": "bold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "opacity": 0.7,
+                  "layout": {
+                    "frame": [
+                      "68%",
+                      "8%",
+                      "30%",
+                      "20%"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": "B·W",
+                  "font": {
+                    "size": 7,
+                    "weight": "bold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "opacity": 0.7,
+                  "layout": {
+                    "frame": [
+                      "68%",
+                      "48%",
+                      "30%",
+                      "20%"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": "TV TYPE",
+                  "font": {
+                    "size": 8,
+                    "weight": "semibold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "layout": {
+                    "frame": [
+                      "0%",
+                      "74%",
+                      "100%",
+                      "22%"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "control",
+              "id": "start",
+              "kind": "button",
+              "input": "console.start",
+              "layout": {
+                "size": {
+                  "width": 52,
+                  "height": "100%"
+                }
+              },
+              "states": {
+                "pressed": {
+                  "scale": 0.94,
+                  "patch": [
+                    {
+                      "target": "#startFace",
+                      "fills": [
+                        {
+                          "type": "solid",
+                          "color": "@button",
+                          "opacity": 0.7
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "children": [
+                {
+                  "type": "shape",
+                  "id": "startFace",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 6
+                  },
+                  "layout": {
+                    "frame": [
+                      "10%",
+                      "12%",
+                      "80%",
+                      "56%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "@button"
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#FFFFFF40",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "START",
+                  "font": {
+                    "size": 8,
+                    "weight": "semibold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "layout": {
+                    "frame": [
+                      "0%",
+                      "74%",
+                      "100%",
+                      "22%"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "control",
+              "id": "pause",
+              "kind": "button",
+              "input": "console.pause",
+              "layout": {
+                "size": {
+                  "width": 52,
+                  "height": "100%"
+                }
+              },
+              "states": {
+                "pressed": {
+                  "scale": 0.94,
+                  "patch": [
+                    {
+                      "target": "#pauseFace",
+                      "fills": [
+                        {
+                          "type": "solid",
+                          "color": "@button",
+                          "opacity": 0.7
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "children": [
+                {
+                  "type": "shape",
+                  "id": "pauseFace",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 6
+                  },
+                  "layout": {
+                    "frame": [
+                      "10%",
+                      "12%",
+                      "80%",
+                      "56%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "@button"
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#FFFFFF40",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "PAUSE",
+                  "font": {
+                    "size": 8,
+                    "weight": "semibold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "layout": {
+                    "frame": [
+                      "0%",
+                      "74%",
+                      "100%",
+                      "22%"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "control",
+              "id": "select",
+              "kind": "button",
+              "input": "console.select",
+              "layout": {
+                "size": {
+                  "width": 52,
+                  "height": "100%"
+                }
+              },
+              "states": {
+                "pressed": {
+                  "scale": 0.94,
+                  "patch": [
+                    {
+                      "target": "#selectFace",
+                      "fills": [
+                        {
+                          "type": "solid",
+                          "color": "@button",
+                          "opacity": 0.7
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "children": [
+                {
+                  "type": "shape",
+                  "id": "selectFace",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 6
+                  },
+                  "layout": {
+                    "frame": [
+                      "10%",
+                      "12%",
+                      "80%",
+                      "56%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "@button"
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#FFFFFF40",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "SELECT",
+                  "font": {
+                    "size": 8,
+                    "weight": "semibold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "layout": {
+                    "frame": [
+                      "0%",
+                      "74%",
+                      "100%",
+                      "22%"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "control",
+              "id": "reset",
+              "kind": "button",
+              "input": "console.reset",
+              "layout": {
+                "size": {
+                  "width": 52,
+                  "height": "100%"
+                }
+              },
+              "states": {
+                "pressed": {
+                  "scale": 0.94,
+                  "patch": [
+                    {
+                      "target": "#resetFace",
+                      "fills": [
+                        {
+                          "type": "solid",
+                          "color": "@button",
+                          "opacity": 0.7
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              "children": [
+                {
+                  "type": "shape",
+                  "id": "resetFace",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 6
+                  },
+                  "layout": {
+                    "frame": [
+                      "10%",
+                      "12%",
+                      "80%",
+                      "56%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "@button"
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#FFFFFF40",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "RESET",
+                  "font": {
+                    "size": 8,
+                    "weight": "semibold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "layout": {
+                    "frame": [
+                      "0%",
+                      "74%",
+                      "100%",
+                      "22%"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "control",
+              "id": "difficultyRight",
+              "kind": "switch",
+              "input": "console.difficulty.right",
+              "layout": {
+                "size": {
+                  "width": 52,
+                  "height": "100%"
+                }
+              },
+              "states": {
+                "on": {
+                  "patch": [
+                    {
+                      "target": "#difficultyRightLeverB",
+                      "opacity": 0
+                    },
+                    {
+                      "target": "#difficultyRightLeverA",
+                      "opacity": 1
+                    }
+                  ]
+                },
+                "pressed": {
+                  "scale": 0.96
+                }
+              },
+              "children": [
+                {
+                  "type": "shape",
+                  "id": "difficultyRightSlot",
+                  "shape": {
+                    "kind": "capsule"
+                  },
+                  "layout": {
+                    "frame": [
+                      "38%",
+                      "12%",
+                      "24%",
+                      "56%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "solid",
+                      "color": "#000000B3"
+                    }
+                  ]
+                },
+                {
+                  "type": "shape",
+                  "id": "difficultyRightLeverB",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 3
+                  },
+                  "layout": {
+                    "frame": [
+                      "28%",
+                      "46%",
+                      "44%",
+                      "24%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "linear",
+                      "start": [
+                        0.5,
+                        0
+                      ],
+                      "end": [
+                        0.5,
+                        1
+                      ],
+                      "stops": [
+                        [
+                          "@lever",
+                          0
+                        ],
+                        [
+                          "@leverShade",
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#00000066",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ]
+                },
+                {
+                  "type": "shape",
+                  "id": "difficultyRightLeverA",
+                  "shape": {
+                    "kind": "rect",
+                    "cornerRadius": 3
+                  },
+                  "layout": {
+                    "frame": [
+                      "28%",
+                      "10%",
+                      "44%",
+                      "24%"
+                    ]
+                  },
+                  "fills": [
+                    {
+                      "type": "linear",
+                      "start": [
+                        0.5,
+                        0
+                      ],
+                      "end": [
+                        0.5,
+                        1
+                      ],
+                      "stops": [
+                        [
+                          "@lever",
+                          0
+                        ],
+                        [
+                          "@leverShade",
+                          1
+                        ]
+                      ]
+                    }
+                  ],
+                  "strokes": [
+                    {
+                      "color": "#00000066",
+                      "width": 1,
+                      "align": "inner"
+                    }
+                  ],
+                  "opacity": 0
+                },
+                {
+                  "type": "text",
+                  "text": "A",
+                  "font": {
+                    "size": 7,
+                    "weight": "bold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "opacity": 0.7,
+                  "layout": {
+                    "frame": [
+                      "68%",
+                      "8%",
+                      "30%",
+                      "20%"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": "B",
+                  "font": {
+                    "size": 7,
+                    "weight": "bold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "opacity": 0.7,
+                  "layout": {
+                    "frame": [
+                      "68%",
+                      "48%",
+                      "30%",
+                      "20%"
+                    ]
+                  }
+                },
+                {
+                  "type": "text",
+                  "text": "R DIFF",
+                  "font": {
+                    "size": 8,
+                    "weight": "semibold"
+                  },
+                  "color": "@labelColor",
+                  "align": "center",
+                  "layout": {
+                    "frame": [
+                      "0%",
+                      "74%",
+                      "100%",
+                      "22%"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
   }
 };

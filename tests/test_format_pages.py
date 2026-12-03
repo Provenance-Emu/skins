@@ -72,7 +72,7 @@ def test_reference_has_panel_sections():
     for heading in ["Capabilities", "Accessory screens", "Panels", "Semantic inputs", "What the skin provides"]:
         assert f"<h2>{heading}</h2>" in html, heading
     # The registries are printed from the schema's neighbours, not retyped: every name is on the page.
-    for name in ["picture.vmu.p1", "picture.vmu.p4", "arcade.coin1", "console.tvType", "vmu.sleep", "togglePanel", "panel.&lt;name&gt;.open"]:
+    for name in ["picture.vmu.p1", "picture.vmu.p4", "arcade.coin1", "console.tvType", "console.pause", "vmu.sleep", "togglePanel", "panel.&lt;name&gt;.open"]:
         assert name in html, name
     schema = json.loads((FORMAT / "skin-2.0.schema.json").read_text(encoding="utf-8"))
     assert reference.render(schema) == html, "run python3 scripts/generate_format_reference.py"
@@ -81,7 +81,7 @@ def test_reference_has_panel_sections():
 def test_overview_lists_the_features_readers_need():
     html = (FORMAT / "index.html").read_text(encoding="utf-8")
     section = html[html.index("<h2>What readers need</h2>"):html.index("<h2>What the classic bake carries</h2>")]
-    for feature in ["capabilities", "screens.accessory", "panels", "inputs.semantic", "parts.std@2.1", "parts.std@2.2"]:
+    for feature in ["capabilities", "screens.accessory", "panels", "inputs.semantic", "inputs.semantic@2.1", "controls.switch", "parts.std@2.1", "parts.std@2.2", "parts.std@2.3"]:
         assert f"<code>{feature}</code>" in section, feature
     assert "<code>optional</code>" in section
 
@@ -91,7 +91,7 @@ def test_hosts_page_uses_shared_chrome():
     blank = reference.page(current=None, file="", title="", description="", heading="", lede="", body="")
     assert chrome(html) == chrome(blank)
     assert "<title>Hosting a skin with panels · EmuSkins</title>" in html
-    for name in ["capabilities", "Skin2PictureStore", "onProvidedChange", "Skin2PartView", "DeltaSkinSemanticInputHandling"]:
+    for name in ["capabilities", "Skin2PictureStore", "onProvidedChange", "Skin2PartView", "DeltaSkinSemanticInputHandling", "switches"]:
         assert f"<code>{name}</code>" in html, name
     assert 'href="hosts.html"' in (FORMAT / "index.html").read_text(encoding="utf-8")
     assert 'href="hosts.html"' in (FORMAT / "migration.html").read_text(encoding="utf-8")

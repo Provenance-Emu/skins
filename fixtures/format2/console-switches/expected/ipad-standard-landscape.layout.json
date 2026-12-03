@@ -1,0 +1,17 @@
+{
+  "canvas": {"height":834,"safeArea":{"bottom":20,"left":0,"right":0,"top":24},"width":1194},
+  "device": "ipad",
+  "displayType": "standard",
+  "orientation": "landscape",
+  "trait": "ipad-standard-landscape",
+  "nodes": [
+    {"frame":[0,0,1194,834],"id":"root","path":"/root","type":"group"},
+    {"frame":[228.5,24,737,553],"id":"main","path":"/root/children/0","type":"screen"},
+    {"frame":[354,717,486,86],"id":"console","path":"/root/children/1","type":"group"},
+    {"frame":[354,717,486,86],"id":"sw","path":"/root/children/1/children/0","type":"group"},
+    {"frame":[354,717,486,86],"id":"sw.plate","path":"/root/children/1/children/0/children/0","type":"shape"},
+    {"frame":[362,725,470,70],"id":"sw.row","path":"/root/children/1/children/0/children/1","type":"group"},
+    {"frame":[1075,595.5,97.5,97],"hitFrame":[1075,595.5,97.5,97],"id":"fire","kind":"button","path":"/root/children/2","type":"control"},
+    {"frame":[1075,595.5,97.5,97],"path":"/root/children/2/children/0","type":"shape"}
+  ]
+}

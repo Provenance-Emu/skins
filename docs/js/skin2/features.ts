@@ -5,7 +5,7 @@
 
 import type { Condition, Document, Layout, Node, Paint, Patch, Visibility } from "./model.js";
 import { isAccessoryScreen, preorder, semanticInputsOf } from "./model.js";
-import { TOGGLE_PANEL_INPUT } from "./capabilities.js";
+import { SEMANTIC_FEATURE, semanticInput, TOGGLE_PANEL_INPUT } from "./capabilities.js";
 import type { JSONValue } from "./json.js";
 import { isObject } from "./json.js";
 
@@ -20,6 +20,7 @@ export const ALL_FEATURES: string[] = [
   "parts.std@2.0",
   "capabilities", "screens.accessory", "panels", "inputs.semantic", "parts.std@2.1",
   "parts.std@2.2",
+  "controls.switch", "inputs.semantic@2.1", "parts.std@2.3",
 ];
 
 /** The standard parts added in 2.1: a skin that uses one lists parts.std@2.1. */
@@ -27,6 +28,9 @@ export const STD_PARTS_21: ReadonlySet<string> = new Set(["std.vmu"]);
 
 /** The standard parts added in 2.2: a skin that uses one lists parts.std@2.2. */
 export const STD_PARTS_22: ReadonlySet<string> = new Set(["std.arcadeService"]);
+
+/** The standard parts added in 2.3: a skin that uses one lists parts.std@2.3. */
+export const STD_PARTS_23: ReadonlySet<string> = new Set(["std.consoleSwitches"]);
 
 /** The features this TypeScript renderer draws. `effects.ci` is not here: Core Image entries are skipped, so a
     skin that lists it falls back to its bake. */
@@ -40,6 +44,7 @@ export const SUPPORTED_FEATURES: ReadonlySet<string> = new Set([
   "controls.dpad", "controls.thumbstick", "controls.touchSurface",
   "capabilities", "screens.accessory", "panels", "inputs.semantic", "parts.std@2.1",
   "parts.std@2.2",
+  "controls.switch", "inputs.semantic@2.1", "parts.std@2.3",
 ]);
 
 /** True when this renderer draws every feature in `requires`. */
@@ -68,6 +73,7 @@ function scanUses(v: JSONValue, used: Set<string>): void {
       used.add("parts");
       if (STD_PARTS_21.has(v.use)) used.add("parts.std@2.1");
       else if (STD_PARTS_22.has(v.use)) used.add("parts.std@2.2");
+      else if (STD_PARTS_23.has(v.use)) used.add("parts.std@2.3");
       else if (v.use.startsWith("std.")) used.add("parts.std@2.0");
     }
     for (const value of Object.values(v)) scanUses(value, used);
@@ -116,7 +122,7 @@ function scanNode(n: Node, used: Set<string>): void {
   if (n.material) used.add("materials");
   if (n.type === "text") used.add("text");
   if (isAccessoryScreen(n)) used.add("screens.accessory");
-  if (semanticInputsOf(n).length > 0) used.add("inputs.semantic");
+  for (const name of semanticInputsOf(n)) used.add(semanticInput(name)?.feature ?? SEMANTIC_FEATURE);
   if (n.panel) {
     used.add("panels");
     if (n.panel.needs.length > 0) used.add("capabilities");
@@ -128,6 +134,7 @@ function scanNode(n: Node, used: Set<string>): void {
   if (n.kind === "dpad") used.add("controls.dpad");
   else if (n.kind === "thumbstick") used.add("controls.thumbstick");
   else if (n.kind === "touchSurface") used.add("controls.touchSurface");
+  else if (n.kind === "switch") used.add("controls.switch");
 }
 
 // ── Inputs per game type (6.1) ───────────────────────────────────────────
@@ -165,6 +172,10 @@ const SYSTEM_TABLE: Array<[string[], string[]]> = [
   [["wii"], ["a", "b", "one", "two", "plus", "minus", "home", "c", "z", "nunchukStick", "pointer", "x", "y", "l", "r", "zl", "zr", "leftThumbstick", "rightThumbstick"]],
   [["intellivision"], [...DIGITS, "clear", "enter", "topAction", "bottomLeftAction", "bottomRightAction"]],
   [["colecovision", "coleco"], [...DIGITS, "*", "#", "leftAction", "rightAction"]],
+  // Atari consoles, by the names Provenance's skins use. Console switches are semantic (`console.*`).
+  [["atari2600", "a2600", "2600"], ["fire", "fire1", "a", "b"]],
+  [["atari7800", "a7800", "7800"], ["fire1", "fire2", "a", "b"]],
+  [["atari5200", "a5200", "5200"], [...DIGITS, "fire1", "fire2", "a", "b", "*", "#"]],
 ];
 
 const SYSTEMS: Map<string, Set<string>> = new Map(SYSTEM_TABLE.flatMap(([names, inputs]) => names.map((n) => [n, new Set(inputs)] as const)));

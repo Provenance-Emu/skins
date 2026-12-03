@@ -5,10 +5,11 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
 import {
-  initialPanelFlags, loadDocument, makeEnvironment, mentionedCapabilities, NOTHING_PROVIDED, provided, providedKeeping, resolutionNode, resolve, SEMANTIC_INPUTS,
+  ALL_FEATURES, initialPanelFlags, inputNames, preorder, resolutionControls, loadDocument, semanticInput, SUPPORTED_FEATURES, STD_PARTS_23, makeEnvironment, mentionedCapabilities, NOTHING_PROVIDED, provided, providedKeeping, resolutionNode, resolve, SEMANTIC_INPUTS,
   usedFeatures, parseJSON, validateText,
 } from "../../docs/js/skin2/index.js";
 
+const findNode = (doc, id) => { let found; preorder(doc.root, (n) => { if (n.id === id) found = n; }); return found; };
 const skin = (children, extra = "") => `{ "formatVersion": "2.0", "requires": ["shapes.parametric"], "identifier": "test", "name": "Test",
   "gameTypes": ["com.rileytestut.delta.game.dc"], "reference": { "shortSide": 390, "minScale": 1, "maxScale": 1.35 }${extra ? ", " + extra : ""},
   "root": { "type": "group", "children": [ ${children} ] } }`;
@@ -145,7 +146,7 @@ describe("capabilities, panels and semantic inputs", () => {
   test("a semantic control needs its capability", () => {
     assert.equal(resolutionNode(resolved(coin(), { capabilities: [] }), "coin"), undefined);
     assert.ok(resolutionNode(resolved(coin()), "coin"));
-    assert.equal(SEMANTIC_INPUTS.length, 17);
+    assert.equal(SEMANTIC_INPUTS.length, 19);
   });
   test("the validator's new rules", () => {
     const errors = (children, extra = `"optional":["capabilities","screens.accessory","panels","inputs.semantic"]`) =>
@@ -209,5 +210,131 @@ describe("capabilities, panels and semantic inputs", () => {
     assert.deepEqual([...provided(resolve(doc, env({ capabilities: all }))).inputs].sort(), ["arcade.coin1", "arcade.service", "arcade.test"]);
     assert.deepEqual([...provided(resolve(doc, env({ capabilities: ["input.arcade.coin1"] }))).inputs], ["arcade.coin1"]);
     assert.deepEqual([...provided(resolve(doc, env({ capabilities: [] }))).inputs], []);
+  });
+  test("the registry has the spec rows, positions and features", () => {
+    assert.deepEqual(SEMANTIC_INPUTS.map((e) => e.name), [
+      "arcade.coin1", "arcade.coin2", "arcade.service", "arcade.test",
+      "console.reset", "console.select", "console.pause", "console.start",
+      "console.difficulty.left", "console.difficulty.right", "console.tvType",
+      "vmu.a", "vmu.b", "vmu.mode", "vmu.sleep", "vmu.up", "vmu.down", "vmu.left", "vmu.right",
+    ]);
+    assert.ok(SEMANTIC_INPUTS.every((e) => (e.kind === "twoPosition") === (e.positions !== undefined)));
+    assert.equal(semanticInput("console.difficulty.left").positions.on, "A");
+    assert.equal(semanticInput("console.tvType").positions.on, "Color");
+    assert.equal(semanticInput("console.pause").feature, "inputs.semantic@2.1");
+    assert.equal(semanticInput("console.reset").feature, "inputs.semantic");
+  });
+
+  describe("switches", () => {
+    const sw = (input, id = "tv", extra = "") =>
+      `{"type":"control","id":"${id}","kind":"switch","input":"${input}","layout":{"frame":[100,100,60,60]}${extra}}`;
+    const switchErrors = (children) =>
+      validateText(skin(children, `"optional":["states","inputs.semantic","controls.switch"]`)).errors
+        .map((i) => `${i.pointer}: ${i.message}`);
+    const has = (list, pointer, text) => list.some((e) => e.startsWith(`${pointer}: `) && e.includes(text));
+
+    test("two-position inputs go on a switch, alone", () => {
+      assert.ok(has(switchErrors(coin("c", "[100,100,60,60]", "console.tvType")), "/root/children/0", "switch control"));
+      assert.deepEqual(switchErrors(sw("console.tvType")), []);
+      assert.ok(has(switchErrors(sw("console.reset")), "/root/children/0", "momentary"));
+      assert.ok(has(switchErrors(sw("a")), "/root/children/0/input", "exactly one two-position"));
+      const two = `{"type":"control","id":"s","kind":"switch","inputs":["console.tvType","console.difficulty.left"],"layout":{"frame":[100,100,60,60]}}`;
+      assert.ok(has(switchErrors(two), "/root/children/0/input", "exactly one two-position"));
+    });
+
+    test("only a switch has the on state", () => {
+      const on = `,"states":{"on":{"scale":0.9}}`;
+      assert.deepEqual(switchErrors(sw("console.tvType", "s", on)), []);
+      assert.ok(has(switchErrors(coin("b", "[100,100,60,60]", "arcade.coin1", on)), "/root/children/0/states/on", "only a switch"));
+    });
+
+    test("a switch is present only while the app offers it and reports its position", () => {
+      const doc = loadDocument(skin(sw("console.tvType")));
+      const size = { width: 390, height: 844 };
+      const offered = new Set(["input.console.tvType"]);
+      assert.equal(resolutionNode(resolve(doc, makeEnvironment(size, { switches: new Map([["console.tvType", true]]) })), "tv"), undefined);
+      assert.equal(resolutionNode(resolve(doc, makeEnvironment(size, { capabilities: offered })), "tv"), undefined);
+      for (const position of [true, false]) {
+        const r = resolve(doc, makeEnvironment(size, { capabilities: offered, switches: new Map([["console.tvType", position]]) }));
+        assert.ok(resolutionNode(r, "tv"));
+        assert.deepEqual(provided(r).inputs, ["console.tvType"]);
+      }
+    });
+
+    test("switches and the console keys are their own features", () => {
+      const noRequires = (children) => validateText(skin(children).replace('"requires": ["shapes.parametric"]', '"requires": []')).errors;
+      assert.ok(noRequires(sw("console.tvType")).some((e) => e.pointer === "/requires" && e.message.includes("uses controls.switch")));
+      const pause = noRequires(coin("p", "[100,100,60,60]", "console.pause"));
+      assert.ok(pause.some((e) => e.pointer === "/requires" && e.message.includes("uses inputs.semantic@2.1")));
+      assert.ok(!pause.some((e) => e.pointer === "/requires" && e.message.includes("uses inputs.semantic but")));
+      for (const f of ["controls.switch", "inputs.semantic@2.1", "parts.std@2.3"]) assert.ok(ALL_FEATURES.includes(f) && SUPPORTED_FEATURES.has(f));
+    });
+  });
+
+  describe("std.consoleSwitches", () => {
+    const part = `{"use":"std.consoleSwitches","id":"sw","layout":{"size":{"width":380,"height":64}}}`;
+    const atari = (children) => loadDocument(skin(children).replace("com.rileytestut.delta.game.dc", "com.provenance.atari2600"));
+    const m2600 = ["console.difficulty.left", "console.difficulty.right", "console.tvType", "console.select", "console.reset"];
+    const m7800 = ["console.difficulty.left", "console.difficulty.right", "console.pause", "console.select", "console.reset"];
+    const m5200 = ["console.start", "console.pause", "console.reset"];
+    const at = (inputs, switches = {}) => makeEnvironment({ width: 390, height: 844 }, {
+      capabilities: new Set(inputs.map((n) => `input.${n}`)), switches: new Map(Object.entries(switches)),
+    });
+    const ids = (r) => resolutionControls(r).map((c) => c.node.id);
+    const positions2600 = { "console.difficulty.left": false, "console.difficulty.right": true, "console.tvType": true };
+
+    test("each machine keeps only its own keys and switches, in panel order", () => {
+      const doc = atari(part);
+      const r2600 = resolve(doc, at(m2600, positions2600));
+      assert.deepEqual(ids(r2600), ["sw.difficultyLeft", "sw.tvType", "sw.select", "sw.reset", "sw.difficultyRight"]);
+      assert.deepEqual(provided(r2600).inputs, [...m2600].sort());
+      const r7800 = resolve(doc, at(m7800, { "console.difficulty.left": true, "console.difficulty.right": false }));
+      assert.deepEqual(ids(r7800), ["sw.difficultyLeft", "sw.pause", "sw.select", "sw.reset", "sw.difficultyRight"]);
+      assert.deepEqual(provided(r7800).inputs, [...m7800].sort());
+      const r5200 = resolve(doc, at(m5200));
+      assert.deepEqual(ids(r5200), ["sw.start", "sw.pause", "sw.reset"]);
+      assert.deepEqual(provided(r5200).inputs, [...m5200].sort());
+      assert.deepEqual(ids(resolve(doc, at([]))), []);
+    });
+
+    test("present keys pack left to right inside the plate, each at least 44 pt", () => {
+      const r = resolve(atari(part), at(m2600, positions2600));
+      const plate = resolutionNode(r, "sw.plate").frame;
+      const frames = ids(r).map((id) => resolutionNode(r, id).frame);
+      for (const f of frames) {
+        assert.ok(f.x >= plate.x - 1e-6 && f.y >= plate.y - 1e-6 && f.x + f.width <= plate.x + plate.width + 1e-6 && f.y + f.height <= plate.y + plate.height + 1e-6);
+        assert.ok(f.width >= 44 && f.height >= 44);
+      }
+      frames.slice(1).forEach((b, i) => assert.ok(frames[i].x + frames[i].width <= b.x + 1e-6));
+    });
+
+    test("a switch the app offers but has not reported is absent", () => {
+      const r = resolve(atari(part), at(m2600, { "console.tvType": false }));
+      assert.deepEqual(ids(r), ["sw.tvType", "sw.select", "sw.reset"]);
+      assert.ok(!provided(r).inputs.includes("console.difficulty.left"));
+    });
+
+    test("each switch has an on state that moves its lever, and its input is two-position", () => {
+      const doc = atari(part);
+      for (const id of ["sw.difficultyLeft", "sw.tvType", "sw.difficultyRight"]) {
+        const node = findNode(doc, id);
+        assert.equal(node.kind, "switch");
+        assert.equal(inputNames(node).length, 1);
+        assert.equal(semanticInput(inputNames(node)[0]).kind, "twoPosition");
+        const on = node.states.on;
+        assert.equal(findNode(doc, `${id}LeverA`).opacity, 0);
+        assert.ok(on.patch.some((p) => p.target === `#${id}LeverA` && p.opacity === 1));
+        assert.ok(on.patch.some((p) => p.target === `#${id}LeverB` && p.opacity === 0));
+      }
+      for (const id of ["sw.start", "sw.pause", "sw.select", "sw.reset"]) assert.equal(findNode(doc, id).kind, "button");
+    });
+
+    test("using std.consoleSwitches is parts.std@2.3, controls.switch and both semantic features", () => {
+      const text = skin(part).replace("com.rileytestut.delta.game.dc", "com.provenance.atari2600");
+      const used = usedFeatures(parseJSON(text), [loadDocument(text)]);
+      for (const f of ["parts", "parts.std@2.3", "controls.switch", "inputs.semantic", "inputs.semantic@2.1"]) assert.ok(used.has(f), f);
+      assert.ok(!used.has("parts.std@2.2"));
+      assert.deepEqual([...STD_PARTS_23], ["std.consoleSwitches"]);
+    });
   });
 });

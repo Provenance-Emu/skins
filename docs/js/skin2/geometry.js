@@ -87,6 +87,7 @@ export function makeEnvironment(size, o = {}) {
         displayType: o.displayType ?? "edgeToEdge",
         flags: o.flags ?? new Set(),
         capabilities: o.capabilities ?? new Set(),
+        switches: o.switches ?? new Map(),
     };
 }
 export const canvasRect = (e) => rect.of(e.size);

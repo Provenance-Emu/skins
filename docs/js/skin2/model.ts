@@ -406,7 +406,7 @@ export interface Repeat { count: number; offset?: OffsetLengths; rotate?: number
 // ── Nodes (section 3) ────────────────────────────────────────────────────
 
 export type NodeType = "group" | "shape" | "image" | "text" | "control" | "screen";
-export type ControlKind = "button" | "dpad" | "thumbstick" | "trigger" | "touchSurface" | "action";
+export type ControlKind = "button" | "dpad" | "thumbstick" | "trigger" | "touchSurface" | "action" | "switch";
 export type ArtRole = "knob" | "base" | "highlight";
 export type ScreenRole = "main" | "top" | "bottom" | "touch";
 export type ScreenPlacement = "app" | "controller";
@@ -420,7 +420,8 @@ export interface State { scale?: number; opacity?: number; patch: Patch[] }
 export interface Haptic { style?: string; intensity?: number }
 export interface ScreenFilter { name: string; params?: JSONObject }
 
-export const STATE_NAMES = new Set(["pressed", "selected", "pressed.up", "pressed.down", "pressed.left", "pressed.right"]);
+/** `on` is a switch's app-reported position (`controls.switch`); the rest follow the touch. */
+export const STATE_NAMES = new Set(["on", "pressed", "selected", "pressed.up", "pressed.down", "pressed.left", "pressed.right"]);
 
 /** One interface for every node type: fields that don't belong to `type` are left at their defaults, which
     keeps patching uniform and matches the JSON. `use`/`with` never reach here. */
@@ -1095,7 +1096,7 @@ function decodeInput(v: JSONValue, p: string): Input {
 }
 
 const NODE_TYPES = ["group", "shape", "image", "text", "control", "screen"] as const;
-const CONTROL_KINDS = ["button", "dpad", "thumbstick", "trigger", "touchSurface", "action"] as const;
+const CONTROL_KINDS = ["button", "dpad", "thumbstick", "trigger", "touchSurface", "action", "switch"] as const;
 
 export function decodeNode(v: JSONValue, p: string): Node {
   const o = obj(v, p);

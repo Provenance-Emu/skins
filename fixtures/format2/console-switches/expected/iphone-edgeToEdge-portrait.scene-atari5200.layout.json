@@ -1,0 +1,26 @@
+{
+  "canvas": {"height":852,"safeArea":{"bottom":34,"left":0,"right":0,"top":59},"width":393},
+  "device": "iphone",
+  "displayType": "edgeToEdge",
+  "orientation": "portrait",
+  "trait": "iphone-edgeToEdge-portrait",
+  "nodes": [
+    {"frame":[0,0,393,852],"id":"root","path":"/root","type":"group"},
+    {"frame":[0,59,393,295],"id":"main","path":"/root/children/0","type":"screen"},
+    {"frame":[15,592.5,363,64.5],"id":"console","path":"/root/children/1","type":"group"},
+    {"frame":[15,592.5,363,64.5],"id":"sw","path":"/root/children/1/children/0","type":"group"},
+    {"frame":[15,592.5,363,64.5],"id":"sw.plate","path":"/root/children/1/children/0/children/0","type":"shape"},
+    {"frame":[21,598.5,351,52],"id":"sw.row","path":"/root/children/1/children/0/children/1","type":"group"},
+    {"frame":[21,592.5,52.5,64.5],"hitFrame":[21,592.5,52.5,64.5],"id":"sw.start","kind":"button","path":"/root/children/1/children/0/children/1/children/2","type":"control"},
+    {"frame":[26.5,600,42,36],"id":"sw.startFace","path":"/root/children/1/children/0/children/1/children/2/children/0","type":"shape"},
+    {"frame":[21,640,52.5,14],"path":"/root/children/1/children/0/children/1/children/2/children/1","type":"text"},
+    {"frame":[170.5,592.5,52,64.5],"hitFrame":[170.5,592.5,52,64.5],"id":"sw.pause","kind":"button","path":"/root/children/1/children/0/children/1/children/3","type":"control"},
+    {"frame":[175.5,600,42,36],"id":"sw.pauseFace","path":"/root/children/1/children/0/children/1/children/3/children/0","type":"shape"},
+    {"frame":[170.5,640,52,14],"path":"/root/children/1/children/0/children/1/children/3/children/1","type":"text"},
+    {"frame":[319.5,592.5,52.5,64.5],"hitFrame":[319.5,592.5,52.5,64.5],"id":"sw.reset","kind":"button","path":"/root/children/1/children/0/children/1/children/5","type":"control"},
+    {"frame":[324.5,600,42,36],"id":"sw.resetFace","path":"/root/children/1/children/0/children/1/children/5/children/0","type":"shape"},
+    {"frame":[319.5,640,52.5,14],"path":"/root/children/1/children/0/children/1/children/5/children/1","type":"text"},
+    {"frame":[304.5,721.5,72.5,72.5],"hitFrame":[304.5,721.5,72.5,72.5],"id":"fire","kind":"button","path":"/root/children/2","type":"control"},
+    {"frame":[304.5,721.5,72.5,72.5],"path":"/root/children/2/children/0","type":"shape"}
+  ]
+}

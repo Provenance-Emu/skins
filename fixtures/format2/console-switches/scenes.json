@@ -1,0 +1,6 @@
+{
+  "atari2600": { "capabilities": ["input.console.difficulty.left", "input.console.difficulty.right", "input.console.tvType", "input.console.select", "input.console.reset"], "flags": [], "pictures": [], "on": ["console.tvType", "console.difficulty.right"], "off": ["console.difficulty.left"] },
+  "atari7800": { "capabilities": ["input.console.difficulty.left", "input.console.difficulty.right", "input.console.pause", "input.console.select", "input.console.reset"], "flags": [], "pictures": [], "on": ["console.difficulty.left"], "off": ["console.difficulty.right"] },
+  "atari5200": { "capabilities": ["input.console.start", "input.console.pause", "input.console.reset"], "flags": [], "pictures": [] },
+  "unreported": { "capabilities": ["input.console.difficulty.left", "input.console.tvType", "input.console.reset"], "flags": [], "pictures": [], "on": ["console.tvType"] }
+}

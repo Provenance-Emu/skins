@@ -167,6 +167,9 @@ export class Resolver {
             return false;
         if (n.type === "control" && !semanticInputsOf(n).every((name) => caps.has(inputCapability(name))))
             return false;
+        // A switch the app offers but has not reported a position for is absent: it must never look set wrongly.
+        if (n.type === "control" && n.kind === "switch" && !semanticInputsOf(n).every((name) => this.environment.switches.has(name)))
+            return false;
         const ctx = this.panelContext;
         if (!ctx)
             return true;

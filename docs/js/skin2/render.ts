@@ -18,7 +18,7 @@ import { nodeIsVisible } from "./layout.js";
 import type { ResolvedNode, Resolution } from "./layout.js";
 import { resolutionControls } from "./layout.js";
 import type { BlendMode, Color, Document, Effect, ImageMode, Material, Node, Paint, Patch, Shape, Stroke, UnitPoint } from "./model.js";
-import { applyPatch, isAccessoryScreen, patchTargetID, preorder, resolveLength } from "./model.js";
+import { applyPatch, isAccessoryScreen, patchTargetID, preorder, resolveLength, semanticInputsOf } from "./model.js";
 import { Path } from "./path.js";
 import type { Ctx, Surface, SurfaceFactory } from "./raster.js";
 import { Bitmap, browserSurfaceFactory, configure, contextOf, Mask, pixelScale } from "./raster.js";
@@ -268,7 +268,9 @@ class Painter {
       const state = (n.id !== undefined ? this.options.states?.[n.id] : undefined) ?? controlState();
       const patches = new Map<string, Array<{ copy?: number; patch: Patch }>>();
       let scale = 1;
-      for (const name of stateNames(state)) {
+      // A switch's position comes first, so a press patch (a tap's feedback) still draws over it.
+      const on = n.kind === "switch" && this.resolution.environment.switches.get(semanticInputsOf(n)[0]) === true;
+      for (const name of [...(on ? ["on"] : []), ...stateNames(state)]) {
         const s = n.states[name];
         if (!s) continue;
         if (s.scale !== undefined) scale *= s.scale;

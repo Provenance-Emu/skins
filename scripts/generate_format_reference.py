@@ -95,8 +95,10 @@ def registries():
     import re
     source = (FORMAT.parent / "js" / "skin2" / "capabilities.ts").read_text(encoding="utf-8")
     pictures = re.findall(r'"([^"]+)"', re.search(r"PICTURE_SOURCES[^=]*= \[(.*?)\]", source).group(1))
-    inputs = re.findall(r'\{ name: "([^"]+)", kind: "([^"]+)", label: "([^"]+)" \}', source)
-    return pictures, inputs
+    inputs = re.findall(
+        r'\{ name: "([^"]+)", kind: "([^"]+)", label: "([^"]+)", feature: (\w+)(?:, positions: \{ on: "([^"]+)", off: "([^"]+)" \})? \}', source)
+    features = dict(re.findall(r'export const (SEMANTIC_FEATURE(?:_21)?) = "([^"]+)"', source))
+    return pictures, [(name, kind, label, features[feature], on, off) for name, kind, label, feature, on, off in inputs]
 
 
 def guide():
@@ -105,8 +107,8 @@ def guide():
     code = lambda text: f"<code>{escape(text)}</code>"
     picture_list = ", ".join(code("picture." + name) for name in pictures)
     rows = "\n".join(
-        f"<tr><td>{code(name)}</td><td>{'two-position switch (reserved)' if kind == 'twoPosition' else 'momentary'}</td>"
-        f"<td>{escape(label)}</td></tr>" for name, kind, label in inputs)
+        f"<tr><td>{code(name)}</td><td>{f'two-position switch (on: {on}, off: {off})' if kind == 'twoPosition' else 'momentary'}</td>"
+        f"<td>{escape(label)}</td><td>{code(feature)}</td></tr>" for name, kind, label, feature, on, off in inputs)
     return f"""<section id="capabilities"><h2>Capabilities</h2>
 <p>A feature is what a reader can draw, and is fixed for a build of the app. A capability is what the app and the running game can supply right now: a memory unit's picture, a wired coin button. It can change during play. The app passes the capabilities it has to the skin, and a condition reads them with {code("has")}: one name or a list, all of which must be present.</p>
 <pre><code>{escape('{ "type": "shape", "id": "lamp", "visible": { "has": "picture.vmu.p1" }, ... }')}</code></pre>
@@ -128,11 +130,11 @@ def guide():
 <p>The validator checks each trait with the capabilities on and off and every combination of open and closed shelves. A shelf's handle must take touches in at least 44 by 44 points, stay inside the safe area, and never overlap another control. Panels do not nest, names are unique, and a skin has at most six. Panels are left out of the classic bake. Using one is the feature {code("panels")}.</p>
 </section>
 <section id="semantic-inputs"><h2>Semantic inputs</h2>
-<p>Controller buttons keep their classic names ({code("a")}, {code("start")}). Things that are not pad buttons have dotted names from this list. A control with one is present only while the app has {code("input.<name>")}, with no condition to write, and sits on a {code("button")} or a {code("trigger")}. Using one is the feature {code("inputs.semantic")}.</p>
-<div class="table-scroll"><table class="parts-table"><thead><tr><th>Input</th><th>Kind</th><th>Label</th></tr></thead><tbody>
+<p>Controller buttons keep their classic names ({code("a")}, {code("start")}). Things that are not pad buttons have dotted names from this list. A control with one is present only while the app has {code("input.<name>")}, with no condition to write, and a momentary one sits on a {code("button")} or a {code("trigger")}. Using one is the feature in the last column: {code("inputs.semantic")}, or {code("inputs.semantic@2.1")} for the console keys added with the switches ({code("console.pause")}, {code("console.start")}).</p>
+<div class="table-scroll"><table class="parts-table"><thead><tr><th>Input</th><th>Kind</th><th>Label</th><th>Feature</th></tr></thead><tbody>
 {rows}
 </tbody></table></div>
-<p>Two-position switches are reserved for a switch control that is not built yet; the validator rejects them on a button.</p>
+<p>A two-position input goes on a {code("switch")} control, alone: {code('{ "type": "control", "kind": "switch", "input": "console.tvType" }')}. A tap still reaches the app as a press and a release, the app changes the setting, and the switch draws the position the app reports, never the touch. A switch has the {code("on")} state, applied while the app reports the input's first position (the one listed as {code("on")} above) and before {code("selected")} and {code("pressed")}, so a press patch draws over it. No other control has {code("on")}. The app passes its positions in the environment as {code("switches")}, a map from input name to a boolean ({code("true")} is {code("on")}). A switch the app offers but has not reported a position for is absent, so it never looks set wrongly. Using a switch is the feature {code("controls.switch")}. {code("std.consoleSwitches")} lays out the whole console panel of an Atari 2600, 7800 or 5200 (<a href="tutorial.html">tutorial</a>).</p>
 </section>
 <section id="what-the-skin-provides"><h2>What the skin provides</h2>
 <p>An app that has its own floating memory unit or coin button needs to know when the skin is already showing one. The resolved layout reports it: the picture sources the skin shows, the semantic inputs it has controls for, and each panel's open state. It is worked out from the laid-out skin, never from the source alone, so declaring a panel claims nothing.</p>
