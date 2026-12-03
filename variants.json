@@ -55639,6 +55639,35 @@
       "iphone-landscape"
     ]
   },
+  "f3c9f60e59b7fa03": {
+    "url": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/first-party/gamecube/indigo/indigo.deltaskin",
+    "variants": [
+      {
+        "kind": "theme",
+        "key": "Jet",
+        "label": "Jet"
+      },
+      {
+        "kind": "theme",
+        "key": "Platinum",
+        "label": "Platinum"
+      },
+      {
+        "kind": "theme",
+        "key": "Spice",
+        "label": "Spice"
+      }
+    ],
+    "format2": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "f3d1a3a5f86650fa": {
     "url": "https://deltastyles.com/files/skins/739/volta_chroma_gba_v1-1.deltaskin",
     "variants": [],

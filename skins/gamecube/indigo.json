@@ -1,0 +1,24 @@
+{
+  "author": "Provenance Emu",
+  "gameTypeIdentifier": "com.provenance.gamecube",
+  "version": "1.0",
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 9718525,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": null,
+  "groupOrder": null,
+  "name": "Indigo",
+  "downloadURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/first-party/gamecube/indigo/indigo.deltaskin",
+  "systems": [
+    "gamecube"
+  ],
+  "source": "provenance-emu",
+  "id": "f3c9f60e59b7fa03"
+}
