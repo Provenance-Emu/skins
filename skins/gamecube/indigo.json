@@ -2,8 +2,14 @@
   "author": "Provenance Emu",
   "gameTypeIdentifier": "com.provenance.gamecube",
   "version": "1.0",
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03.png",
+  "screenshotURLs": [
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-landscape.png",
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-preview-c771a6fb0a69.png",
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-preview-6b329e303caf.png",
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-preview-9e95480488b1.png",
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-preview-b74d957058d1.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,

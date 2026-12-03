@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "lastUpdated": "2026-12-02T03:02:37Z",
-  "totalSkins": 6444,
+  "lastUpdated": "2026-12-03T01:15:15Z",
+  "totalSkins": 6445,
   "lines": [
     {
       "id": "themameking-arcade",
@@ -632,6 +632,63 @@
       "id": "cdc130811aeec332",
       "addedAt": "2026-04-02",
       "creator": "starvingartist"
+    },
+    {
+      "author": "Provenance Emu",
+      "gameTypeIdentifier": "com.provenance.gamecube",
+      "version": "1.0",
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-preview-c771a6fb0a69.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-preview-6b329e303caf.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-preview-9e95480488b1.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/f3c9f60e59b7fa03-preview-b74d957058d1.png"
+      ],
+      "tags": [],
+      "deviceSupport": [
+        "ipad",
+        "ipad-landscape",
+        "ipad-portrait",
+        "iphone",
+        "iphone-landscape",
+        "iphone-portrait"
+      ],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": 9718525,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": null,
+      "groupOrder": null,
+      "name": "Indigo",
+      "downloadURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/first-party/gamecube/indigo/indigo.deltaskin",
+      "systems": [
+        "gamecube"
+      ],
+      "source": "provenance-emu",
+      "id": "f3c9f60e59b7fa03",
+      "addedAt": "2026-12-03",
+      "variants": [
+        {
+          "kind": "theme",
+          "key": "Jet",
+          "label": "Jet"
+        },
+        {
+          "kind": "theme",
+          "key": "Platinum",
+          "label": "Platinum"
+        },
+        {
+          "kind": "theme",
+          "key": "Spice",
+          "label": "Spice"
+        }
+      ],
+      "format2": true,
+      "creator": "provenance-emu"
     },
     {
       "author": "Provenance Emu",
