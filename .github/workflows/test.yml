@@ -108,10 +108,32 @@ jobs:
         with:
           node-version: "22"
 
+      # A pull request whose branch also exists in SkinKit is checked against that branch, so a change made in both
+      # repos at once is tested together. Everything else is checked against SkinKit main.
+      - name: Pick the SkinKit branch
+        id: peer
+        env:
+          BRANCH: ${{ github.head_ref }}
+        run: |
+          ref=main
+          if [ -n "$BRANCH" ]; then
+            # Exit 2 means no such branch; any other failure stops the job rather than quietly testing main.
+            status=0
+            git ls-remote --exit-code --heads https://github.com/Provenance-Emu/SkinKit.git "refs/heads/$BRANCH" >/dev/null || status=$?
+            if [ "$status" -eq 0 ]; then
+              ref="$BRANCH"
+            elif [ "$status" -ne 2 ]; then
+              echo "::error::Could not list SkinKit branches (git ls-remote exited $status)"
+              exit 1
+            fi
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+          echo "Checking against SkinKit $ref"
+
       - uses: actions/checkout@v4
         with:
           repository: Provenance-Emu/SkinKit
-          ref: main
+          ref: ${{ steps.peer.outputs.ref }}
           path: .skinkit-reference
           persist-credentials: false
           sparse-checkout: |
@@ -119,7 +141,7 @@ jobs:
             Sources/SkinKit2Core/Resources/parts
             docs/schema
 
-      - name: Check vendored fixtures and standard parts against SkinKit main
+      - name: Check vendored fixtures and standard parts against SkinKit
         env:
           SKIN2_REFERENCE: .skinkit-reference
         run: node tests/skin2/check-upstream.mjs
