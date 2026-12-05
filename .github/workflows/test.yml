@@ -116,8 +116,16 @@ jobs:
           BRANCH: ${{ github.head_ref }}
         run: |
           ref=main
-          if [ -n "$BRANCH" ] && git ls-remote --exit-code --heads https://github.com/Provenance-Emu/SkinKit.git "refs/heads/$BRANCH" >/dev/null; then
-            ref="$BRANCH"
+          if [ -n "$BRANCH" ]; then
+            # Exit 2 means no such branch; any other failure stops the job rather than quietly testing main.
+            status=0
+            git ls-remote --exit-code --heads https://github.com/Provenance-Emu/SkinKit.git "refs/heads/$BRANCH" >/dev/null || status=$?
+            if [ "$status" -eq 0 ]; then
+              ref="$BRANCH"
+            elif [ "$status" -ne 2 ]; then
+              echo "::error::Could not list SkinKit branches (git ls-remote exited $status)"
+              exit 1
+            fi
           fi
           echo "ref=$ref" >> "$GITHUB_OUTPUT"
           echo "Checking against SkinKit $ref"
