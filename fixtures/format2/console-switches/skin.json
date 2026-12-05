@@ -1,0 +1,29 @@
+{
+  "formatVersion": "2.0",
+  "requires": ["layout.anchors", "layout.stack", "shapes.parametric", "paint.gradients", "effects.shadow", "text", "parts", "parts.std@2.3", "states"],
+  "optional": ["inputs.semantic", "inputs.semantic@2.1", "controls.switch"],
+  "identifier": "com.skinkit.fixtures.console-switches",
+  "name": "Console switches fixture",
+  "gameTypes": ["com.provenance.atari2600"],
+  "reference": { "shortSide": 390, "minScale": 1.0, "maxScale": 1.35 },
+  "bake": { "traits": ["iphone.standard", "iphone.edgeToEdge", "ipad.standard"] },
+
+  "root": {
+    "type": "group", "id": "root",
+    "children": [
+      { "type": "screen", "id": "main", "aspect": 1.3333,
+        "layout": { "size": { "width": "100%" }, "anchor": { "x": "center", "y": "top", "to": "safeArea" } },
+        "when": [ { "orientation": "landscape", "layout": { "size": { "width": null, "height": "70%" } } } ] },
+
+      { "type": "group", "id": "console",
+        "layout": { "size": { "width": 360, "height": 64 }, "anchor": { "x": "center", "y": "bottom", "to": "safeArea" }, "offset": { "y": -160 } },
+        "when": [ { "orientation": "landscape", "layout": { "anchor": { "x": "center", "y": "bottom", "to": "safeArea" }, "offset": { "y": -8 } } } ],
+        "children": [ { "use": "std.consoleSwitches", "id": "sw" } ] },
+
+      { "type": "control", "id": "fire", "kind": "button", "input": "a",
+        "layout": { "size": { "width": 72, "height": 72 }, "anchor": { "x": "trailing", "y": "bottom", "to": "safeArea" }, "offset": { "x": -16, "y": -24 } },
+        "when": [ { "orientation": "landscape", "layout": { "offset": { "x": -16, "y": -90 } } } ],
+        "children": [ { "type": "shape", "shape": { "kind": "ellipse" }, "fills": [ { "type": "solid", "color": "#C8362B" } ] } ] }
+    ]
+  }
+}

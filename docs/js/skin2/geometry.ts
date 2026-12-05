@@ -133,6 +133,9 @@ export interface Environment {
   flags: Set<string>;
   /** What the app and the running game can supply right now (picture.vmu.p1); see capabilities.ts. */
   capabilities: Set<string>;
+  /** Two-position switch positions the app reports, by input name (console.tvType): true is the input's `on`
+      position (SemanticInput.positions). A switch is drawn only while its position is here. */
+  switches: Map<string, boolean>;
 }
 
 export function makeEnvironment(
@@ -147,6 +150,7 @@ export function makeEnvironment(
     displayType: o.displayType ?? "edgeToEdge",
     flags: o.flags ?? new Set(),
     capabilities: o.capabilities ?? new Set(),
+    switches: o.switches ?? new Map(),
   };
 }
 

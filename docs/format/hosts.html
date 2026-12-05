@@ -94,9 +94,14 @@ pictures.set(nil, for: "vmu.p1")       // no picture now</code></pre>
     .frame(width: 150, height: 112)</code></pre>
 <p>It draws one part from the standard library filling the view, exactly as it looks inside a skin. Use it for your own floating accessory in place of hand-written drawing, so the unit looks the same in and out of a skin.</p>
 
+<h2>Report switch positions: <code>switches</code></h2>
+<p>A <code>switch</code> control holds one two-position input: <code>console.difficulty.left</code>, <code>console.difficulty.right</code> or <code>console.tvType</code>. A tap reaches the app as a press and a release under the dotted name, like a momentary input. The app changes the setting itself, and the skin draws the position the app reports, never the touch. Pass the positions as <code>switches</code>, a map from input name to a boolean: <code>true</code> is the input's <code>on</code> position (A for the difficulty switches, Color for TV type). Update it when the setting changes.</p>
+<p>A switch is present only while the app has <code>input.&lt;name&gt;</code> in <code>capabilities</code> and has reported a position for it in <code>switches</code>. One with no position yet is absent, so it never looks set wrongly. The console keys <code>console.pause</code> and <code>console.start</code> are momentary inputs, and a skin that uses one lists <code>inputs.semantic@2.1</code>.</p>
+
 <h2>Older readers and classic apps</h2>
 <p>A skin that uses <code>std.vmu</code> lists <code>parts.std@2.1</code> in <code>requires</code>. An app built before that part draws the skin's classic bake, which holds the controller without the panel, and keeps its own memory unit on screen. Delta and Manic read the same bake.</p>
 <p>The same holds for <code>std.arcadeService</code> and <code>parts.std@2.2</code>: an app built before it draws the bake, which leaves out the coin, service and test buttons, so keep your own until <code>provided.inputs</code> reports them.</p>
+<p>Likewise for <code>std.consoleSwitches</code> and <code>parts.std@2.3</code>: an app built before it draws the bake, which leaves out the console switches and keys, so keep your own until <code>provided.inputs</code> reports them.</p>
 </main>
 
 <footer>

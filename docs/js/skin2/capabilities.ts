@@ -24,28 +24,39 @@ export interface SemanticInput {
   kind: "momentary" | "twoPosition";
   /** English label, for a control that has none of its own. */
   label: string;
+  /** The format feature a skin lists in `requires` (or `optional`) to use the name. */
+  feature: string;
+  /** A two-position input's English position names: the `on` position (the app reports `true`) and the other. */
+  positions?: { on: string; off: string };
 }
 
+/** The feature of the first registry rows. */
+export const SEMANTIC_FEATURE = "inputs.semantic";
+/** The feature of the console keys added with the console switches (`console.pause`, `console.start`). */
+export const SEMANTIC_FEATURE_21 = "inputs.semantic@2.1";
+
 /** Inputs that are not controller buttons, by dotted name. A control with one is present only while the app has
-    input.<name>. Two-position switches are reserved and not built yet. */
+    input.<name>. Two-position inputs go on a `switch` control, which draws the position the app reports. */
 export const SEMANTIC_INPUTS: readonly SemanticInput[] = [
-  { name: "arcade.coin1", kind: "momentary", label: "Coin 1" },
-  { name: "arcade.coin2", kind: "momentary", label: "Coin 2" },
-  { name: "arcade.service", kind: "momentary", label: "Service" },
-  { name: "arcade.test", kind: "momentary", label: "Test" },
-  { name: "console.reset", kind: "momentary", label: "Reset" },
-  { name: "console.select", kind: "momentary", label: "Select" },
-  { name: "console.difficulty.left", kind: "twoPosition", label: "Left Difficulty" },
-  { name: "console.difficulty.right", kind: "twoPosition", label: "Right Difficulty" },
-  { name: "console.tvType", kind: "twoPosition", label: "TV Type" },
-  { name: "vmu.a", kind: "momentary", label: "Memory Unit A" },
-  { name: "vmu.b", kind: "momentary", label: "Memory Unit B" },
-  { name: "vmu.mode", kind: "momentary", label: "Memory Unit Mode" },
-  { name: "vmu.sleep", kind: "momentary", label: "Memory Unit Sleep" },
-  { name: "vmu.up", kind: "momentary", label: "Memory Unit Up" },
-  { name: "vmu.down", kind: "momentary", label: "Memory Unit Down" },
-  { name: "vmu.left", kind: "momentary", label: "Memory Unit Left" },
-  { name: "vmu.right", kind: "momentary", label: "Memory Unit Right" },
+  { name: "arcade.coin1", kind: "momentary", label: "Coin 1", feature: SEMANTIC_FEATURE },
+  { name: "arcade.coin2", kind: "momentary", label: "Coin 2", feature: SEMANTIC_FEATURE },
+  { name: "arcade.service", kind: "momentary", label: "Service", feature: SEMANTIC_FEATURE },
+  { name: "arcade.test", kind: "momentary", label: "Test", feature: SEMANTIC_FEATURE },
+  { name: "console.reset", kind: "momentary", label: "Reset", feature: SEMANTIC_FEATURE },
+  { name: "console.select", kind: "momentary", label: "Select", feature: SEMANTIC_FEATURE },
+  { name: "console.pause", kind: "momentary", label: "Pause", feature: SEMANTIC_FEATURE_21 },
+  { name: "console.start", kind: "momentary", label: "Start", feature: SEMANTIC_FEATURE_21 },
+  { name: "console.difficulty.left", kind: "twoPosition", label: "Left Difficulty", feature: SEMANTIC_FEATURE, positions: { on: "A", off: "B" } },
+  { name: "console.difficulty.right", kind: "twoPosition", label: "Right Difficulty", feature: SEMANTIC_FEATURE, positions: { on: "A", off: "B" } },
+  { name: "console.tvType", kind: "twoPosition", label: "TV Type", feature: SEMANTIC_FEATURE, positions: { on: "Color", off: "Black and White" } },
+  { name: "vmu.a", kind: "momentary", label: "Memory Unit A", feature: SEMANTIC_FEATURE },
+  { name: "vmu.b", kind: "momentary", label: "Memory Unit B", feature: SEMANTIC_FEATURE },
+  { name: "vmu.mode", kind: "momentary", label: "Memory Unit Mode", feature: SEMANTIC_FEATURE },
+  { name: "vmu.sleep", kind: "momentary", label: "Memory Unit Sleep", feature: SEMANTIC_FEATURE },
+  { name: "vmu.up", kind: "momentary", label: "Memory Unit Up", feature: SEMANTIC_FEATURE },
+  { name: "vmu.down", kind: "momentary", label: "Memory Unit Down", feature: SEMANTIC_FEATURE },
+  { name: "vmu.left", kind: "momentary", label: "Memory Unit Left", feature: SEMANTIC_FEATURE },
+  { name: "vmu.right", kind: "momentary", label: "Memory Unit Right", feature: SEMANTIC_FEATURE },
 ];
 
 export const semanticInput = (name: string): SemanticInput | undefined => SEMANTIC_INPUTS.find((e) => e.name === name);

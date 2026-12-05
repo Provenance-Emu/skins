@@ -198,7 +198,8 @@ export function emptyLayout() {
     return { cleared: new Set() };
 }
 export const MAX_REPEAT = 64;
-export const STATE_NAMES = new Set(["pressed", "selected", "pressed.up", "pressed.down", "pressed.left", "pressed.right"]);
+/** `on` is a switch's app-reported position (`controls.switch`); the rest follow the touch. */
+export const STATE_NAMES = new Set(["on", "pressed", "selected", "pressed.up", "pressed.down", "pressed.left", "pressed.right"]);
 /** A screen that shows an app-supplied picture, never the game: not the viewport, not a classic screen. */
 export const isAccessoryScreen = (n) => n.type === "screen" && n.source !== undefined && n.source !== "game";
 /** The semantic (dotted) inputs a control sends. */
@@ -843,7 +844,7 @@ function decodeInput(v, p) {
     return { up: reqStr(o, "up", p), down: reqStr(o, "down", p), left: reqStr(o, "left", p), right: reqStr(o, "right", p) };
 }
 const NODE_TYPES = ["group", "shape", "image", "text", "control", "screen"];
-const CONTROL_KINDS = ["button", "dpad", "thumbstick", "trigger", "touchSurface", "action"];
+const CONTROL_KINDS = ["button", "dpad", "thumbstick", "trigger", "touchSurface", "action", "switch"];
 export function decodeNode(v, p) {
     const o = obj(v, p);
     const type = reqEnum(o, "type", p, NODE_TYPES);

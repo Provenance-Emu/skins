@@ -369,14 +369,25 @@ class Run {
     if (kind === "dpad" && !isDirections) this.error(`${p}/input`, `a d-pad's input is {"up", "down", "left", "right"}${suffix}`);
     if (names.length === 0) this.error(p, `a control needs input or inputs${suffix}`);
 
-    // Semantic inputs (dotted names): from the registry, momentary, on a button or a trigger.
+    // Semantic inputs (dotted names): from the registry. Momentary ones on a button or a trigger; a two-position
+    // one alone on a switch, which takes nothing else.
     const semantic = semanticInputsOf(n);
     for (const name of semantic) {
       const entry = semanticInput(name);
       if (!entry) this.error(p, `"${name}" is not a semantic input (${SEMANTIC_INPUTS.map((e) => e.name).join(", ")})${suffix}`);
-      else if (entry.kind === "twoPosition") this.error(p, `"${name}" is a two-position switch; the switch control is not built yet${suffix}`);
+      else if (entry.kind === "twoPosition") {
+        if (kind !== "switch") this.error(p, `"${name}" is a two-position switch: put it on a switch control, not a ${kind}${suffix}`);
+      } else if (kind === "switch") this.error(p, `"${name}" is momentary: put it on a button, not a switch${suffix}`);
       else if (kind !== "button" && kind !== "trigger") this.error(p, `"${name}" is a semantic input: put it on a button or a trigger, not a ${kind}${suffix}`);
     }
+    if (kind === "switch") {
+      const switches = names.filter((name) => semanticInput(name)?.kind === "twoPosition");
+      if (names.length !== 1 || switches.length !== 1) {
+        this.error(`${p}/input`, `a switch takes exactly one two-position input (${SEMANTIC_INPUTS.filter((e) => e.kind === "twoPosition").map((e) => e.name).join(", ")})${suffix}`);
+      }
+      return;
+    }
+    if (n.states["on"] !== undefined) this.error(`${p}/states/on`, `only a switch has the on state${suffix}`);
     if (semantic.length > 0 && kind !== "button" && kind !== "trigger") return;
 
     switch (kind) {

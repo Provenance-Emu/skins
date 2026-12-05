@@ -72,18 +72,23 @@ export function layoutRecords(name) {
   return out;
 }
 
-/** scenes.json beside a fixture's skin.json: named app situations ({scene: {capabilities, flags, pictures}}), each
-    recorded as <trait>.scene-<name>.layout.json and <trait>.scene-<name>@2x.png. */
+/** scenes.json beside a fixture's skin.json: named app situations ({scene: {capabilities, flags, pictures, on, off}}; on and off name
+    the switches the app reports in each position), each recorded as <trait>.scene-<name>.layout.json and <trait>.scene-<name>@2x.png. */
 export function scenes(name) {
   const p = join(FIXTURES, name, "scenes.json");
   if (!existsSync(p)) return [];
   const root = JSON.parse(readFileSync(p, "utf8"));
-  return Object.keys(root).sort().map((scene) => ({
-    name: scene, capabilities: new Set(root[scene].capabilities ?? []), flags: new Set(root[scene].flags ?? []), pictures: root[scene].pictures ?? [],
-  }));
+  return Object.keys(root).sort().map((scene) => {
+    const switches = new Map();
+    for (const name of root[scene].off ?? []) switches.set(name, false);
+    for (const name of root[scene].on ?? []) switches.set(name, true);
+    return {
+      name: scene, capabilities: new Set(root[scene].capabilities ?? []), flags: new Set(root[scene].flags ?? []), pictures: root[scene].pictures ?? [], switches,
+    };
+  });
 }
 
-const sceneEnvironment = (trait, scene) => ({ ...trait.environment, capabilities: scene.capabilities, flags: scene.flags });
+const sceneEnvironment = (trait, scene) => ({ ...trait.environment, capabilities: scene.capabilities, flags: scene.flags, switches: scene.switches });
 
 export function stateSets(name) {
   const p = join(FIXTURES, name, "states.json");
