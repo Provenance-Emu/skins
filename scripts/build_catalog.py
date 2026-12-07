@@ -17,6 +17,7 @@ fetches out of it (SkinKit gamification design §4).
 """
 
 import argparse
+import hashlib
 import json
 import os
 import sys
@@ -296,7 +297,7 @@ LINE_MEMBER_FIELDS = (
 )
 
 
-def build_catalog(entries: list[dict], lines=()) -> dict:
+def build_catalog(entries: list[dict], lines=(), hidden=()) -> dict:
     # Strip internal metadata, sort by system then name
     clean = []
     for e in entries:
@@ -312,6 +313,11 @@ def build_catalog(entries: list[dict], lines=()) -> dict:
         "version": CATALOG_VERSION,
         "lastUpdated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "totalSkins": len(clean),
+        # Downstream backfills can honor this snapshot's exclusions without
+        # distributing download links to the hidden packages.
+        "heldDownloadURLHashes": sorted({
+            hashlib.sha256(e["downloadURL"].encode("utf-8")).hexdigest() for e in hidden
+        }),
     }
     if lines:
         # Before `skins`: additive, and old decoders ignore unknown keys.
@@ -593,7 +599,7 @@ def main():
         for f in r["fallout"]:
             print(f"  not in line {line_id}: {f['name']} ({f['reason']})")
     creator_directory.assign_creators(entries, creators)
-    catalog = build_catalog(entries, lines)
+    catalog = build_catalog(entries, lines, hidden)
     os.makedirs(os.path.dirname(args.output) or ".", exist_ok=True)
     with open(args.output, "w") as f:
         json.dump(catalog, f, indent=2, ensure_ascii=False)
