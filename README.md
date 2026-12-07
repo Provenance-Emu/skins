@@ -156,12 +156,23 @@ After `codex-repair.yml` is merged, maintainers with write access can comment
 patch, and opens a draft PR. An existing repair PR suppresses duplicate runs.
 PR comments produce a follow-up fix against `main`; they do not edit the original PR branch.
 
-Configure an `OPENAI_API_KEY` Actions secret in this repository or grant access to
-an organization secret. Enable **Allow GitHub Actions to create and approve pull
-requests** in Settings → Actions → General (the workflow only creates PRs).
-This uses the [Codex GitHub Action](https://developers.openai.com/codex/github-action),
-with API billing, and needs no Codex cloud environment. The native Codex connector
-may still reply about a missing environment; this workflow runs independently.
+The agent is Claude by default. Configure a `CLAUDE_CODE_OAUTH_TOKEN` Actions secret:
+run `claude setup-token` with a Claude subscription and store the token it prints. The
+workflow runs [Claude Code](https://code.claude.com/docs/en/headless) headless on that
+subscription, with no API billing. Claude edits files only; a separate step with no token
+runs the catalog check and the tests on its patch.
+
+To use Codex instead, set the `REPAIR_PROVIDER` repository variable to `codex`, or pick
+`codex` in the manual run's `provider` input for one run. Codex needs an `OPENAI_API_KEY`
+Actions secret (repository or organization) with API billing, from an OpenAI organization
+that is not enrolled in the ChatGPT API Credits benefit. It uses the
+[Codex GitHub Action](https://developers.openai.com/codex/github-action) and needs no
+Codex cloud environment.
+
+Enable **Allow GitHub Actions to create and approve pull requests** in Settings →
+Actions → General (the workflow only creates PRs). The triggers keep their `codex` names
+with either agent. The native Codex connector may still reply about a missing
+environment; this workflow runs independently.
 Native `@codex review` commands remain handled by that connector.
 
 The agent job has read access and no stored checkout credentials. A separate job
