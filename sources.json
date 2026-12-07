@@ -46,6 +46,12 @@
       "description": "Manic EMU arcade skins, including twin-stick, Tate and iPad layouts",
       "canonical": true,
       "releaseTags": ["v1.11", "v1.10", "v1.9", "v1.8", "v1.7", "v1.6", "v1.5", "v1.4", "extras", "v1.3", "v1.2", "v1.1", "V1.0", "Starter-Packs"]
+    },
+    {
+      "repo": "TheMameKing/manic-emu-console-skins",
+      "attribution": "TheMameKing",
+      "description": "Manic EMU console skins: Genesis ports of the arcade set and Flex skins for N64, PS1, PSP, Saturn and Dreamcast",
+      "releaseTags": ["PSP-Flex", "N64-Flex", "PS1-Flex", "Saturn-Flex", "Dreamcast-FLEX", "Starter-Packs", "Genesis-Not-Combined", "Genesis-FLEX", "Genesis-Left-Handed-Pad-Order", "Genesis-Left-Handed-Mirror", "Genesis"]
     }
   ],
   "sites": [
