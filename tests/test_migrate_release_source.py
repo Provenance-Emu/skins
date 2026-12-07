@@ -93,6 +93,16 @@ def test_canonical_source_prevents_old_site_listings_returning():
     assert prefer_canonical_sources([old, canonical, other], {"repos": [source]}) == [canonical, other]
 
 
+def test_creator_can_have_several_canonical_repos():
+    from crawl_sources import prefer_canonical_sources
+    repos = [{**SOURCE, "canonical": True},
+             {**SOURCE, "repo": "Artist/console-skins", "canonical": True}]
+    old = {"author": "Artist", "source": "deltastyles.com"}
+    arcade = {"author": "Artist", "source": "Artist/skins"}
+    console = {"author": "Artist", "source": "artist/Console-Skins"}
+    assert prefer_canonical_sources([old, arcade, console], {"repos": repos}) == [arcade, console]
+
+
 def publication_fixture(tmp_path, monkeypatch):
     import hashlib
     import migrate_release_source as migration

@@ -643,17 +643,15 @@ def load_existing_urls(catalog_path: str, skins_dir: str = None) -> set:
 
 
 def prefer_canonical_sources(entries, sources):
+    # A creator can publish from several repos of their own. Each one marked canonical is
+    # authoritative, and that creator's listings from anywhere else are dropped.
     canonical = {}
     for source in sources.get("repos", []):
         if source.get("canonical") and source.get("attribution"):
-            author = source["attribution"].casefold()
-            repo = source["repo"].casefold()
-            if author in canonical and canonical[author] != repo:
-                raise ValueError(f"Conflicting canonical sources for {source['attribution']}")
-            canonical[author] = repo
+            canonical.setdefault(source["attribution"].casefold(), set()).add(source["repo"].casefold())
     return [entry for entry in entries
             if (entry.get("author") or "").casefold() not in canonical
-            or (entry.get("source") or "").casefold() == canonical[entry["author"].casefold()]]
+            or (entry.get("source") or "").casefold() in canonical[entry["author"].casefold()]]
 
 def main():
     parser = argparse.ArgumentParser(description="Crawl external skin sources")
