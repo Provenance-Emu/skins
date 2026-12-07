@@ -266,3 +266,7 @@ class TestNormalizeEntry:
                  "thumbnailURL": "https://example.com/thumb.png"}
         result = normalize_entry(entry)
         assert result["thumbnailURL"] == "https://example.com/thumb.png"
+
+def test_amiga_labels_preserve_existing_commodore_fallback():
+    assert system_from_name("Commodore") == "c64"
+    assert system_from_name("Commodore Amiga") == "amiga"
