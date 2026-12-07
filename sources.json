@@ -51,6 +51,7 @@
       "repo": "TheMameKing/manic-emu-console-skins",
       "attribution": "TheMameKing",
       "description": "Manic EMU console skins: Genesis ports of the arcade set and Flex skins for N64, PS1, PSP, Saturn and Dreamcast",
+      "canonical": true,
       "releaseTags": ["PSP-Flex", "N64-Flex", "PS1-Flex", "Saturn-Flex", "Dreamcast-FLEX", "Starter-Packs", "Genesis-Not-Combined", "Genesis-FLEX", "Genesis-Left-Handed-Pad-Order", "Genesis-Left-Handed-Mirror", "Genesis"]
     }
   ],
