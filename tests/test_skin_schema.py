@@ -116,6 +116,7 @@ class TestManicNintendoHomeConsoles:
         assert {"gamecube", "wii"} <= VALID_SYSTEM_CODES
 
     @pytest.mark.parametrize("gti,expected", [
+        ("public.aoshuang.game.amiga", "amiga"),
         ("public.aoshuang.game.arcade", "mame"),
         ("public.aoshuang.game.turbografx_16", "pce"),
         ("public.aoshuang.game.turbografx_cd", "pcecd"),

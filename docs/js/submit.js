@@ -56,6 +56,7 @@ const SYSTEM_MAP = {
   "public.aoshuang.game.colecovision": "colecovision",
   "public.aoshuang.game.intellivision": "intellivision",
   "public.aoshuang.game.3do": "_3do",
+  "public.aoshuang.game.amiga": "amiga",
   "public.aoshuang.game.c64": "c64",
   "public.aoshuang.game.mame": "mame",
 };
@@ -73,6 +74,7 @@ const SYSTEM_LABELS = {
   sgfx: "SuperGrafx", pcfx: "PC-FX",
   atari2600: "Atari 2600", atari5200: "Atari 5200", atari7800: "Atari 7800",
   lynx: "Atari Lynx", jaguar: "Atari Jaguar", jaguarcd: "Atari Jaguar CD",
+  amiga: "Amiga",
   atari8bit: "Atari 8-bit",
   neogeo: "Neo Geo", ngp: "Neo Geo Pocket", ngpc: "Neo Geo Pocket Color",
   wonderswan: "WonderSwan", wonderswancolor: "WonderSwan Color",

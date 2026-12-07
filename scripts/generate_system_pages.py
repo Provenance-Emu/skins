@@ -71,6 +71,7 @@ SYSTEM_LABELS = {
     "lynx": "Atari Lynx",
     "jaguar": "Atari Jaguar",
     "jaguarcd": "Atari Jaguar CD",
+    "amiga": "Amiga",
     "atari8bit": "Atari 8-bit",
     # SNK
     "neogeo": "Neo Geo",

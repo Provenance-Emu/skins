@@ -57,6 +57,7 @@ SYSTEM_LABELS = {
     "atari2600": "Atari 2600",
     "atari5200": "Atari 5200",
     "atari7800": "Atari 7800",
+    "amiga": "Amiga",
     "atari8bit": "Atari 8-bit",
     "atarist": "Atari ST",
     "neogeo": "Neo Geo",
