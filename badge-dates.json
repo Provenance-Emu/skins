@@ -527,6 +527,10 @@
       "creator.first-release": "2026-11-06",
       "creator.reach.1": "2026-11-06"
     },
+    "oreice": {
+      "creator.dual-screen": "2026-12-07",
+      "creator.first-release": "2026-12-07"
+    },
     "parosilience": {
       "creator.dual-screen": "2026-11-06",
       "creator.family-builder": "2026-11-06",
@@ -715,7 +719,9 @@
       "creator.claimed": "2026-11-20",
       "creator.family-builder": "2026-11-06",
       "creator.first-release": "2026-11-06",
-      "creator.reach.1": "2026-11-20"
+      "creator.reach.1": "2026-11-20",
+      "creator.systems.3": "2026-12-07",
+      "creator.systems.5": "2026-12-07"
     },
     "theziggy": {
       "creator.family-builder": "2026-11-06",

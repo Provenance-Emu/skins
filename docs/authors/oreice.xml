@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Oreice | EmuSkins</title>
+    <link>https://emuskins.com/authors/oreice.html</link>
+    <description>Latest controller skins by Oreice</description>
+    <atom:link href="https://emuskins.com/authors/oreice.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>ONI Duo DS</title>
+        <link>https://emuskins.com/s/3ebb61b5dbd51424.html</link>
+        <description>Author: Oreice | Systems: nds</description>
+        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/3ebb61b5dbd51424.html</guid>
+
+    </item>
+  </channel>
+</rss>
