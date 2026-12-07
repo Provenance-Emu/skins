@@ -141,6 +141,7 @@ SYSTEM_MAP = {
 
     # Misc classics
     "3do":                              ("_3do",            None),
+    "amiga":                             ("amiga",           "public.aoshuang.game.amiga"),
     "appleii":                          ("appleII",         None),
     "apple ii":                         ("appleII",         None),
     "c64":                              ("c64",             None),

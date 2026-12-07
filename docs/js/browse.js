@@ -230,6 +230,7 @@ const SYSTEM_LABELS = {
   // Atari
   atari2600: "Atari 2600", atari5200: "Atari 5200", atari7800: "Atari 7800",
   jaguar: "Jaguar", jaguarcd: "Jaguar CD", lynx: "Lynx",
+  amiga: "Amiga",
   atari8bit: "Atari 8-bit", atarist: "Atari ST",
   // SNK
   neogeo: "Neo Geo", ngp: "Neo Geo Pocket", ngpc: "NGP Color",

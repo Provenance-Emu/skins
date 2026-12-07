@@ -1,5 +1,6 @@
 """Tests for build_catalog.py — loading, sorting, deduplication, output."""
 
+import hashlib
 import json
 import os
 import sys
@@ -174,3 +175,11 @@ class TestThumbnailAssetPaging:
             raise OSError("down")
         monkeypatch.setattr(bc_module, "fetch_release_assets", boom)
         assert bc_module.fetch_release_download_counts() == {}
+
+def test_catalog_reports_only_held_urls_for_backfills():
+    visible = valid_skin()
+    held = valid_skin(id="2222222222222222", url="https://example.com/held.deltaskin")
+    catalog = build_catalog([visible], hidden=[held])
+    assert catalog["skins"] == [visible]
+    assert catalog["heldDownloadURLHashes"] == [hashlib.sha256(held["downloadURL"].encode()).hexdigest()]
+    assert build_catalog([held])["heldDownloadURLHashes"] == []
