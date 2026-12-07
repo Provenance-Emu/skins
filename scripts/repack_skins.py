@@ -229,10 +229,14 @@ def still_to_upload(batch: list[str], tag: str) -> list[str]:
         if asset and asset.get("state") == "uploaded" and asset.get("digest") == sha256_digest(path):
             continue
         if asset:
-            subprocess.run(["gh", "api", "-X", "DELETE", f"repos/{{owner}}/{{repo}}/releases/assets/{asset['id']}"],
-                           capture_output=True, check=True)
+            delete_release_asset(asset["id"])
         missing.append(path)
     return missing
+
+
+def delete_release_asset(asset_id) -> None:
+    subprocess.run(["gh", "api", "-X", "DELETE", f"repos/{{owner}}/{{repo}}/releases/assets/{asset_id}"],
+                   capture_output=True, check=True)
 
 
 def upload(asset_paths: list[str], tag: str = MIRROR_TAG, sleep=time.sleep):
@@ -255,7 +259,13 @@ def upload(asset_paths: list[str], tag: str = MIRROR_TAG, sleep=time.sleep):
             # Part of a failed batch may have landed, and a creator shard refuses a
             # second copy of a name. Send only what the release still lacks.
             if not options:
-                batch = still_to_upload(batch, tag)
+                try:
+                    batch = still_to_upload(batch, tag)
+                except subprocess.CalledProcessError:
+                    # The lookup is rate limited as well; resend and let the next
+                    # attempt check again.
+                    print(f"Could not list {tag}'s assets; retrying the whole batch", file=sys.stderr)
+                    continue
                 if not batch:
                     break
 
