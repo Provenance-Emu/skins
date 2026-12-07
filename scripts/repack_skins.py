@@ -22,6 +22,7 @@ Usage:
 """
 
 import argparse
+import hashlib
 import io
 import json
 import os
@@ -197,14 +198,41 @@ UPLOAD_PAUSE = 5
 UPLOAD_BACKOFF = (60, 120, 300, 600, 900)
 
 
-def release_asset_names(tag: str) -> set[str]:
+def release_assets(tag: str) -> dict[str, dict]:
+    """Each asset of the release `tag` by name: its id, state and digest."""
     release_id = subprocess.run(["gh", "release", "view", tag, "--json", "databaseId", "-q", ".databaseId"],
                                 capture_output=True, text=True, check=True).stdout.strip()
-    names = subprocess.run(["gh", "api", "--paginate",
+    lines = subprocess.run(["gh", "api", "--paginate",
                             f"repos/{{owner}}/{{repo}}/releases/{release_id}/assets?per_page=100",
-                            "-q", ".[].name"],
+                            "-q", ".[] | {name, id, state, digest} | tojson"],
                            capture_output=True, text=True, check=True).stdout
-    return set(names.split())
+    assets = (json.loads(line) for line in lines.splitlines() if line.strip())
+    return {asset["name"]: asset for asset in assets}
+
+
+def sha256_digest(path: str) -> str:
+    return "sha256:" + hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def still_to_upload(batch: list[str], tag: str) -> list[str]:
+    """The files of `batch` the release `tag` lacks a complete copy of.
+
+    A failed upload can leave an asset behind: an empty one in the `starter` state
+    after a 502, or a partial one. Only a finished asset whose digest matches the
+    file counts as uploaded; any other asset of that name is deleted so the file
+    can be sent again.
+    """
+    present = release_assets(tag)
+    missing = []
+    for path in batch:
+        asset = present.get(Path(path).name)
+        if asset and asset.get("state") == "uploaded" and asset.get("digest") == sha256_digest(path):
+            continue
+        if asset:
+            subprocess.run(["gh", "api", "-X", "DELETE", f"repos/{{owner}}/{{repo}}/releases/assets/{asset['id']}"],
+                           capture_output=True, check=True)
+        missing.append(path)
+    return missing
 
 
 def upload(asset_paths: list[str], tag: str = MIRROR_TAG, sleep=time.sleep):
@@ -227,8 +255,7 @@ def upload(asset_paths: list[str], tag: str = MIRROR_TAG, sleep=time.sleep):
             # Part of a failed batch may have landed, and a creator shard refuses a
             # second copy of a name. Send only what the release still lacks.
             if not options:
-                present = release_asset_names(tag)
-                batch = [path for path in batch if Path(path).name not in present]
+                batch = still_to_upload(batch, tag)
                 if not batch:
                     break
 
