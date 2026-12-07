@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ss",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 662625,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "23de6bafbfc0e292",
+  "groupOrder": 300,
+  "id": "a210ce92f9a7dfdf",
+  "name": "Arcade Flex Solid 6-Button Saturn - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "saturn"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/a210ce92f9a7dfdf.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Saturn-Flex/6-Button.Saturn.Flex.Solid.Zip.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
+}

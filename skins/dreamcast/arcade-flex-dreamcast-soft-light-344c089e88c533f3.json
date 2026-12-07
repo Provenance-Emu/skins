@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.dc",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 489503,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "a5a5eadf097f79ab",
+  "groupOrder": 395,
+  "id": "344c089e88c533f3",
+  "name": "Arcade Flex Dreamcast - Soft Light",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "dreamcast"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/344c089e88c533f3.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Dreamcast-FLEX/Dreamcast.Flex.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
+}

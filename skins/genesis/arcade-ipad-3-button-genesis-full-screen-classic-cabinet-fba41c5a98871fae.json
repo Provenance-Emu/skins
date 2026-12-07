@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1428770,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "8e4301476b72c1d2",
+  "groupOrder": 2432,
+  "id": "fba41c5a98871fae",
+  "name": "Arcade iPad 3-Button Genesis Full Screen - Classic Cabinet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/fba41c5a98871fae.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Full.Screen.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
+}

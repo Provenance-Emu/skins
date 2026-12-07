@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1631415,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "72dd1dbae25c0e01",
+  "groupOrder": 1962,
+  "id": "6cea00d9c401cc09",
+  "name": "Arcade iPad 6-Button Genesis Full Screen Left-Handed - Rainbow Bright",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/6cea00d9c401cc09.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/iPad.6-Button_Genesis.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Rainbow Bright"
+}

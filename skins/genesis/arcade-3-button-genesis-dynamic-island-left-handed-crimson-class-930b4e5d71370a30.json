@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1677526,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "a032e9e34d2964b6",
+  "groupOrder": 1566,
+  "id": "930b4e5d71370a30",
+  "name": "Arcade 3-Button Genesis Dynamic Island Left-Handed - Crimson Classic",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/930b4e5d71370a30.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.Dynamic.Island.Left-Handed.-.Part.1.zip",
+  "variantLabel": "Crimson Classic"
+}

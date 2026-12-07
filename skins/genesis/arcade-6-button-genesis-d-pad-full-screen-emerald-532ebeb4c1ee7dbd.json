@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1668619,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "e97de9952c989418",
+  "groupOrder": 2311,
+  "id": "532ebeb4c1ee7dbd",
+  "name": "Arcade 6-Button Genesis D-Pad Full Screen - Emerald",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/532ebeb4c1ee7dbd.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/6-Button_Genesis.D-Pad.Notch.Full.Screen.-.Part.1.zip",
+  "variantLabel": "Emerald"
+}

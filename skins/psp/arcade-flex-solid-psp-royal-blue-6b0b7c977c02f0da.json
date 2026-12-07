@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.psp",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 579375,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "92fa4efa45b986eb",
+  "groupOrder": 27,
+  "id": "6b0b7c977c02f0da",
+  "name": "Arcade Flex Solid PSP - Royal Blue",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psp"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/6b0b7c977c02f0da.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PSP-Flex/PSP.Flex.Solid.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
+}

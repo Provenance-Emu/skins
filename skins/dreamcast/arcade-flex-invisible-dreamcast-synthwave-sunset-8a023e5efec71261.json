@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.dc",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 505825,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "c7ce7ee882004688",
+  "groupOrder": 333,
+  "id": "8a023e5efec71261",
+  "name": "Arcade Flex Invisible Dreamcast - Synthwave Sunset",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "dreamcast"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/8a023e5efec71261.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Dreamcast-FLEX/Dreamcast.Flex.Invisible.Zip.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
+}

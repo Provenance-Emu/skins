@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1845348,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "089f98f9a2a0a7ea",
+  "groupOrder": 2413,
+  "id": "cf2ae42863297d4d",
+  "name": "Arcade 6-Button Genesis Full Screen - Cyber Teal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/cf2ae42863297d4d.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/6-Button_Genesis.Notch.Full.Screen.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1827904,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "089f98f9a2a0a7ea",
+  "groupOrder": 2416,
+  "id": "3eed997a3de17135",
+  "name": "Arcade 6-Button Genesis Full Screen - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/3eed997a3de17135.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/6-Button_Genesis.Notch.Full.Screen.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
+}

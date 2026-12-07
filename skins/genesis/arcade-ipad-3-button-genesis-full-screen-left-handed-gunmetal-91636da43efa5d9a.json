@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1487367,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "9165fdcf4dd475a8",
+  "groupOrder": 1842,
+  "id": "91636da43efa5d9a",
+  "name": "Arcade iPad 3-Button Genesis Full Screen Left-Handed - Gunmetal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/91636da43efa5d9a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/iPad.3-Button_Genesis.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
+}

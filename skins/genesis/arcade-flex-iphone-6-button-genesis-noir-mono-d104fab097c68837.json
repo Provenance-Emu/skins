@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 562187,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "0b95c076566d45a7",
+  "groupOrder": 564,
+  "id": "d104fab097c68837",
+  "name": "Arcade Flex iPhone 6-Button Genesis - Noir Mono",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/d104fab097c68837.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/6-Button.Genesis.Flex.iPhone.Only.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
+}

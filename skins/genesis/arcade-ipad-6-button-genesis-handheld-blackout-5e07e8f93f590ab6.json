@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1805576,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "4e3cd0764d309341",
+  "groupOrder": 2617,
+  "id": "5e07e8f93f590ab6",
+  "name": "Arcade iPad 6-Button Genesis Handheld - Blackout",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/5e07e8f93f590ab6.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.6-Button_Genesis.Handheld.-.Part.3.zip",
+  "variantLabel": "Blackout"
+}

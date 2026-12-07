@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2210444,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "b5dc76e25c6117f6",
+  "groupOrder": 2049,
+  "id": "0b40cd34294865ad",
+  "name": "Arcade iPad 6-Button Genesis Tabletop Left-Handed - Plain (No Glow)",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/0b40cd34294865ad.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/iPad.6-Button_Genesis.Tabletop.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Plain (No Glow)"
+}

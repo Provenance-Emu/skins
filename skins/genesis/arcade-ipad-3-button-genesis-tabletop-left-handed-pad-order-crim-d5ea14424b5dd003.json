@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2046781,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "4824c7531bbba084",
+  "groupOrder": 1314,
+  "id": "d5ea14424b5dd003",
+  "name": "Arcade iPad 3-Button Genesis Tabletop Left-Handed Pad Order - Crimson Classic",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/d5ea14424b5dd003.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.3-Button_Genesis.Tabletop.Left-Handed.Zip.Pad-Order.-.Part.2.zip",
+  "variantLabel": "Crimson Classic"
+}

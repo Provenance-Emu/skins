@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1710243,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "c9a169592d6e126a",
+  "groupOrder": 2368,
+  "id": "2ded33e8889a1098",
+  "name": "Arcade 6-Button Genesis Dynamic Island Full Screen - Rose Gold",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2ded33e8889a1098.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/6-Button_Genesis.Dynamic.Island.Full.Screen.-.Part.2.zip",
+  "variantLabel": "Rose Gold"
+}

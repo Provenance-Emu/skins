@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1568610,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "1635c371f66545cb",
+  "groupOrder": 1354,
+  "id": "17ebd74a479da840",
+  "name": "Arcade iPad 6-Button Genesis Full Screen Left-Handed Pad Order - Classic Cabinet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/17ebd74a479da840.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.6-Button_Genesis.Full.Screen.Left-Handed.Pad-Order.Zip.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
+}

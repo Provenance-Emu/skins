@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1412554,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "1b3371cefaa3091e",
+  "groupOrder": 967,
+  "id": "b49a81b3728e6947",
+  "name": "Arcade 3-Button Genesis Dynamic Island Left-Handed Pad Order - Blackout",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/b49a81b3728e6947.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/3-Button_Genesis.Dynamic.Island.Left-Handed.Pad_Order.-.Part.3.zip",
+  "variantLabel": "Blackout"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ss",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 669717,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "23de6bafbfc0e292",
+  "groupOrder": 291,
+  "id": "0389ddee9d2747ca",
+  "name": "Arcade Flex Solid 6-Button Saturn - Royal Blue",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "saturn"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/0389ddee9d2747ca.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Saturn-Flex/6-Button.Saturn.Flex.Solid.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
+}

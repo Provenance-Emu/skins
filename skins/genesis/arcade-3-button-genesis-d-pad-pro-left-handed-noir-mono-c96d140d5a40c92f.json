@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1262230,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "bb3eac98400efeca",
+  "groupOrder": 1520,
+  "id": "c96d140d5a40c92f",
+  "name": "Arcade 3-Button Genesis D-Pad Pro Left-Handed - Noir Mono",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/c96d140d5a40c92f.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.D-Pad.Notch.Left-Handed.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
+}

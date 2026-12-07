@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.n64",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 613586,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "245e581fea7796be",
+  "groupOrder": 97,
+  "id": "e4a2a3df29d17924",
+  "name": "Arcade Flex Solid N64 - Sakura",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "n64"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/e4a2a3df29d17924.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/N64-Flex/N64.Flex.Solid.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
+}

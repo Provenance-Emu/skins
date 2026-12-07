@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1433102,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "1635c371f66545cb",
+  "groupOrder": 1364,
+  "id": "fd856ff76300903a",
+  "name": "Arcade iPad 6-Button Genesis Full Screen Left-Handed Pad Order - Soft Light",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/fd856ff76300903a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.6-Button_Genesis.Full.Screen.Left-Handed.Pad-Order.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
+}

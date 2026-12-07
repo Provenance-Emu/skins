@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1864089,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "501ad9ef51d8f741",
+  "groupOrder": 1802,
+  "id": "1513fd918f80cb45",
+  "name": "Arcade 6-Button Genesis Pro Left-Handed - Whiskey",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/1513fd918f80cb45.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/6-Button_Genesis.Notch.Left-Handed.-.Part.2.zip",
+  "variantLabel": "Whiskey"
+}

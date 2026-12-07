@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 3304544,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "3a9594528fe25fdb",
+  "groupOrder": 2159,
+  "id": "515f5f04c2037783",
+  "name": "Arcade 3-Button Genesis Dynamic Island - Completely Rainbow",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/515f5f04c2037783.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.Dynamic.Island.-.Part.1.zip",
+  "variantLabel": "Completely Rainbow"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.psp",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 535977,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "e4eeef0ee1a92350",
+  "groupOrder": 21,
+  "id": "a1335712b8eeaa1c",
+  "name": "Arcade Flex Invisible PSP - Soft Light",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psp"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/a1335712b8eeaa1c.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PSP-Flex/PSP.Flex.Invisible.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
+}

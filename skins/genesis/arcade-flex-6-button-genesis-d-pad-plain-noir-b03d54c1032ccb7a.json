@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 855898,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "354472a4844d3e24",
+  "groupOrder": 767,
+  "id": "b03d54c1032ccb7a",
+  "name": "Arcade Flex 6-Button Genesis D-Pad - Plain Noir",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/b03d54c1032ccb7a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-FLEX/6-Button.Genesis.Flex.D-Pad.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
+}

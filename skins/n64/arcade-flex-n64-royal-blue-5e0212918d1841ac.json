@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.n64",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 634606,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "12d0af9c60d80aed",
+  "groupOrder": 115,
+  "id": "5e0212918d1841ac",
+  "name": "Arcade Flex N64 - Royal Blue",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "n64"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/5e0212918d1841ac.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/N64-Flex/N64.Flex.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1474761,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "59ecab454b878075",
+  "groupOrder": 2573,
+  "id": "962fd32e65f2e0a2",
+  "name": "Arcade iPad 6-Button Genesis Full Screen - Blackout",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/962fd32e65f2e0a2.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.6-Button_Genesis.Full.Screen.-.Part.3.zip",
+  "variantLabel": "Blackout"
+}

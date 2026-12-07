@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.n64",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 633751,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "245e581fea7796be",
+  "groupOrder": 89,
+  "id": "f9b75108b76c0e27",
+  "name": "Arcade Flex Solid N64 - Plain (No Glow)",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "n64"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/f9b75108b76c0e27.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/N64-Flex/N64.Flex.Solid.Zip.-.Part.1.zip",
+  "variantLabel": "Plain (No Glow)"
+}

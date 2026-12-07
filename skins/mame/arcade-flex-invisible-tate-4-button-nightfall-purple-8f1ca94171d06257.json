@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1146998,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "705eaafa0138939f",
+  "groupOrder": 5090,
+  "id": "8f1ca94171d06257",
+  "name": "Arcade Flex Invisible Tate 4-Button - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "systems": [
+    "mame"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/8f1ca94171d06257.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/Starter-Packs/Tate-Flex-Starter-Pack-Nightfall-Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2016174,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "4824c7531bbba084",
+  "groupOrder": 1316,
+  "id": "9d9ed8db35c2c0f4",
+  "name": "Arcade iPad 3-Button Genesis Tabletop Left-Handed Pad Order - Gunmetal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/9d9ed8db35c2c0f4.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.3-Button_Genesis.Tabletop.Left-Handed.Zip.Pad-Order.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ss",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 651194,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "c1872432e7137a74",
+  "groupOrder": 206,
+  "id": "8829350e77b1bc74",
+  "name": "Arcade Flex Invisible 6-Button Saturn D-Pad - Rainbow Bright",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "saturn"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/8829350e77b1bc74.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Saturn-Flex/6-Button.Saturn.Flex.D-Pad.Invisible.Zip.-.Part.1.zip",
+  "variantLabel": "Rainbow Bright"
+}

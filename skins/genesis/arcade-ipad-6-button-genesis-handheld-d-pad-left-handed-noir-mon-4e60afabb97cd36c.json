@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1636980,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "9e996724728c849f",
+  "groupOrder": 1982,
+  "id": "4e60afabb97cd36c",
+  "name": "Arcade iPad 6-Button Genesis Handheld D-Pad Left-Handed - Noir Mono",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/4e60afabb97cd36c.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/iPad.6-Button_Genesis.Handheld.D-Pad.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
+}

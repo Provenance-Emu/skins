@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1420437,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "00df34e9f5d4feb6",
+  "groupOrder": 811,
+  "id": "2442b69a4ff247c2",
+  "name": "Arcade Flex Solid 6-Button Genesis - Whiskey",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/2442b69a4ff247c2.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-FLEX/6-Button.Genesis.Flex.Solid.Zip.-.Part.2.zip",
+  "variantLabel": "Whiskey"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 774264,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "705eaafa0138939f",
+  "groupOrder": 5092,
+  "id": "a3d506bd78427346",
+  "name": "Arcade Flex Invisible Tate Twin Stick - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "systems": [
+    "mame"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/a3d506bd78427346.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/Starter-Packs/Tate-Flex-Starter-Pack-Nightfall-Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1282117,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "354472a4844d3e24",
+  "groupOrder": 763,
+  "id": "698e8f238d7d09df",
+  "name": "Arcade Flex 6-Button Genesis D-Pad - Cyber Teal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/698e8f238d7d09df.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-FLEX/6-Button.Genesis.Flex.D-Pad.Zip.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
+}

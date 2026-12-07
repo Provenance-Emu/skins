@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 996251,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "412995638a5a1cc5",
+  "groupOrder": 639,
+  "id": "6374a7cd8b0f5641",
+  "name": "Arcade Flex 3-Button Genesis D-Pad - Classic Cabinet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/6374a7cd8b0f5641.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-FLEX/3-Button.Genesis.Flex.D-Pad.Zip.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
+}

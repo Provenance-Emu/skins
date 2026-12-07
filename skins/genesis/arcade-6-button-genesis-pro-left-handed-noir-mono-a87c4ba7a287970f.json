@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1513979,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "501ad9ef51d8f741",
+  "groupOrder": 1792,
+  "id": "a87c4ba7a287970f",
+  "name": "Arcade 6-Button Genesis Pro Left-Handed - Noir Mono",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/a87c4ba7a287970f.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/6-Button_Genesis.Notch.Left-Handed.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
+}

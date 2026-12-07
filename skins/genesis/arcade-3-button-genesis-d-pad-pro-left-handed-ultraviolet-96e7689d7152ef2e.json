@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1548245,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "bb3eac98400efeca",
+  "groupOrder": 1527,
+  "id": "96e7689d7152ef2e",
+  "name": "Arcade 3-Button Genesis D-Pad Pro Left-Handed - Ultraviolet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/96e7689d7152ef2e.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.D-Pad.Notch.Left-Handed.-.Part.1.zip",
+  "variantLabel": "Ultraviolet"
+}

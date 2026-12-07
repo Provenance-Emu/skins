@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.psp",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 564906,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "e4eeef0ee1a92350",
+  "groupOrder": 7,
+  "id": "def0aa44dc43b031",
+  "name": "Arcade Flex Invisible PSP - Ultraviolet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psp"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/def0aa44dc43b031.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PSP-Flex/PSP.Flex.Invisible.Zip.-.Part.1.zip",
+  "variantLabel": "Ultraviolet"
+}

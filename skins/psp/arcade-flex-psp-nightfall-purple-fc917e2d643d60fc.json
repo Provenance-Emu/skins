@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.psp",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 562133,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "c256304c44ac7d25",
+  "groupOrder": 58,
+  "id": "fc917e2d643d60fc",
+  "name": "Arcade Flex PSP - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psp"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/fc917e2d643d60fc.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PSP-Flex/PSP.Flex.Zip.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1788799,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "db7c4ced423b0c06",
+  "groupOrder": 2046,
+  "id": "7e2fbaa785a2d049",
+  "name": "Arcade iPad 6-Button Genesis Tabletop D-Pad Left-Handed - Soft Light",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/7e2fbaa785a2d049.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/iPad.6-Button_Genesis.Tabletop.D-Pad.Left-Handed.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
+}

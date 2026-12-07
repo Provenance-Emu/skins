@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1551553,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "53431f1e63e86336",
+  "groupOrder": 1228,
+  "id": "f39ecdd45cc4e6ad",
+  "name": "Arcade iPad 3-Button Genesis Full Screen Left-Handed Pad Order - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/f39ecdd45cc4e6ad.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.3-Button_Genesis.Full.Screen.Left-Handed.Pad-Order.Zip.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
+}

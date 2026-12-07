@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 989771,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "5601e864bcc13645",
+  "groupOrder": 598,
+  "id": "2daf18ffa0ef9b77",
+  "name": "Arcade Flex Invisible 3-Button Genesis D-Pad - Hot Pink",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/2daf18ffa0ef9b77.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-FLEX/3-Button.Genesis.Flex.D-Pad.Invisible.Zip.-.Part.2.zip",
+  "variantLabel": "Hot Pink"
+}

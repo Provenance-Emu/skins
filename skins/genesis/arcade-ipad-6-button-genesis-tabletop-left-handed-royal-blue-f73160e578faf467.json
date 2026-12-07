@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2327812,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "b5dc76e25c6117f6",
+  "groupOrder": 2052,
+  "id": "f73160e578faf467",
+  "name": "Arcade iPad 6-Button Genesis Tabletop Left-Handed - Royal Blue",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/f73160e578faf467.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/iPad.6-Button_Genesis.Tabletop.Left-Handed.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
+}

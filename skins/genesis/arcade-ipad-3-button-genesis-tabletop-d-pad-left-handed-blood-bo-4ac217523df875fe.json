@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1636245,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "31c5b7cf52c2dfee",
+  "groupOrder": 1903,
+  "id": "4ac217523df875fe",
+  "name": "Arcade iPad 3-Button Genesis Tabletop D-Pad Left-Handed - Blood & Bone",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/4ac217523df875fe.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/iPad.3-Button_Genesis.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Blood & Bone"
+}

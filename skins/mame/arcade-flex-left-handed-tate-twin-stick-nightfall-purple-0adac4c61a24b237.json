@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 777949,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "298189cb016265d0",
+  "groupOrder": 5089,
+  "id": "0adac4c61a24b237",
+  "name": "Arcade Flex Left-Handed Tate Twin Stick - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "systems": [
+    "mame"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/0adac4c61a24b237.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/Starter-Packs/LH_Tate_FLEX_Starter_Pack_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

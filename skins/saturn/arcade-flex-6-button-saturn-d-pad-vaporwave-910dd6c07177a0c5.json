@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ss",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 623551,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "78f1318332fb2023",
+  "groupOrder": 248,
+  "id": "910dd6c07177a0c5",
+  "name": "Arcade Flex 6-Button Saturn D-Pad - Vaporwave",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "saturn"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/910dd6c07177a0c5.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Saturn-Flex/6-Button.Saturn.Flex.D-Pad.Zip.-.Part.1.zip",
+  "variantLabel": "Vaporwave"
+}

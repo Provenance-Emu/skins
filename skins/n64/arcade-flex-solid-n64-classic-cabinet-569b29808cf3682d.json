@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.n64",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 622545,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "245e581fea7796be",
+  "groupOrder": 101,
+  "id": "569b29808cf3682d",
+  "name": "Arcade Flex Solid N64 - Classic Cabinet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "n64"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/569b29808cf3682d.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/N64-Flex/N64.Flex.Solid.Zip.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1821544,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "014b62ff20ac8d9f",
+  "groupOrder": 2496,
+  "id": "9fc053694cfb52b8",
+  "name": "Arcade iPad 3-Button Genesis Handheld D-Pad - Vaporwave",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/9fc053694cfb52b8.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Handheld.D-Pad.-.Part.1.zip",
+  "variantLabel": "Vaporwave"
+}

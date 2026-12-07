@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 991135,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "3122ec38c5b1c489",
+  "groupOrder": 1823,
+  "id": "01f334f7be6dd7f2",
+  "name": "Arcade iPad 3-Button Genesis Full Screen D-Pad Left-Handed - Plain Noir",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/01f334f7be6dd7f2.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/iPad.3-Button_Genesis.Full.Screen.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
+}

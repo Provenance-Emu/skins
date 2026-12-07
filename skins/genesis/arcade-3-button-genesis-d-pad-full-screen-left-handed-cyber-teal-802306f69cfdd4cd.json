@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1475632,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "edadcf49de8b3e27",
+  "groupOrder": 1511,
+  "id": "802306f69cfdd4cd",
+  "name": "Arcade 3-Button Genesis D-Pad Full Screen Left-Handed - Cyber Teal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/802306f69cfdd4cd.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.D-Pad.Notch.Full.Screen.Left-Handed.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
+}

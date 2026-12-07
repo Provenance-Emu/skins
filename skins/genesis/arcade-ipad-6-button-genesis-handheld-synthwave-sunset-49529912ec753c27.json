@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2185636,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "4e3cd0764d309341",
+  "groupOrder": 2604,
+  "id": "49529912ec753c27",
+  "name": "Arcade iPad 6-Button Genesis Handheld - Synthwave Sunset",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/49529912ec753c27.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.6-Button_Genesis.Handheld.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 642060,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "2a5dd81baf63de09",
+  "groupOrder": 560,
+  "id": "b25c16f67719387c",
+  "name": "Arcade Flex iPad 6-Button Genesis - Blood & Bone",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/b25c16f67719387c.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/6-Button.Genesis.Flex.iPad.Only.Zip.-.Part.2.zip",
+  "variantLabel": "Blood & Bone"
+}

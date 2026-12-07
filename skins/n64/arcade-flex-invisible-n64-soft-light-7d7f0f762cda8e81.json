@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.n64",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 602985,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "0c42bccd57a5d79c",
+  "groupOrder": 87,
+  "id": "7d7f0f762cda8e81",
+  "name": "Arcade Flex Invisible N64 - Soft Light",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "n64"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/7d7f0f762cda8e81.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/N64-Flex/N64.Flex.Invisible.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1885037,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "f4f472959a29162b",
+  "groupOrder": 2538,
+  "id": "710ea2105a5c4a33",
+  "name": "Arcade iPad 3-Button Genesis Tabletop D-Pad - Synthwave Sunset",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/710ea2105a5c4a33.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Tabletop.D-Pad.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
+}

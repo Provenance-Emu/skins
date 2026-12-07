@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.dc",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 498400,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "a5a5eadf097f79ab",
+  "groupOrder": 378,
+  "id": "b67211f49eb737b3",
+  "name": "Arcade Flex Dreamcast - Rose Gold",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "dreamcast"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/b67211f49eb737b3.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Dreamcast-FLEX/Dreamcast.Flex.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
+}

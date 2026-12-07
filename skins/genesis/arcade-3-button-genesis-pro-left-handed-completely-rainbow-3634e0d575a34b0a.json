@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 3256050,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "53c73b05362bf826",
+  "groupOrder": 1609,
+  "id": "3634e0d575a34b0a",
+  "name": "Arcade 3-Button Genesis Pro Left-Handed - Completely Rainbow",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/3634e0d575a34b0a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.Notch.Left-Handed.-.Part.1.zip",
+  "variantLabel": "Completely Rainbow"
+}

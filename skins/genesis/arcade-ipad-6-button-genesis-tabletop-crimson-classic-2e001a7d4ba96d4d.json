@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2339648,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "0862ceb0eee9eb27",
+  "groupOrder": 2654,
+  "id": "2e001a7d4ba96d4d",
+  "name": "Arcade iPad 6-Button Genesis Tabletop - Crimson Classic",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2e001a7d4ba96d4d.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.6-Button_Genesis.Tabletop.-.Part.2.zip",
+  "variantLabel": "Crimson Classic"
+}

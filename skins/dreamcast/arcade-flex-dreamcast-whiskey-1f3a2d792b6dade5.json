@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.dc",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 508640,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "a5a5eadf097f79ab",
+  "groupOrder": 392,
+  "id": "1f3a2d792b6dade5",
+  "name": "Arcade Flex Dreamcast - Whiskey",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "dreamcast"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/1f3a2d792b6dade5.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Dreamcast-FLEX/Dreamcast.Flex.Zip.-.Part.2.zip",
+  "variantLabel": "Whiskey"
+}

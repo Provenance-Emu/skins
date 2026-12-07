@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.psp",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 509677,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "e4eeef0ee1a92350",
+  "groupOrder": 20,
+  "id": "9f7a8c9d197bffb6",
+  "name": "Arcade Flex Invisible PSP - Blood & Bone",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psp"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/9f7a8c9d197bffb6.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PSP-Flex/PSP.Flex.Invisible.Zip.-.Part.2.zip",
+  "variantLabel": "Blood & Bone"
+}

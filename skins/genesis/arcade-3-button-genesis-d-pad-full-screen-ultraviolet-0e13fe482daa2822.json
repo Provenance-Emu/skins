@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1455614,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "b17c9e6e59358aa2",
+  "groupOrder": 2143,
+  "id": "0e13fe482daa2822",
+  "name": "Arcade 3-Button Genesis D-Pad Full Screen - Ultraviolet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0e13fe482daa2822.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.D-Pad.Notch.Full.Screen.-.Part.1.zip",
+  "variantLabel": "Ultraviolet"
+}

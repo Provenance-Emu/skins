@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1283880,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "8988aec3de16cc0c",
+  "groupOrder": 2089,
+  "id": "bdfc9c8a98270d1d",
+  "name": "Arcade 3-Button Genesis D-Pad Dynamic Island - Blackout",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/bdfc9c8a98270d1d.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.D-Pad.Dynamic.Island.-.Part.3.zip",
+  "variantLabel": "Blackout"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1152915,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "9654e3824cddd1aa",
+  "groupOrder": 652,
+  "id": "87ded4ba608eb82e",
+  "name": "Arcade Flex Invisible 3-Button Genesis - Royal Blue",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/87ded4ba608eb82e.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-FLEX/3-Button.Genesis.Flex.Invisible.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
+}

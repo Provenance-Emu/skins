@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1710397,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "17724d60c520fbe7",
+  "groupOrder": 1107,
+  "id": "52102c88a0c689af",
+  "name": "Arcade 6-Button Genesis Dynamic Island Full Screen Left-Handed Pad Order - Gunmetal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/52102c88a0c689af.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/6-Button_Genesis.Dynamic.Island.Full.Screen.Left-Handed.Pad_Order.-.Part.1.zip",
+  "variantLabel": "Gunmetal"
+}

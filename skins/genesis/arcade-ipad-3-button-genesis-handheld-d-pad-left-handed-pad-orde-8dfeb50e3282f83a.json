@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1804275,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "b20be24dc11db879",
+  "groupOrder": 1249,
+  "id": "8dfeb50e3282f83a",
+  "name": "Arcade iPad 3-Button Genesis Handheld D-Pad Left-Handed Pad Order - Hot Pink",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/8dfeb50e3282f83a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.3-Button_Genesis.Handheld.D-Pad.Left-Handed.Pad-Orderd.Zip.-.Part.2.zip",
+  "variantLabel": "Hot Pink"
+}

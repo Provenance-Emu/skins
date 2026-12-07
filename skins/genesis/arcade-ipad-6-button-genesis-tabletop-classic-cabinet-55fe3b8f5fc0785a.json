@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1956498,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "0862ceb0eee9eb27",
+  "groupOrder": 2652,
+  "id": "55fe3b8f5fc0785a",
+  "name": "Arcade iPad 6-Button Genesis Tabletop - Classic Cabinet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/55fe3b8f5fc0785a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.6-Button_Genesis.Tabletop.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
+}

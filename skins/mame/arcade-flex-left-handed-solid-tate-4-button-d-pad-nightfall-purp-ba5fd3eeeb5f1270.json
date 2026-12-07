@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1044703,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "298189cb016265d0",
+  "groupOrder": 5085,
+  "id": "ba5fd3eeeb5f1270",
+  "name": "Arcade Flex Left-Handed Solid Tate 4-Button D-Pad - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "systems": [
+    "mame"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/ba5fd3eeeb5f1270.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/Starter-Packs/LH_Tate_FLEX_Starter_Pack_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

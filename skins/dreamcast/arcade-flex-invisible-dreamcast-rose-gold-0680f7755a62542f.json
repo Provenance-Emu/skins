@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.dc",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 490428,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "c7ce7ee882004688",
+  "groupOrder": 334,
+  "id": "0680f7755a62542f",
+  "name": "Arcade Flex Invisible Dreamcast - Rose Gold",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "dreamcast"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/0680f7755a62542f.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Dreamcast-FLEX/Dreamcast.Flex.Invisible.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
+}

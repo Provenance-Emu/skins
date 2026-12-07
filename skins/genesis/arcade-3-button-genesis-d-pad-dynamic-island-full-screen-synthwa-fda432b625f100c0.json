@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1419426,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "529e9c7797f302f3",
+  "groupOrder": 2098,
+  "id": "fda432b625f100c0",
+  "name": "Arcade 3-Button Genesis D-Pad Dynamic Island Full Screen - Synthwave Sunset",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/fda432b625f100c0.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.D-Pad.Dynamic.Island.Full.Screen.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
+}

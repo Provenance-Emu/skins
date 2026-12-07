@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1512393,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "7404a2731d16e896",
+  "groupOrder": 1554,
+  "id": "a789018ca84a3d05",
+  "name": "Arcade 3-Button Genesis Dynamic Island Full Screen Left-Handed - Rose Gold",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/a789018ca84a3d05.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.Dynamic.Island.Full.Screen.Left-Handed.-.Part.2.zip",
+  "variantLabel": "Rose Gold"
+}

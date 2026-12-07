@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1410490,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "3a9594528fe25fdb",
+  "groupOrder": 2177,
+  "id": "17583bdfc7883a4f",
+  "name": "Arcade 3-Button Genesis Dynamic Island - Blackout",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/17583bdfc7883a4f.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.Dynamic.Island.-.Part.3.zip",
+  "variantLabel": "Blackout"
+}

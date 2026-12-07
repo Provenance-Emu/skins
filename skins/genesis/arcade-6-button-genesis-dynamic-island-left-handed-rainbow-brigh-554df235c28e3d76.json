@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1800407,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "aa86e83f50297a08",
+  "groupOrder": 1751,
+  "id": "554df235c28e3d76",
+  "name": "Arcade 6-Button Genesis Dynamic Island Left-Handed - Rainbow Bright",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/554df235c28e3d76.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/6-Button_Genesis.Dynamic.Island.Left-Handed.-.Part.2.zip",
+  "variantLabel": "Rainbow Bright"
+}

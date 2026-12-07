@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1423510,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "36c1235ab41b4a68",
+  "groupOrder": 2223,
+  "id": "3717836c75262bc1",
+  "name": "Arcade 3-Button Genesis Full Screen - Blood & Bone",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/3717836c75262bc1.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.Notch.Full.Screen.-.Part.1.zip",
+  "variantLabel": "Blood & Bone"
+}

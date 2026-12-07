@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 559221,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "21e1f19504c05b4b",
+  "groupOrder": 447,
+  "id": "9a8347e6f14cbce4",
+  "name": "Arcade Flex iPhone 3-Button Genesis D-Pad - Completely Rainbow",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/9a8347e6f14cbce4.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/3-Button.Genesis.Flex.D-Pad.iPhone.Only.Zip.-.Part.2.zip",
+  "variantLabel": "Completely Rainbow"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1417394,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "53c73b05362bf826",
+  "groupOrder": 1627,
+  "id": "7da9f365e9504fb2",
+  "name": "Arcade 3-Button Genesis Pro Left-Handed - Blackout",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/7da9f365e9504fb2.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.Notch.Left-Handed.-.Part.3.zip",
+  "variantLabel": "Blackout"
+}

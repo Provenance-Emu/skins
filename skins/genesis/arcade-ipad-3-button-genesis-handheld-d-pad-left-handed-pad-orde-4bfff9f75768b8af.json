@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1532545,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "a153b54fe9024517",
+  "groupOrder": 1234,
+  "id": "4bfff9f75768b8af",
+  "name": "Arcade iPad 3-Button Genesis Handheld D-Pad Left-Handed Pad Order - Noir Mono",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/4bfff9f75768b8af.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.3-Button_Genesis.Handheld.D-Pad.Left-Handed.Pad-Order.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
+}

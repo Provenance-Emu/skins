@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1291226,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "354472a4844d3e24",
+  "groupOrder": 757,
+  "id": "f896e476389c9b17",
+  "name": "Arcade Flex 6-Button Genesis D-Pad - Royal Blue",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/f896e476389c9b17.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-FLEX/6-Button.Genesis.Flex.D-Pad.Zip.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
+}

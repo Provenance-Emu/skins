@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1395626,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "b2773f3f73336799",
+  "groupOrder": 1034,
+  "id": "e5423d55d3b9aabe",
+  "name": "Arcade 6-Button Genesis D-Pad Dynamic Island Full Screen Left-Handed Pad Order - Soft Light",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/e5423d55d3b9aabe.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/6-Button_Genesis.D-Pad.Dynamic.Island.Full.Screen.Left-Handed.Pad_Order.-.Part.3.zip",
+  "variantLabel": "Soft Light"
+}

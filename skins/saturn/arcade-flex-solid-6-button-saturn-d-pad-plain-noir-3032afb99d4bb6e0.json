@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ss",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 501426,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "274bee1aaf5ddee3",
+  "groupOrder": 236,
+  "id": "3032afb99d4bb6e0",
+  "name": "Arcade Flex Solid 6-Button Saturn D-Pad - Plain Noir",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "saturn"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/3032afb99d4bb6e0.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Saturn-Flex/6-Button.Saturn.Flex.D-Pad.Solid.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
+}

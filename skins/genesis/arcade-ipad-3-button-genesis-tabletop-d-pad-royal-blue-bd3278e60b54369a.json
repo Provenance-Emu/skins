@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1845387,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "f4f472959a29162b",
+  "groupOrder": 2536,
+  "id": "bd3278e60b54369a",
+  "name": "Arcade iPad 3-Button Genesis Tabletop D-Pad - Royal Blue",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/bd3278e60b54369a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Tabletop.D-Pad.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1551147,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "d67a6ad3254d52bb",
+  "groupOrder": 1781,
+  "id": "e3ab5600433786ab",
+  "name": "Arcade 6-Button Genesis Full Screen Left-Handed - Blackout",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/e3ab5600433786ab.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/6-Button_Genesis.Notch.Full.Screen.Left-Handed.-.Part.3.zip",
+  "variantLabel": "Blackout"
+}

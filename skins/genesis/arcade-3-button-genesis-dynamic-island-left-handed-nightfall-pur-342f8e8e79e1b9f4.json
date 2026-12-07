@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1697085,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "a032e9e34d2964b6",
+  "groupOrder": 1571,
+  "id": "342f8e8e79e1b9f4",
+  "name": "Arcade 3-Button Genesis Dynamic Island Left-Handed - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/342f8e8e79e1b9f4.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.Dynamic.Island.Left-Handed.-.Part.1.zip",
+  "variantLabel": "Nightfall Purple"
+}

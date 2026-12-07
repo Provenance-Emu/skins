@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1726241,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "ac4f09e5794f04ef",
+  "groupOrder": 1092,
+  "id": "574a21f8dc72f0f3",
+  "name": "Arcade 6-Button Genesis D-Pad Pro Left-Handed Pad Order - Crimson Classic",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/574a21f8dc72f0f3.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/6-Button_Genesis.D-Pad.Notch.Left-Handed.Pad_Order.-.Part.2.zip",
+  "variantLabel": "Crimson Classic"
+}

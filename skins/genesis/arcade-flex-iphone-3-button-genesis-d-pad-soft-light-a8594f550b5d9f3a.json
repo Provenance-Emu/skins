@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 378467,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "21e1f19504c05b4b",
+  "groupOrder": 451,
+  "id": "a8594f550b5d9f3a",
+  "name": "Arcade Flex iPhone 3-Button Genesis D-Pad - Soft Light",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/a8594f550b5d9f3a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/3-Button.Genesis.Flex.D-Pad.iPhone.Only.Zip.-.Part.3.zip",
+  "variantLabel": "Soft Light"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 3870345,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "e4f434211f2ea486",
+  "groupOrder": 2477,
+  "id": "2f6ed5324569e34c",
+  "name": "Arcade iPad 3-Button Genesis Handheld - Completely Rainbow",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2f6ed5324569e34c.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Handheld.-.Part.2.zip",
+  "variantLabel": "Completely Rainbow"
+}

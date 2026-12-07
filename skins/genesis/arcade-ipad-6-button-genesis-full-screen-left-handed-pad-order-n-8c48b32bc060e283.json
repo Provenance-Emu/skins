@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1355612,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "1635c371f66545cb",
+  "groupOrder": 1344,
+  "id": "8c48b32bc060e283",
+  "name": "Arcade iPad 6-Button Genesis Full Screen Left-Handed Pad Order - Noir Mono",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/8c48b32bc060e283.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.6-Button_Genesis.Full.Screen.Left-Handed.Pad-Order.Zip.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
+}

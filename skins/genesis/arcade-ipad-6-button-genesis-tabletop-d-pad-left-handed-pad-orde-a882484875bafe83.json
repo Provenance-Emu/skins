@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2190126,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "2b58a9c74844a881",
+  "groupOrder": 1416,
+  "id": "a882484875bafe83",
+  "name": "Arcade iPad 6-Button Genesis Tabletop D-Pad Left-Handed Pad Order - Synthwave Sunset",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/a882484875bafe83.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.6-Button_Genesis.Tabletop.D-Pad.Left-Handed.Pad-Order.Zip.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1672735,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "228e524783a9facc",
+  "groupOrder": 1275,
+  "id": "81c4ba6bff031beb",
+  "name": "Arcade iPad 3-Button Genesis Handheld Left-Handed Pad Order - Blackout",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/81c4ba6bff031beb.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.3-Button_Genesis.Handheld.Left-Handed.Pad-Order.Zip.-.Part.3.zip",
+  "variantLabel": "Blackout"
+}

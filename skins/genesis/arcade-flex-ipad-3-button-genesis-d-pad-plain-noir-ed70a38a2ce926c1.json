@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 336333,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "f1600484a063418c",
+  "groupOrder": 424,
+  "id": "ed70a38a2ce926c1",
+  "name": "Arcade Flex iPad 3-Button Genesis D-Pad - Plain Noir",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/ed70a38a2ce926c1.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/3-Button.Genesis.Flex.D-Pad.iPad.Only.Zip.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
+}

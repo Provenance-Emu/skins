@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1662835,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "893346f4f50fb557",
+  "groupOrder": 2681,
+  "id": "548fb5deb0c67399",
+  "name": "Arcade iPad 6-Button Genesis Tabletop D-Pad - Plain Noir",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/548fb5deb0c67399.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.6-Button_Genesis.Tabletop.D-Pad.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
+}

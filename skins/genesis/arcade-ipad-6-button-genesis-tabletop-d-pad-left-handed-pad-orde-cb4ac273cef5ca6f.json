@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2127395,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "dfbc92472613a209",
+  "groupOrder": 1430,
+  "id": "cb4ac273cef5ca6f",
+  "name": "Arcade iPad 6-Button Genesis Tabletop D-Pad Left-Handed Pad Order - Whiskey",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/cb4ac273cef5ca6f.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.6-Button_Genesis.Tabletop.D-Pad.Left-Handed.Zip.Pad-Order.-.Part.2.zip",
+  "variantLabel": "Whiskey"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1839741,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "f4f472959a29162b",
+  "groupOrder": 2550,
+  "id": "22cef8017a96b0cb",
+  "name": "Arcade iPad 3-Button Genesis Tabletop D-Pad - Whiskey",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/22cef8017a96b0cb.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Tabletop.D-Pad.-.Part.2.zip",
+  "variantLabel": "Whiskey"
+}

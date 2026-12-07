@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1421043,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "86c3615033950e82",
+  "groupOrder": 1323,
+  "id": "eaeae81a6898a721",
+  "name": "Arcade iPad 6-Button Genesis Full Screen D-Pad Left-Handed Pad Order - Plain (No Glow)",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/eaeae81a6898a721.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.6-Button_Genesis.Full.Screen.D-Pad.Left-Handed.Pad-Order.Zip.-.Part.1.zip",
+  "variantLabel": "Plain (No Glow)"
+}

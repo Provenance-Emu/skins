@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1578114,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "e8004a73721dbd41",
+  "groupOrder": 1684,
+  "id": "3ac98b9942bb1c4e",
+  "name": "Arcade 6-Button Genesis D-Pad Full Screen Left-Handed - Classic Cabinet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/3ac98b9942bb1c4e.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/6-Button_Genesis.D-Pad.Notch.Full.Screen.Left-Handed.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
+}

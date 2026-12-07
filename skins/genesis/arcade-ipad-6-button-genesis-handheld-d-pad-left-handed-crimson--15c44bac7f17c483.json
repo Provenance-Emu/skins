@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1957658,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "9e996724728c849f",
+  "groupOrder": 1994,
+  "id": "15c44bac7f17c483",
+  "name": "Arcade iPad 6-Button Genesis Handheld D-Pad Left-Handed - Crimson Classic",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/15c44bac7f17c483.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/iPad.6-Button_Genesis.Handheld.D-Pad.Left-Handed.Zip.-.Part.2.zip",
+  "variantLabel": "Crimson Classic"
+}

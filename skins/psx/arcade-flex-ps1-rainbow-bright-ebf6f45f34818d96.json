@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ps1",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 649742,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "92d43fdc12bc7fdc",
+  "groupOrder": 184,
+  "id": "ebf6f45f34818d96",
+  "name": "Arcade Flex PS1 - Rainbow Bright",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psx"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/ebf6f45f34818d96.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PS1-Flex/PS1.Flex.Zip.-.Part.1.zip",
+  "variantLabel": "Rainbow Bright"
+}

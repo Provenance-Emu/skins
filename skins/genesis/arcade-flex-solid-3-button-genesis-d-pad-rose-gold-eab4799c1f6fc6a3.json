@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 995458,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "7e984a2feb198be4",
+  "groupOrder": 609,
+  "id": "eab4799c1f6fc6a3",
+  "name": "Arcade Flex Solid 3-Button Genesis D-Pad - Rose Gold",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/eab4799c1f6fc6a3.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-FLEX/3-Button.Genesis.Flex.D-Pad.Solid.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
+}

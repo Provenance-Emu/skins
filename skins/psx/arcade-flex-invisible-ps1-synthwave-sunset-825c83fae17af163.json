@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ps1",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 657183,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "31a4e15e42160712",
+  "groupOrder": 135,
+  "id": "825c83fae17af163",
+  "name": "Arcade Flex Invisible PS1 - Synthwave Sunset",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psx"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/825c83fae17af163.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PS1-Flex/PS1.Flex.Invisible.Zip.-.Part.1.zip",
+  "variantLabel": "Synthwave Sunset"
+}

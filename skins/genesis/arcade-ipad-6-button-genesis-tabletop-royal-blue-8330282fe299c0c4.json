@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2340830,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "0862ceb0eee9eb27",
+  "groupOrder": 2646,
+  "id": "8330282fe299c0c4",
+  "name": "Arcade iPad 6-Button Genesis Tabletop - Royal Blue",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/8330282fe299c0c4.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.6-Button_Genesis.Tabletop.-.Part.1.zip",
+  "variantLabel": "Royal Blue"
+}

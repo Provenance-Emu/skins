@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1937430,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "c2827b29e0bfb044",
+  "groupOrder": 2511,
+  "id": "86f76ec603de3c6b",
+  "name": "Arcade iPad 3-Button Genesis Tabletop - Plain (No Glow)",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/86f76ec603de3c6b.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Tabletop.-.Part.1.zip",
+  "variantLabel": "Plain (No Glow)"
+}

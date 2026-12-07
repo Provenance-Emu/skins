@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1139808,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "29685c14b4b87ac8",
+  "groupOrder": 2464,
+  "id": "0bb866bb2d5b1b25",
+  "name": "Arcade iPad 3-Button Genesis Full Screen D-Pad - Soft Light",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0bb866bb2d5b1b25.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Full.Screen.D-Pad.-.Part.3.zip",
+  "variantLabel": "Soft Light"
+}

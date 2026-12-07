@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1663822,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "cabdd1aeeab865bc",
+  "groupOrder": 2260,
+  "id": "6f84cf8b52a4bb20",
+  "name": "Arcade 6-Button Genesis D-Pad Dynamic Island - Gunmetal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/6f84cf8b52a4bb20.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/6-Button_Genesis.D-Pad.Dynamic.Island.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
+}

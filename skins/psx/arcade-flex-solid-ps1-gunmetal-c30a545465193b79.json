@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ps1",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 631327,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "b4fe491feb0a8436",
+  "groupOrder": 173,
+  "id": "c30a545465193b79",
+  "name": "Arcade Flex Solid PS1 - Gunmetal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psx"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/c30a545465193b79.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PS1-Flex/PS1.Flex.Solid.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
+}

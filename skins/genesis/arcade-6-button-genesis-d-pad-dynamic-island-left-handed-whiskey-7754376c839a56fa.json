@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1705011,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "21926e8f0a8ea81d",
+  "groupOrder": 1670,
+  "id": "7754376c839a56fa",
+  "name": "Arcade 6-Button Genesis D-Pad Dynamic Island Left-Handed - Whiskey",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/7754376c839a56fa.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/6-Button_Genesis.D-Pad.Dynamic.Island.Left-Handed.-.Part.2.zip",
+  "variantLabel": "Whiskey"
+}

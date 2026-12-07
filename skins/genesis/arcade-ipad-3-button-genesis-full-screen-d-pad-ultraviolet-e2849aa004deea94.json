@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1355085,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "29685c14b4b87ac8",
+  "groupOrder": 2451,
+  "id": "e2849aa004deea94",
+  "name": "Arcade iPad 3-Button Genesis Full Screen D-Pad - Ultraviolet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e2849aa004deea94.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Full.Screen.D-Pad.-.Part.1.zip",
+  "variantLabel": "Ultraviolet"
+}

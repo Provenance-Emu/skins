@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ps1",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 727576,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "31a4e15e42160712",
+  "groupOrder": 149,
+  "id": "d7756dbfde8f68df",
+  "name": "Arcade Flex Invisible PS1 - Completely Rainbow",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psx"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/d7756dbfde8f68df.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PS1-Flex/PS1.Flex.Invisible.Zip.-.Part.2.zip",
+  "variantLabel": "Completely Rainbow"
+}

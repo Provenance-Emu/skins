@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 487714,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "f1600484a063418c",
+  "groupOrder": 422,
+  "id": "ab0ca09f70bad8ce",
+  "name": "Arcade Flex iPad 3-Button Genesis D-Pad - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/ab0ca09f70bad8ce.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/3-Button.Genesis.Flex.D-Pad.iPad.Only.Zip.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
+}

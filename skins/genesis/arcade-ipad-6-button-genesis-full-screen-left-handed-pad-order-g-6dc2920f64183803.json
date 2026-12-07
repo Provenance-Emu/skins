@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1630632,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "1635c371f66545cb",
+  "groupOrder": 1358,
+  "id": "6dc2920f64183803",
+  "name": "Arcade iPad 6-Button Genesis Full Screen Left-Handed Pad Order - Gunmetal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/6dc2920f64183803.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/iPad.6-Button_Genesis.Full.Screen.Left-Handed.Pad-Order.Zip.-.Part.2.zip",
+  "variantLabel": "Gunmetal"
+}

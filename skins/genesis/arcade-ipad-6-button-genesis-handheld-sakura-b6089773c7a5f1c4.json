@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 2118467,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "4e3cd0764d309341",
+  "groupOrder": 2603,
+  "id": "b6089773c7a5f1c4",
+  "name": "Arcade iPad 6-Button Genesis Handheld - Sakura",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/b6089773c7a5f1c4.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.6-Button_Genesis.Handheld.-.Part.1.zip",
+  "variantLabel": "Sakura"
+}

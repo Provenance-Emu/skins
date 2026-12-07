@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1519865,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "3ea8205ee6a0d894",
+  "groupOrder": 2129,
+  "id": "7b922ad0e712d569",
+  "name": "Arcade 3-Button Genesis D-Pad Pro - Hot Pink",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/7b922ad0e712d569.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.D-Pad.Notch.-.Part.2.zip",
+  "variantLabel": "Hot Pink"
+}

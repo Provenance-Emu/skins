@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1890360,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "f4f472959a29162b",
+  "groupOrder": 2545,
+  "id": "e59e953a14a279bb",
+  "name": "Arcade iPad 3-Button Genesis Tabletop D-Pad - Cyber Teal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e59e953a14a279bb.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/iPad.3-Button_Genesis.Tabletop.D-Pad.-.Part.2.zip",
+  "variantLabel": "Cyber Teal"
+}

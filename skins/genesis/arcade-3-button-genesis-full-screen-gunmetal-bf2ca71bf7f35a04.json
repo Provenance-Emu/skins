@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1546239,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "36c1235ab41b4a68",
+  "groupOrder": 2229,
+  "id": "bf2ca71bf7f35a04",
+  "name": "Arcade 3-Button Genesis Full Screen - Gunmetal",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/bf2ca71bf7f35a04.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.Notch.Full.Screen.-.Part.1.zip",
+  "variantLabel": "Gunmetal"
+}

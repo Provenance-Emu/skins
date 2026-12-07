@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1642509,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "0a06a45f87d2f3b3",
+  "groupOrder": 2333,
+  "id": "8c9429f240055cd7",
+  "name": "Arcade 6-Button Genesis Dynamic Island - Blood & Bone",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/8c9429f240055cd7.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/6-Button_Genesis.Dynamic.Island.-.Part.1.zip",
+  "variantLabel": "Blood & Bone"
+}

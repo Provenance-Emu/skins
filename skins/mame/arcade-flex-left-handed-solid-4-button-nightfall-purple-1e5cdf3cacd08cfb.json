@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1233634,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "21045bc5227daa2d",
+  "groupOrder": 5075,
+  "id": "1e5cdf3cacd08cfb",
+  "name": "Arcade Flex Left-Handed Solid 4-Button - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "systems": [
+    "mame"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/1e5cdf3cacd08cfb.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/Starter-Packs/LH_FLEX_Starter_Pack_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

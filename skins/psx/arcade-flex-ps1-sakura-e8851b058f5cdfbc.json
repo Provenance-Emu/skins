@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ps1",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 620593,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "92d43fdc12bc7fdc",
+  "groupOrder": 185,
+  "id": "e8851b058f5cdfbc",
+  "name": "Arcade Flex PS1 - Sakura",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "psx"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/e8851b058f5cdfbc.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/PS1-Flex/PS1.Flex.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 682808,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "2a5dd81baf63de09",
+  "groupOrder": 553,
+  "id": "1e6b5179a55a54ab",
+  "name": "Arcade Flex iPad 6-Button Genesis - Classic Cabinet",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/1e6b5179a55a54ab.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/6-Button.Genesis.Flex.iPad.Only.Zip.-.Part.2.zip",
+  "variantLabel": "Classic Cabinet"
+}

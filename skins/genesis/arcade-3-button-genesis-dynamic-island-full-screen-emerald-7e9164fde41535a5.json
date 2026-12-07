@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1562592,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "a5b3984856022fef",
+  "groupOrder": 2184,
+  "id": "7e9164fde41535a5",
+  "name": "Arcade 3-Button Genesis Dynamic Island Full Screen - Emerald",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/7e9164fde41535a5.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.Dynamic.Island.Full.Screen.-.Part.1.zip",
+  "variantLabel": "Emerald"
+}

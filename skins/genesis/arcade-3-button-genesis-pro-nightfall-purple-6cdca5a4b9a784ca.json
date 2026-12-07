@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1701396,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "f074dae0b2e9c4d8",
+  "groupOrder": 2209,
+  "id": "6cdca5a4b9a784ca",
+  "name": "Arcade 3-Button Genesis Pro - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/6cdca5a4b9a784ca.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.Notch.-.Part.1.zip",
+  "variantLabel": "Nightfall Purple"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 617614,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "a2f77f33412bf803",
+  "groupOrder": 500,
+  "id": "ec1920dc96fd2ebd",
+  "name": "Arcade Flex iPad 6-Button Genesis D-Pad - Rose Gold",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/ec1920dc96fd2ebd.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/6-Button.Genesis.Flex.D-Pad.iPad.Only.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
+}

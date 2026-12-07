@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1762800,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "1a267e8aef9cf2cb",
+  "groupOrder": 2306,
+  "id": "a6c622a92ca4dd30",
+  "name": "Arcade 6-Button Genesis D-Pad Pro - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/a6c622a92ca4dd30.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/6-Button_Genesis.D-Pad.Notch.-.Part.2.zip",
+  "variantLabel": "Nightfall Purple"
+}

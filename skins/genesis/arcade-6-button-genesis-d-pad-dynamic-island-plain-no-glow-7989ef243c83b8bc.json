@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1567465,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "cabdd1aeeab865bc",
+  "groupOrder": 2247,
+  "id": "7989ef243c83b8bc",
+  "name": "Arcade 6-Button Genesis D-Pad Dynamic Island - Plain (No Glow)",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/7989ef243c83b8bc.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/6-Button_Genesis.D-Pad.Dynamic.Island.-.Part.1.zip",
+  "variantLabel": "Plain (No Glow)"
+}

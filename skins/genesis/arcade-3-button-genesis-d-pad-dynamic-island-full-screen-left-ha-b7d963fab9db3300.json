@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1389131,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "bf8c46635f46f777",
+  "groupOrder": 1471,
+  "id": "b7d963fab9db3300",
+  "name": "Arcade 3-Button Genesis D-Pad Dynamic Island Full Screen Left-Handed - Vaporwave",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/b7d963fab9db3300.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.D-Pad.Dynamic.Island.Full.Screen.Left-Handed.-.Part.2.zip",
+  "variantLabel": "Vaporwave"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 649360,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "ceb78cdbb1793bb2",
+  "groupOrder": 527,
+  "id": "5c4382e822d405ce",
+  "name": "Arcade Flex iPhone 6-Button Genesis D-Pad - Sakura",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/5c4382e822d405ce.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/6-Button.Genesis.Flex.D-Pad.iPhone.Only.Zip.-.Part.1.zip",
+  "variantLabel": "Sakura"
+}

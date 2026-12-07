@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1617753,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "b2773f3f73336799",
+  "groupOrder": 1027,
+  "id": "152575aaa84392bf",
+  "name": "Arcade 6-Button Genesis D-Pad Dynamic Island Full Screen Left-Handed Pad Order - Royal Blue",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/152575aaa84392bf.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/6-Button_Genesis.D-Pad.Dynamic.Island.Full.Screen.Left-Handed.Pad_Order.-.Part.2.zip",
+  "variantLabel": "Royal Blue"
+}

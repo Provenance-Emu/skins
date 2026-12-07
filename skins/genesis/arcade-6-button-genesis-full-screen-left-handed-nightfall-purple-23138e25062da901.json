@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1817379,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "d67a6ad3254d52bb",
+  "groupOrder": 1769,
+  "id": "23138e25062da901",
+  "name": "Arcade 6-Button Genesis Full Screen Left-Handed - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/23138e25062da901.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/6-Button_Genesis.Notch.Full.Screen.Left-Handed.-.Part.1.zip",
+  "variantLabel": "Nightfall Purple"
+}

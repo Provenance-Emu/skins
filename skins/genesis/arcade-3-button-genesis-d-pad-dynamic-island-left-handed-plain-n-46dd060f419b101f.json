@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1394308,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "eec67ae00589fffc",
+  "groupOrder": 1485,
+  "id": "46dd060f419b101f",
+  "name": "Arcade 3-Button Genesis D-Pad Dynamic Island Left-Handed - Plain (No Glow)",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/46dd060f419b101f.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.D-Pad.Dynamic.Island.Left-Handed.-.Part.2.zip",
+  "variantLabel": "Plain (No Glow)"
+}

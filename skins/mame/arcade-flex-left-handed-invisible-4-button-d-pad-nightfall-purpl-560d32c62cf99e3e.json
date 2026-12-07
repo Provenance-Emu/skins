@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1092229,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "21045bc5227daa2d",
+  "groupOrder": 5071,
+  "id": "560d32c62cf99e3e",
+  "name": "Arcade Flex Left-Handed Invisible 4-Button D-Pad - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "systems": [
+    "mame"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/560d32c62cf99e3e.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/Starter-Packs/LH_FLEX_Starter_Pack_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

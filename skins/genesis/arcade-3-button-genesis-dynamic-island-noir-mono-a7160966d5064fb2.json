@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1387041,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "3a9594528fe25fdb",
+  "groupOrder": 2166,
+  "id": "a7160966d5064fb2",
+  "name": "Arcade 3-Button Genesis Dynamic Island - Noir Mono",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/a7160966d5064fb2.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.Dynamic.Island.-.Part.1.zip",
+  "variantLabel": "Noir Mono"
+}

@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1261490,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "ac4f09e5794f04ef",
+  "groupOrder": 1097,
+  "id": "4399400e3c392d9a",
+  "name": "Arcade 6-Button Genesis D-Pad Pro Left-Handed Pad Order - Plain Noir",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/4399400e3c392d9a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/6-Button_Genesis.D-Pad.Notch.Left-Handed.Pad_Order.-.Part.2.zip",
+  "variantLabel": "Plain Noir"
+}

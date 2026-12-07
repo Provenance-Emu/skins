@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 576425,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "3eb2129aee75d761",
+  "groupOrder": 456,
+  "id": "0eb9cf088b36b69c",
+  "name": "Arcade Flex iPad 3-Button Genesis - Rose Gold",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/0eb9cf088b36b69c.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Not-Combined/3-Button.Genesis.Flex.iPad.Only.Zip.-.Part.1.zip",
+  "variantLabel": "Rose Gold"
+}

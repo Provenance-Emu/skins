@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1731596,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "3db9457b84aa8f6b",
+  "groupOrder": 1698,
+  "id": "7c23c1d2ab96fb8e",
+  "name": "Arcade 6-Button Genesis D-Pad Pro Left-Handed - Rainbow Bright",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/7c23c1d2ab96fb8e.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/6-Button_Genesis.D-Pad.Notch.Left-Handed.-.Part.1.zip",
+  "variantLabel": "Rainbow Bright"
+}

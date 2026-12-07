@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1602073,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "36c1235ab41b4a68",
+  "groupOrder": 2242,
+  "id": "58b653375fae1bc9",
+  "name": "Arcade 3-Button Genesis Full Screen - Whiskey",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/58b653375fae1bc9.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.Notch.Full.Screen.-.Part.2.zip",
+  "variantLabel": "Whiskey"
+}

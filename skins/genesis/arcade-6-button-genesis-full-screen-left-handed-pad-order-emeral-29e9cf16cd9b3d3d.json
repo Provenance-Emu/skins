@@ -1,0 +1,30 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1804360,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "455d15483bd9718d",
+  "groupOrder": 1150,
+  "id": "29e9cf16cd9b3d3d",
+  "name": "Arcade 6-Button Genesis Full Screen Left-Handed Pad Order - Emerald",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "genesis"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/29e9cf16cd9b3d3d.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Pad-Order/6-Button_Genesis.Notch.Full.Screen.Left-Handed.Pad_Order.-.Part.1.zip",
+  "variantLabel": "Emerald"
+}
