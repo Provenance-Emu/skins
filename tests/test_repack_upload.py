@@ -113,6 +113,19 @@ def test_asset_with_a_different_digest_is_replaced(monkeypatch, paths):
     assert complete(gh, files)
 
 
+def test_failed_lookup_counts_as_an_attempt(monkeypatch, paths):
+    gh = FakeGH([True, False])
+    monkeypatch.setattr(repack_skins.subprocess, "run", gh)
+
+    def rate_limited(batch, tag):
+        raise subprocess.CalledProcessError(1, ["gh", "release", "view"])
+    monkeypatch.setattr(repack_skins, "still_to_upload", rate_limited)
+    files = paths(2)
+    repack_skins.upload(files, "mirror-artist-1", sleep=lambda _: None)
+    assert gh.uploads == [["000.manicskin", "001.manicskin"]] * 2
+    assert complete(gh, files)
+
+
 def test_batches_are_paced(monkeypatch, paths):
     gh = FakeGH([])
     monkeypatch.setattr(repack_skins.subprocess, "run", gh)

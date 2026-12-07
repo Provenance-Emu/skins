@@ -214,6 +214,25 @@ def test_creator_import_resumes_and_rolls_over_full_shards(monkeypatch, tmp_path
         "mirror-artist-1", "mirror-artist-1", "mirror-artist-2"]
 
 
+def test_unfinished_shard_asset_is_deleted_and_uploaded_again(monkeypatch, tmp_path):
+    import hashlib
+
+    staged = tmp_path / "skin"
+    staged.write_bytes(b"contents")
+    digest = "sha256:" + hashlib.sha256(staged.read_bytes()).hexdigest()
+    assets = [{"name": "done.manicskin", "id": 1, "state": "uploaded", "digest": digest},
+              {"name": "stub.manicskin", "id": 2, "state": "starter", "digest": None}]
+    monkeypatch.setattr(importer, "gh_api", lambda *args: [{"tag_name": "mirror-artist-1", "assets": assets}])
+    deleted, uploads = [], []
+    monkeypatch.setattr(importer, "delete_release_asset", deleted.append)
+    monkeypatch.setattr(importer, "upload", lambda files, tag: uploads.append((len(files), tag)))
+    plans = [{"asset": name, "skin": {"staged": staged}, "entry": {}}
+             for name in ("done.manicskin", "stub.manicskin")]
+    importer.upload_creator_packs(plans, "Artist", "")
+    assert deleted == [2]
+    assert uploads == [(1, "mirror-artist-1")]
+
+
 def test_canonical_crawl_groups_new_colours_with_existing_release_family(tmp_path, monkeypatch):
     repo = SOURCE["repo"]
     old = skin("Pad - Red", "red")

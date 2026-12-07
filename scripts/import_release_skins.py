@@ -21,7 +21,7 @@ from content_policy import apply_mature_tag
 import polite_http
 from link_health import MAX_FULL_DOWNLOAD, classify_archive, load_skins, parse_info_json
 from process_submission import gh_api
-from repack_skins import MIRROR_BASE, upload
+from repack_skins import MIRROR_BASE, delete_release_asset, upload
 from thumbnail_shards import REPO, list_release_assets
 from skin_schema import derive_variant_label, fit_variant_label, make_id, normalize_entry, slugify, system_from_gti, validate_entry
 from variants_sidecar import flush_imports, note_import
@@ -249,6 +249,13 @@ def upload_creator_packs(plans, author, token):
             if not re.fullmatch(re.escape(prefix) + r"[1-9][0-9]*", tag):
                 continue
             assets = list_release_assets(release, lambda url: gh_api(url.removeprefix("https://api.github.com/"), token))
+            # An interrupted upload can leave an unfinished asset (an empty `starter`
+            # one after a 502). It holds the name but not the file: delete it so the
+            # file is uploaded again rather than mistaken for a conflicting copy.
+            unfinished = [asset for asset in assets if asset.get("state", "uploaded") != "uploaded"]
+            for asset in unfinished:
+                delete_release_asset(asset["id"])
+            assets = [asset for asset in assets if asset not in unfinished]
             sizes[tag] = len(assets)
             for asset in assets:
                 remote[asset["name"]] = (tag, asset.get("digest"))
