@@ -28,6 +28,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.parse
 import zipfile
 from pathlib import Path
@@ -189,14 +190,47 @@ def plan_entries(parent: dict, skins: list[dict], skins_dir: str = "skins") -> l
     return out
 
 
-def upload(asset_paths: list[str], tag: str = MIRROR_TAG):
+UPLOAD_BATCH = 20
+# GitHub's secondary rate limit rejects bursts of content-creating requests. Pause
+# between batches, and on a failure wait before retrying, longer each time.
+UPLOAD_PAUSE = 5
+UPLOAD_BACKOFF = (60, 120, 300, 600, 900)
+
+
+def release_asset_names(tag: str) -> set[str]:
+    release_id = subprocess.run(["gh", "release", "view", tag, "--json", "databaseId", "-q", ".databaseId"],
+                                capture_output=True, text=True, check=True).stdout.strip()
+    names = subprocess.run(["gh", "api", "--paginate",
+                            f"repos/{{owner}}/{{repo}}/releases/{release_id}/assets?per_page=100",
+                            "-q", ".[].name"],
+                           capture_output=True, text=True, check=True).stdout
+    return set(names.split())
+
+
+def upload(asset_paths: list[str], tag: str = MIRROR_TAG, sleep=time.sleep):
     if subprocess.run(["gh", "release", "view", tag], capture_output=True).returncode != 0:
         subprocess.run(["gh", "release", "create", tag, "--title", "Skin mirror",
                         "--notes", RELEASE_NOTES],
                        check=True)
-    for i in range(0, len(asset_paths), 20):
-        options = ["--clobber"] if tag == MIRROR_TAG else []
-        subprocess.run(["gh", "release", "upload", tag, *asset_paths[i:i + 20], *options], check=True)
+    options = ["--clobber"] if tag == MIRROR_TAG else []
+    for i in range(0, len(asset_paths), UPLOAD_BATCH):
+        if i:
+            sleep(UPLOAD_PAUSE)
+        batch = asset_paths[i:i + UPLOAD_BATCH]
+        for delay in (*UPLOAD_BACKOFF, None):
+            if subprocess.run(["gh", "release", "upload", tag, *batch, *options]).returncode == 0:
+                break
+            if delay is None:
+                raise RuntimeError(f"Upload to {tag} kept failing; rerun to resume from the uploaded assets")
+            print(f"Upload to {tag} failed; retrying in {delay}s", file=sys.stderr)
+            sleep(delay)
+            # Part of a failed batch may have landed, and a creator shard refuses a
+            # second copy of a name. Send only what the release still lacks.
+            if not options:
+                present = release_asset_names(tag)
+                batch = [path for path in batch if Path(path).name not in present]
+                if not batch:
+                    break
 
 
 def main():
