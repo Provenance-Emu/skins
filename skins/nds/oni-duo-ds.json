@@ -15,10 +15,11 @@
   "groupId": null,
   "groupOrder": null,
   "name": "ONI Duo DS",
-  "downloadURL": "https://deltastyles.com/files/skins/836/Oni%20Duo%20DS.zip",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/3ebb61b5dbd51424.manicskin",
   "systems": [
     "nds"
   ],
   "source": "deltastyles.com",
-  "id": "3ebb61b5dbd51424"
+  "id": "3ebb61b5dbd51424",
+  "originalURL": "https://deltastyles.com/files/skins/836/Oni%20Duo%20DS.zip"
 }
