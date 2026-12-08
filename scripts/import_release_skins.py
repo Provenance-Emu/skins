@@ -236,6 +236,11 @@ def release_assets(repo, tags, token):
     return assets
 
 
+# Each release in a page embeds its assets, and the thumbnail shards hold ~950
+# each: 100 releases came to 27 MB, too much to read reliably in one response (#131).
+RELEASES_PER_PAGE = 10
+
+
 def upload_creator_packs(plans, author, token):
     """Reuse the creator's mirror shards, including uploads from an interrupted run."""
     prefix = f"mirror-{author_slug(author)}-"
@@ -243,7 +248,7 @@ def upload_creator_packs(plans, author, token):
     sizes, remote, batches = {}, {}, {}
     page = 1
     while True:
-        releases = gh_api(f"{releases_path}?per_page=100&page={page}", token)
+        releases = gh_api(f"{releases_path}?per_page={RELEASES_PER_PAGE}&page={page}", token)
         for release in releases:
             tag = release["tag_name"]
             if not re.fullmatch(re.escape(prefix) + r"[1-9][0-9]*", tag):
@@ -259,7 +264,7 @@ def upload_creator_packs(plans, author, token):
             sizes[tag] = len(assets)
             for asset in assets:
                 remote[asset["name"]] = (tag, asset.get("digest"))
-        if len(releases) < 100:
+        if len(releases) < RELEASES_PER_PAGE:
             break
         page += 1
 

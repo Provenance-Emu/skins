@@ -133,3 +133,111 @@ def test_collection_submission_requests_review_before_fetching(monkeypatch, tmp_
     monkeypatch.setattr(process_submission, "process_github_release", unexpected_import)
     process_submission.main()
     assert "collection_review=true" in output.read_text()
+
+
+# --- gh_api retries (issue #131) ---------------------------------------------
+
+class _Body:
+    def __init__(self, payload=b"", error=None):
+        self.payload, self.error = payload, error
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        return False
+
+    def read(self):
+        if self.error:
+            raise self.error
+        return self.payload
+
+
+def _opener(*responses):
+    calls = []
+
+    def urlopen(req, timeout=None):
+        calls.append(req.full_url)
+        result = responses[len(calls) - 1]
+        if isinstance(result, Exception):
+            raise result
+        return result
+    return urlopen, calls
+
+
+def test_gh_api_retries_a_body_cut_off_mid_read(monkeypatch):
+    import http.client
+    import process_submission as ps
+    urlopen, calls = _opener(
+        _Body(error=http.client.IncompleteRead(b"x" * 10, 100)),
+        _Body(b'[{"tag_name": "v1"}]'),
+    )
+    monkeypatch.setattr(ps.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(ps.time, "sleep", lambda s: None)
+    assert ps.gh_api("repos/o/r/releases") == [{"tag_name": "v1"}]
+    assert len(calls) == 2
+
+
+def test_gh_api_retries_server_errors_and_connection_drops(monkeypatch):
+    import urllib.error
+    import process_submission as ps
+    urlopen, calls = _opener(
+        urllib.error.HTTPError("u", 502, "Bad Gateway", {}, None),
+        ConnectionResetError(),
+        _Body(b"{}"),
+    )
+    monkeypatch.setattr(ps.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(ps.time, "sleep", lambda s: None)
+    assert ps.gh_api("repos/o/r") == {}
+    assert len(calls) == 3
+
+
+def test_gh_api_does_not_retry_client_errors(monkeypatch):
+    import urllib.error
+    import pytest
+    import process_submission as ps
+    urlopen, calls = _opener(urllib.error.HTTPError("u", 404, "Not Found", {}, None))
+    monkeypatch.setattr(ps.urllib.request, "urlopen", urlopen)
+    with pytest.raises(urllib.error.HTTPError):
+        ps.gh_api("repos/o/missing")
+    assert len(calls) == 1
+
+
+def test_gh_api_gives_up_after_its_retries(monkeypatch):
+    import http.client
+    import pytest
+    import process_submission as ps
+    cut = http.client.IncompleteRead(b"", 5)
+    urlopen, calls = _opener(*[_Body(error=cut)] * ps.GH_API_ATTEMPTS)
+    monkeypatch.setattr(ps.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(ps.time, "sleep", lambda s: None)
+    with pytest.raises(http.client.IncompleteRead):
+        ps.gh_api("repos/o/r/releases")
+    assert len(calls) == ps.GH_API_ATTEMPTS
+
+
+def test_gh_api_waits_out_a_named_cooldown_on_5xx(monkeypatch):
+    import urllib.error
+    import process_submission as ps
+    urlopen, calls = _opener(
+        urllib.error.HTTPError("u", 503, "Unavailable", {"Retry-After": "60"}, None),
+        _Body(b"[]"),
+    )
+    waits = []
+    monkeypatch.setattr(ps.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(ps.time, "sleep", waits.append)
+    assert ps.gh_api("repos/o/r/releases") == []
+    assert waits == [60.0]
+
+
+def test_gh_api_fails_at_once_on_a_cooldown_too_long_to_wait(monkeypatch):
+    import urllib.error
+    import pytest
+    import process_submission as ps
+    urlopen, calls = _opener(
+        urllib.error.HTTPError("u", 503, "Unavailable", {"Retry-After": str(ps.GH_API_MAX_WAIT + 1)}, None))
+    monkeypatch.setattr(ps.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(ps.time, "sleep", lambda s: pytest.fail("slept"))
+    with pytest.raises(urllib.error.HTTPError):
+        ps.gh_api("repos/o/r/releases")
+    assert len(calls) == 1
