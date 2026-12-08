@@ -21,25 +21,5 @@
     "b2a88a7a5703fb52",
     "db8edc03b4457ef8",
     "f3c9f60e59b7fa03"
-  ],
-  "stats": {
-    "releases": 1,
-    "lines": 0,
-    "files": 1,
-    "variantsCompleted": 3,
-    "systems": 1,
-    "dualScreen": 0,
-    "firstAddedAt": "2026-12-03",
-    "lastAddedAt": "2026-12-03",
-    "reachTier": 0
-  },
-  "badges": [
-    {
-      "id": "creator.first-release",
-      "title": "First release",
-      "description": "Published a skin on EmuSkins.",
-      "symbol": "sparkles",
-      "earnedAt": "2026-12-03"
-    }
   ]
 }

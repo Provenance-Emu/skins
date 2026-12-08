@@ -2,8 +2,12 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.md",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/04090425b7df54ea.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/04090425b7df54ea-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/04090425b7df54ea-preview-e5d59f24fef3.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/04090425b7df54ea-preview-a4f43c65469e.png"
+  ],
   "tags": [],
   "deviceSupport": [
     "ipad",

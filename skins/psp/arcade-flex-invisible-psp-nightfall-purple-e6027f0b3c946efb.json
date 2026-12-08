@@ -2,8 +2,14 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.psp",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e6027f0b3c946efb.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e6027f0b3c946efb-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e6027f0b3c946efb-preview-2a181e08db84.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e6027f0b3c946efb-preview-15527da62264.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e6027f0b3c946efb-preview-7ae32bde4c5a.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e6027f0b3c946efb-preview-312540089941.png"
+  ],
   "tags": [],
   "deviceSupport": [
     "ipad",
