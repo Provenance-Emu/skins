@@ -214,3 +214,30 @@ def test_gh_api_gives_up_after_its_retries(monkeypatch):
     with pytest.raises(http.client.IncompleteRead):
         ps.gh_api("repos/o/r/releases")
     assert len(calls) == ps.GH_API_ATTEMPTS
+
+
+def test_gh_api_waits_out_a_named_cooldown_on_5xx(monkeypatch):
+    import urllib.error
+    import process_submission as ps
+    urlopen, calls = _opener(
+        urllib.error.HTTPError("u", 503, "Unavailable", {"Retry-After": "60"}, None),
+        _Body(b"[]"),
+    )
+    waits = []
+    monkeypatch.setattr(ps.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(ps.time, "sleep", waits.append)
+    assert ps.gh_api("repos/o/r/releases") == []
+    assert waits == [60.0]
+
+
+def test_gh_api_fails_at_once_on_a_cooldown_too_long_to_wait(monkeypatch):
+    import urllib.error
+    import pytest
+    import process_submission as ps
+    urlopen, calls = _opener(
+        urllib.error.HTTPError("u", 503, "Unavailable", {"Retry-After": str(ps.GH_API_MAX_WAIT + 1)}, None))
+    monkeypatch.setattr(ps.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(ps.time, "sleep", lambda s: pytest.fail("slept"))
+    with pytest.raises(urllib.error.HTTPError):
+        ps.gh_api("repos/o/r/releases")
+    assert len(calls) == 1
