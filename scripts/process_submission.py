@@ -15,10 +15,13 @@ Usage:
 """
 
 import argparse
+import http.client
 import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 import urllib.parse
 from datetime import datetime, timezone
@@ -36,6 +39,10 @@ from skin_schema import (
 )
 
 
+GH_API_ATTEMPTS = 4
+GH_API_BACKOFF = 5  # seconds, times the attempt number
+
+
 def gh_api(path: str, token: str = "") -> dict | list:
     url = f"https://api.github.com/{path.lstrip('/')}"
     headers = {
@@ -46,8 +53,19 @@ def gh_api(path: str, token: str = "") -> dict | list:
     if token:
         headers["Authorization"] = f"Bearer {token}"
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=15) as r:
-        return json.loads(r.read())
+    for attempt in range(1, GH_API_ATTEMPTS + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as error:
+            if error.code < 500 or attempt == GH_API_ATTEMPTS:
+                raise
+        except (http.client.IncompleteRead, ConnectionError, TimeoutError, urllib.error.URLError):
+            # A large response (a page of releases embeds their assets) can be cut
+            # off mid-read; that is the network, not the request (#131).
+            if attempt == GH_API_ATTEMPTS:
+                raise
+        time.sleep(GH_API_BACKOFF * attempt)
 
 
 def detect_url_type(url: str) -> str:

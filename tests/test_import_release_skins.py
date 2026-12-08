@@ -252,3 +252,22 @@ def test_canonical_crawl_groups_new_colours_with_existing_release_family(tmp_pat
     assert entry["groupId"] == importer.make_id(repo, "release-group:pad")
     assert entry["groupOrder"] == 8
     assert entry["variantLabel"] == "Blue"
+
+
+def test_creator_shards_are_listed_in_small_release_pages(monkeypatch, tmp_path):
+    # A page of 100 releases embeds every thumbnail shard's assets (27 MB in
+    # December 2026), and one such read cut off mid-body failed the crawl (#131).
+    staged = tmp_path / "skin"
+    staged.write_bytes(b"contents")
+    paths = []
+
+    def gh_api(path, token=""):
+        paths.append(path)
+        page = int(path.rsplit("page=", 1)[1])
+        size = importer.RELEASES_PER_PAGE if page == 1 else 0
+        return [{"tag_name": f"other-{page}-{i}", "assets": []} for i in range(size)]
+    monkeypatch.setattr(importer, "gh_api", gh_api)
+    monkeypatch.setattr(importer, "upload", lambda files, tag: None)
+    importer.upload_creator_packs([{"asset": "a.manicskin", "skin": {"staged": staged}, "entry": {}}], "Artist", "")
+    assert importer.RELEASES_PER_PAGE <= 20
+    assert len(paths) == 2 and all(f"per_page={importer.RELEASES_PER_PAGE}&" in p for p in paths)
