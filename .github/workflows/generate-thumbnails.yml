@@ -42,6 +42,8 @@ on:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
     permissions:
       contents: write
       issues: write
@@ -125,6 +127,7 @@ jobs:
         run: python3 scripts/generate_rss.py
 
       - name: Commit thumbnails and updated JSONs
+        id: commit
         if: steps.generate.outputs.updated != '0'
         run: |
           git config user.name  "github-actions[bot]"
@@ -163,7 +166,7 @@ jobs:
           # a push can still lose the race. On rejection, replay only this run's
           # thumbnails/skins onto the new main and regenerate the catalog there.
           for attempt in 1 2 3 4 5; do
-            if git push origin main; then exit 0; fi
+            if git push origin main; then echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
             echo "Push rejected (attempt $attempt); replaying onto the new main"
             sleep $((attempt * 5))
             git diff --binary HEAD~1 HEAD -- thumbnails/ skins/ > "$RUNNER_TEMP/thumbs.patch"
@@ -206,3 +209,27 @@ jobs:
           Please investigate the failed step in the run logs. Later failures are added to this issue as comments while it stays open." \
             --assignee JoeMatt \
             --label "bug,workflow-failure"
+
+  # The thumbnail commit carries [skip ci], and the site is deployed only by
+  # build-catalog.yml, so without this the new thumbnails never reach the site
+  # until some unrelated push rebuilds it. A job of its own, so `actions: write`
+  # stays out of the job whose token reaches skin hosts, and so a failed
+  # dispatch can be retried with "Re-run failed jobs" without generating again.
+  deploy-site:
+    needs: generate
+    if: needs.generate.outputs.pushed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Deploy the site with the new thumbnails
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for attempt in 1 2 3; do
+            gh workflow run build-catalog.yml --ref main && exit 0
+            sleep $((attempt * 10))
+          done
+          echo "::error::Could not dispatch build-catalog.yml; re-run this job, or run Build Catalog on main"
+          exit 1
