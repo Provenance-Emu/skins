@@ -42,10 +42,12 @@ on:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
     permissions:
       contents: write
       issues: write
-      actions: write  # download-artifact from another run; dispatch the site build
+      actions: read   # download-artifact from another run
     env:
       SKIN_CACHE_DIR: .skin-cache
       # Without link-health's downloads this job doesn't go to deltastyles.com at all:
@@ -182,23 +184,6 @@ jobs:
           echo "::error::Push still rejected after 5 attempts"
           exit 1
 
-      # The commit above carries [skip ci], and the site is deployed only by
-      # build-catalog.yml, so without this the new thumbnails never reach the
-      # site until some unrelated push rebuilds it.
-      - name: Deploy the site with the new thumbnails
-        if: steps.commit.outputs.pushed == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        # A failure here fails the run (and the failure issue); a rerun would find
-        # nothing to push and skip this, so recover by running build-catalog.yml.
-        run: |
-          for attempt in 1 2 3; do
-            gh workflow run build-catalog.yml --ref main && exit 0
-            sleep $((attempt * 10))
-          done
-          echo "::error::Could not dispatch build-catalog.yml; run it on main by hand to deploy these thumbnails"
-          exit 1
-
       - name: Create or update failure issue
         if: failure()
         env:
@@ -224,3 +209,27 @@ jobs:
           Please investigate the failed step in the run logs. Later failures are added to this issue as comments while it stays open." \
             --assignee JoeMatt \
             --label "bug,workflow-failure"
+
+  # The thumbnail commit carries [skip ci], and the site is deployed only by
+  # build-catalog.yml, so without this the new thumbnails never reach the site
+  # until some unrelated push rebuilds it. A job of its own, so `actions: write`
+  # stays out of the job whose token reaches skin hosts, and so a failed
+  # dispatch can be retried with "Re-run failed jobs" without generating again.
+  deploy-site:
+    needs: generate
+    if: needs.generate.outputs.pushed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Deploy the site with the new thumbnails
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for attempt in 1 2 3; do
+            gh workflow run build-catalog.yml --ref main && exit 0
+            sleep $((attempt * 10))
+          done
+          echo "::error::Could not dispatch build-catalog.yml; re-run this job, or run Build Catalog on main"
+          exit 1
