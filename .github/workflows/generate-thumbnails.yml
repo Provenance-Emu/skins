@@ -189,7 +189,15 @@ jobs:
         if: steps.commit.outputs.pushed == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run build-catalog.yml --ref main
+        # A failure here fails the run (and the failure issue); a rerun would find
+        # nothing to push and skip this, so recover by running build-catalog.yml.
+        run: |
+          for attempt in 1 2 3; do
+            gh workflow run build-catalog.yml --ref main && exit 0
+            sleep $((attempt * 10))
+          done
+          echo "::error::Could not dispatch build-catalog.yml; run it on main by hand to deploy these thumbnails"
+          exit 1
 
       - name: Create or update failure issue
         if: failure()
