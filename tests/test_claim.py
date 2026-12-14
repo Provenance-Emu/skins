@@ -452,6 +452,73 @@ class TestManualVerification:
             claim(tree, ctx(), api)
 
 
+class TestDeltaStylesVerification:
+    """A DeltaStyles uploader proves the name by linking the issue from their profile bio."""
+
+    SKIN = '<a href="/user/7-Commenter">Commenter</a> <a href="/user/42-Dana">Dana</a>'
+
+    def tree_with_groups(self, tree):
+        for path in (tree / "skins").rglob("*.json"):
+            e = json.loads(path.read_text())
+            if e["author"] == "Dana":
+                e["groupId"] = "deltastyles:205"
+                path.write_text(json.dumps(e))
+        return tree
+
+    def fetch(self, profile_html, calls=None):
+        pages = {"https://deltastyles.com/skins/205": self.SKIN, "https://deltastyles.com/user/42-Dana": profile_html}
+
+        def fetch(url):
+            if calls is not None:
+                calls.append(url)
+            if isinstance(profile_html, Exception) and "/user/" in url:
+                raise profile_html
+            return pages[url]
+        return fetch
+
+    def run(self, tree, fetch, **kw):
+        return pc.run_claim(ctx(form_body(names="Dana"), author="dana", number=135, **kw), FakeAPI(),
+                            run=FakeRun(), skins_dir=str(tree / "skins"), creators_dir=str(tree / "creators"),
+                            maintainers=MAINTAINERS, today="2026-11-10", prepare_image=fake_prepare, fetch=fetch)
+
+    def test_profile_linking_the_issue_completes(self, tree):
+        tree = self.tree_with_groups(tree)
+        calls = []
+        out = self.run(tree, self.fetch(f'<p>Bio: see https://github.com/{REPO}/issues/135 thanks</p>', calls),
+                       event="issue_comment", comment_body="/verify", comment_author="dana")
+        assert out["outcome"] == "claimed" and out["method"] == "host"
+        assert written(tree, "dana")["claim"]["method"] == "host"
+        assert calls == ["https://deltastyles.com/skins/205", "https://deltastyles.com/user/42-Dana"]
+
+    def test_a_different_issue_number_does_not_count(self, tree):
+        tree = self.tree_with_groups(tree)
+        api = FakeAPI()
+        out = pc.run_claim(ctx(form_body(names="Dana"), author="dana", number=13), api, run=FakeRun(),
+                           skins_dir=str(tree / "skins"), creators_dir=str(tree / "creators"), maintainers=MAINTAINERS,
+                           prepare_image=fake_prepare,
+                           fetch=self.fetch(f"https://github.com/{REPO}/issues/135"))
+        assert out["outcome"] == "needs_maintainer"
+        text = api.comments()[0]
+        assert "https://deltastyles.com/user/42-Dana" in text and f"https://github.com/{REPO}/issues/13)" in text
+        assert "/verify" in text and "@dana, you can finish this yourself" in text
+        assert "**Bio**" in text and "**Socials**" in text
+
+    def test_unreachable_host_goes_to_a_maintainer(self, tree):
+        tree = self.tree_with_groups(tree)
+        out = self.run(tree, self.fetch(polite_http.HostBlocked("deltastyles.com", 403)))
+        assert out["outcome"] == "needs_maintainer"
+
+    def test_no_known_skin_page_goes_to_a_maintainer_without_fetching(self, tree):
+        calls = []
+        out = self.run(tree, self.fetch("", calls))
+        assert out["outcome"] == "needs_maintainer" and calls == []
+
+    def test_filled_in_form_gets_no_details_hint(self):
+        form = pc.parse_form(form_body(bio="Hi", links="https://example.com", socials="discord: d",
+                                       avatar="https://example.com/a.png", banner="https://example.com/b.png"))
+        assert pc.details_hint(form) == []
+
+
 class TestPolicyReview:
     def test_url_in_bio_routes_a_verified_claim_to_a_maintainer(self, tree):
         body = form_body(bio="Find me at https://example.com")

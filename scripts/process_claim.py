@@ -26,10 +26,14 @@ What it does:
        file    the author commits `.emuskins-creator` (containing the issue
                number) to the default branch of each repo they don't own by
                login, then comments `/verify`
-       manual  some matched skin comes from a host (deltastyles.com,
-               delta-skins.github.io): the issue is labelled `needs-maintainer`
-               and a maintainer comments `/approve` (optionally
-               `/approve aliases: a, b` to change the alias list)
+       host    every matched skin comes from deltastyles.com, and the bio of
+               each name's DeltaStyles profile links back to this issue (read
+               when the issue opens and on `/verify`, through polite_http)
+       manual  anything else from a host (delta-skins.github.io, or a
+               DeltaStyles profile without the link): the issue is labelled
+               `needs-maintainer` and a maintainer comments `/approve`
+               (optionally `/approve aliases: a, b` to change the alias list).
+               The claimant is told how to finish on their own where `host` can
   3. Checks the profile against the schema (skin_schema.validate_creator) and the
      catalog-wide rules the build enforces. A bio with a URL or a mature keyword
      is not rejected: it goes to a maintainer like a manual claim.
@@ -67,6 +71,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import blocklist
 import creator_directory
 import mirror_creator_images as mirror
+import polite_http
 from creator_policy import LINK_LABEL_MAX, author_slug, review_reasons
 from github_ownership import (
     GitHubAPI as _BaseAPI, Issue, check_account, check_file as _check_file,
@@ -236,6 +241,7 @@ def load_entries(skins_dir: str) -> list[dict]:
         if isinstance(entry, dict) and isinstance(entry.get("author"), str) and entry["author"].strip():
             entries.append({"author": entry["author"], "source": entry.get("source") or "",
                             "id": entry.get("id", ""), "creator": entry.get("creator"),
+                            "groupId": entry.get("groupId") or "",
                             "_source_file": str(path)})
     return entries
 
@@ -299,12 +305,71 @@ def slug_problems(entries, creators, new_creator) -> list[str]:
 @dataclass
 class Check:
     status: str                    # verified | needs_file | manual
-    method: str | None = None      # source | file | manual (None: nothing needed proving)
+    method: str | None = None      # source | file | host | manual (None: nothing needed proving)
     notes: list = field(default_factory=list)
     pending: list = field(default_factory=list)   # Verification objects still waiting for the file
+    profiles: dict = field(default_factory=dict)  # author -> DeltaStyles profile URL still lacking the link
 
 
-def verify_ownership(api, entries: list[dict], author: str, issue_number: int, check_files: bool) -> Check:
+DELTASTYLES = "deltastyles.com"
+DS_BASE = "https://deltastyles.com"
+_DS_GROUP_RE = re.compile(r"^deltastyles:(\d+)$")
+_DS_USER_RE = re.compile(r'href="(?:https?://(?:www\.)?deltastyles\.com)?/user/(\d+)-([^"/?#]+)"', re.I)
+
+
+def fetch_page(url: str) -> str:
+    """A deltastyles.com page through the polite client (spaced, stops on 403/429)."""
+    return polite_http.get_client().get_bytes(url, component="claim").decode("utf-8", errors="replace")
+
+
+def issue_link_re(repo: str, issue_number: int):
+    return re.compile(r"github\.com/" + re.escape(repo) + r"/issues/" + str(issue_number) + r"(?!\d)", re.I)
+
+
+def deltastyles_profile(author: str, entries: list[dict], fetch) -> str | None:
+    """The profile URL of DeltaStyles user `author`, read from one of their skin pages.
+    The catalog's author is the DeltaStyles user name, and names are unique there."""
+    from urllib.parse import unquote
+    ids = sorted({m.group(1) for e in entries if (m := _DS_GROUP_RE.match(e.get("groupId") or ""))}, key=int)
+    for landing in ids[:2]:
+        html = fetch(f"{DS_BASE}/skins/{landing}")
+        for m in _DS_USER_RE.finditer(html):
+            if unquote(m.group(2)).replace("+", " ") == author:
+                return f"{DS_BASE}/user/{m.group(1)}-{m.group(2)}"
+    return None
+
+
+def verify_deltastyles(authors: dict[str, list], repo: str, issue_number: int, fetch) -> tuple[bool, list, dict]:
+    """(all verified, notes, author -> profile URL still lacking the link)."""
+    link = issue_link_re(repo, issue_number)
+    notes, missing, ok = [], {}, True
+    for author in sorted(authors):
+        n = len(authors[author])
+        try:
+            url = deltastyles_profile(author, authors[author], fetch)
+            if url is None:
+                ok = False
+                notes.append(f"{n} skin(s) by {code(author)} come from `{DELTASTYLES}`, and I couldn't find that DeltaStyles profile.")
+                continue
+            if link.search(fetch(url)):
+                notes.append(f"{n} skin(s) by {code(author)} from `{DELTASTYLES}`: verified (the DeltaStyles profile links to this issue).")
+                continue
+        except polite_http.HostBlocked:
+            ok = False
+            notes.append(f"{n} skin(s) by {code(author)} come from `{DELTASTYLES}`, which I couldn't reach just now.")
+            continue
+        except Exception as e:  # network or HTTP error: a maintainer can still check by hand
+            ok = False
+            notes.append(f"{n} skin(s) by {code(author)} come from `{DELTASTYLES}`; reading it failed ({type(e).__name__}).")
+            continue
+        ok = False
+        missing[author] = url
+        notes.append(f"{n} skin(s) by {code(author)} come from `{DELTASTYLES}`; the DeltaStyles profile {url} doesn't link to this issue yet.")
+    return ok, notes, missing
+
+
+def verify_ownership(api, entries: list[dict], author: str, issue_number: int, check_files: bool,
+                     repo: str = mirror.REPO, fetch=fetch_page) -> Check:
     """Design §3 step 2. `entries` are the skins whose names still need proving."""
     if not entries:
         return Check("verified")
@@ -313,9 +378,20 @@ def verify_ownership(api, entries: list[dict], author: str, issue_number: int, c
     for e in entries:
         by_source[e["source"]] = by_source.get(e["source"], 0) + 1
 
-    used_file = False
+    used_file = used_host = False
+    profiles: dict = {}
     for source in sorted(by_source):
         n = by_source[source]
+        if source == DELTASTYLES:
+            authors: dict[str, list] = {}
+            for e in entries:
+                if e["source"] == DELTASTYLES:
+                    authors.setdefault(e["author"], []).append(e)
+            ok, ds_notes, profiles = verify_deltastyles(authors, repo, issue_number, fetch)
+            notes += ds_notes
+            used_host = used_host or ok
+            manual = manual or not ok
+            continue
         m = blocklist.OWNER_REPO_RE.match(source)
         if not m:
             manual = True
@@ -342,10 +418,10 @@ def verify_ownership(api, entries: list[dict], author: str, issue_number: int, c
                          "not verified yet." + "".join(f" {x}" for x in v.notes))
 
     if manual:
-        return Check("manual", "manual", notes)
+        return Check("manual", "manual", notes, profiles=profiles)
     if pending:
         return Check("needs_file", None, notes, pending)
-    return Check("verified", "file" if used_file else "source", notes)
+    return Check("verified", "host" if used_host else "file" if used_file else "source", notes)
 
 
 # ---------------------------------------------------------------------------
@@ -393,6 +469,33 @@ def write_profile(profile: dict, creators_dir: str) -> str:
 RETRY = "Edit the issue to fix this, then comment `/verify` and I'll run again."
 
 
+def missing_details(form: Form) -> list[str]:
+    """Optional form fields left empty, as the form labels them."""
+    return [label for label, value in (("Bio", form.bio), ("Links", form.links), ("Socials", form.socials),
+                                        ("Avatar URL", form.avatar), ("Banner URL", form.banner)) if not value]
+
+
+def details_hint(form: Form) -> list[str]:
+    missing = missing_details(form)
+    if not missing:
+        return []
+    return ["", "Optional, but your page will look bare without it: edit the issue body to add "
+            + ", ".join(f"**{m}**" for m in missing) + ". Socials are `service: handle`, one per line "
+            + "(for example `discord: yourname`, `deltastyles: yourname`)."]
+
+
+def self_verify_lines(ctx, check: Check) -> list[str]:
+    """What the claimant can do instead of waiting for a maintainer."""
+    if not check.profiles:
+        return []
+    issue_url = f"https://github.com/{ctx.repo}/issues/{ctx.issue_number}"
+    return ["", f"@{ctx.issue_author}, you can finish this yourself:",
+            f"1. Add a link to this issue ({issue_url}) to the bio of your DeltaStyles profile"
+            + ("s" if len(check.profiles) > 1 else "") + ": " + ", ".join(check.profiles[a] for a in sorted(check.profiles)) + ".",
+            "2. Comment `/verify` here. I'll read the profile again and publish if the link is there. "
+            + "You can take the link out once your page is up."]
+
+
 def problems_comment(problems: list[str]) -> str:
     return "I couldn't process this claim:\n\n" + bullets(problems) + "\n\n" + RETRY
 
@@ -437,6 +540,8 @@ def review_comment(ctx, form: Form, aliases: list[str], entries: list[dict], che
         + "a message on the DeltaStyles page). Then comment `/approve`, or `/approve aliases: name one, name two` to change which names "
         + "the profile gets. An edit to the issue after this comment needs a new review.",
     ]
+    lines += self_verify_lines(ctx, check)
+    lines += details_hint(form)
     if maintainers:
         lines += ["", "Maintainers: " + " ".join(f"@{m}" for m in sorted(maintainers))]
     lines += ["", f"<!-- emuskins-claim:{digest} -->"]
@@ -544,7 +649,7 @@ def last_reviewed_hash(issue: Issue) -> str | None:
 def run_claim(ctx: Context, api, run=default_run, dry_run: bool = False, *,
               skins_dir: str = "skins", creators_dir: str = "creators",
               maintainers: set[str] | None = None, today: str | None = None,
-              prepare_image=mirror.prepare) -> dict:
+              prepare_image=mirror.prepare, fetch=fetch_page) -> dict:
     """Returns a summary dict; `outcome` says what happened."""
     maintainers = load_maintainers() if maintainers is None else maintainers
     mode, why = should_handle(ctx, maintainers)
@@ -605,7 +710,8 @@ def run_claim(ctx: Context, api, run=default_run, dry_run: bool = False, *,
     # --- ownership ----------------------------------------------------------
     proven = set(own.get("aliases") or []) if updated else set()
     to_prove = [e for e in entries if e["author"] in aliases and e["author"] not in proven]
-    check = verify_ownership(api, to_prove, login, ctx.issue_number, check_files=ctx.event == "issue_comment")
+    check = verify_ownership(api, to_prove, login, ctx.issue_number, check_files=ctx.event == "issue_comment",
+                             repo=ctx.repo, fetch=fetch)
 
     # --- profile ------------------------------------------------------------
     today = today or datetime.now(timezone.utc).strftime("%Y-%m-%d")
