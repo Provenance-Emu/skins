@@ -1155,3 +1155,19 @@ def test_pasted_url_label_respects_schema_limit():
     assert not form.errors
     assert len(form.links[0]["label"]) == pc.LINK_LABEL_MAX
     assert form.links[0]["url"] == url
+
+
+class TestDeltaStylesSocial:
+    def test_handle_is_the_profile_path_segment(self):
+        from skin_schema import social_url
+        assert social_url("deltastyles", "33-R3BEL") == "https://deltastyles.com/user/33-R3BEL"
+        assert social_url("deltastyles", "R3BEL") is None  # /user/R3BEL is a 404
+
+    @pytest.mark.parametrize("value", ["33-R3BEL", "https://deltastyles.com/user/33-R3BEL", "deltastyles.com/user/33-R3BEL/"])
+    def test_form_takes_a_handle_or_the_profile_address(self, value):
+        assert pc.parse_form(form_body(socials=f"deltastyles: {value}")).socials == {"deltastyles": "33-R3BEL"}
+
+    def test_profile_chip_shows_the_name(self):
+        import creator_profile_html as cph
+        html = cph.socials_html({"deltastyles": "33-R3BEL"})
+        assert 'href="https://deltastyles.com/user/33-R3BEL"' in html and "<span>R3BEL</span>" in html

@@ -214,6 +214,9 @@ def parse_form(body: str) -> Form:
         key, handle = key.strip().lower(), handle.strip()
         if handle.startswith("@"):
             handle = handle[1:]
+        if key == "deltastyles":  # the profile address pasted whole: keep its last segment
+            m = re.match(r"^(?:https?://)?(?:www\.)?deltastyles\.com/user/([^/?#\s]+)/?$", handle, re.I)
+            handle = m.group(1) if m else handle
         if not sep or not key or not handle:
             form.errors.append(f"Social line {code(line)} isn't `key: handle`.")
         elif key in form.socials:

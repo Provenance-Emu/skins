@@ -105,7 +105,8 @@ def social_items(socials) -> list[tuple[str, str, str, "str | None"]]:
 def socials_html(socials) -> str:
     chips = []
     for key, label, handle, url in social_items(socials):
-        inner = f'<strong>{escape(label)}</strong><span>{escape(handle)}</span>'
+        shown = handle.split("-", 1)[1] if key == "deltastyles" and "-" in handle else handle  # "33-R3BEL" -> "R3BEL"
+        inner = f'<strong>{escape(label)}</strong><span>{escape(shown)}</span>'
         if url:
             chips.append(
                 f'<a class="social-chip" href="{escape(url)}" target="_blank" rel="{LINK_REL}" '

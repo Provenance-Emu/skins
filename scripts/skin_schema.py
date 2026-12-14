@@ -638,9 +638,9 @@ SOCIAL_HANDLES = {
     "kofi": (r"[A-Za-z0-9_]{1,40}", "https://ko-fi.com/{handle}"),
     "patreon": (r"[A-Za-z0-9_-]{1,40}", "https://www.patreon.com/{handle}"),
     "buymeacoffee": (r"[A-Za-z0-9_-]{1,40}", "https://buymeacoffee.com/{handle}"),
-    # The crawler only ever sees `/user/<name>` links on deltastyles.com; the
-    # profile URL shape itself is unverified (design, "What exists today").
-    "deltastyles": (r"[A-Za-z0-9_.-]{1,40}", "https://deltastyles.com/user/{handle}"),
+    # A DeltaStyles profile is /user/<numeric id>-<name> (/user/<name> alone is a 404),
+    # so the handle is that last path segment: "33-R3BEL".
+    "deltastyles": (r"[0-9]{1,9}-[A-Za-z0-9_.-]{1,40}", "https://deltastyles.com/user/{handle}"),
     "reddit": (r"[A-Za-z0-9_-]{3,20}", "https://www.reddit.com/user/{handle}"),
 }
 SOCIAL_KEYS = tuple(SOCIAL_HANDLES)
