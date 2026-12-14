@@ -36,6 +36,7 @@ Environment (read once by `get_client()`):
 import atexit
 import email.utils
 import hashlib
+import http.client
 import json
 import os
 import shutil
@@ -312,6 +313,15 @@ class PoliteClient:
                     tmp.unlink(missing_ok=True)
                     raise ValueError(f"response larger than {max_bytes} bytes")
                 f.write(chunk)
+        # A connection cut on a chunk boundary reads as a clean end of stream:
+        # never cache a short body as the whole file.
+        try:
+            expected = int((resp.headers or {}).get("Content-Length", ""))
+        except (TypeError, ValueError):
+            expected = None
+        if expected is not None and total < expected:
+            tmp.unlink(missing_ok=True)
+            raise http.client.IncompleteRead(b"", expected - total)
         os.replace(tmp, dest)
         return b""
 

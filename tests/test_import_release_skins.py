@@ -309,3 +309,32 @@ def test_read_gives_up_after_its_attempts():
     with pytest.raises(importer.urllib.error.HTTPError):
         importer.read_with_retry(fetch, "url", attempts=3, sleep=lambda _: None)
     assert len(calls) == 3
+
+
+def _http_error_after(code, seconds):
+    import email.message
+    import urllib.error
+    headers = email.message.Message()
+    headers["Retry-After"] = str(seconds)
+    return urllib.error.HTTPError("url", code, "error", headers, None)
+
+
+def test_read_waits_out_a_named_cooldown():
+    failures = [_http_error_after(503, 90)]
+    waits = []
+    def fetch():
+        if failures:
+            raise failures.pop(0)
+        return b"ok"
+    assert importer.read_with_retry(fetch, "url", sleep=waits.append) == b"ok"
+    assert waits == [90]
+
+
+def test_read_fails_at_once_on_a_cooldown_past_the_budget():
+    calls = []
+    def fetch():
+        calls.append(1)
+        raise _http_error_after(503, int(importer.READ_MAX_WAIT) + 1)
+    with pytest.raises(importer.urllib.error.HTTPError):
+        importer.read_with_retry(fetch, "url", sleep=lambda _: None)
+    assert len(calls) == 1

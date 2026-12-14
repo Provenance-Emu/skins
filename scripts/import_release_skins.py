@@ -37,6 +37,7 @@ SKIN_EXTENSIONS = (".deltaskin", ".manicskin")
 # 4xx or a blocked polite host still stops the import at once.
 READ_ATTEMPTS = 4
 READ_BACKOFF = 10.0
+READ_MAX_WAIT = 300.0
 
 
 def unpack_skins(data):
@@ -222,10 +223,16 @@ def plan_import(source, existing, assets, read, baseline_dir=None, stage_dir=Non
 
 def read_with_retry(fetch, url, attempts=READ_ATTEMPTS, backoff=READ_BACKOFF, sleep=time.sleep):
     for attempt in range(1, attempts + 1):
+        asked = None
         try:
             return fetch()
         except urllib.error.HTTPError as error:
             if error.code < 500 or attempt == attempts:
+                raise
+            # Wait out a cooldown the server names; one longer than the budget fails now.
+            asked = polite_http._retry_after_seconds(
+                error.headers.get("Retry-After") if error.headers else None)
+            if asked is not None and asked > READ_MAX_WAIT:
                 raise
             reason = f"HTTP {error.code}"
         except polite_http.HostBlocked:
@@ -234,7 +241,7 @@ def read_with_retry(fetch, url, attempts=READ_ATTEMPTS, backoff=READ_BACKOFF, sl
             if attempt == attempts:
                 raise
             reason = type(error).__name__
-        wait = backoff * 2 ** (attempt - 1)
+        wait = max(backoff * 2 ** (attempt - 1), asked or 0)
         print(f"  {url}: {reason}, retrying in {wait:.0f}s ({attempt}/{attempts - 1})")
         sleep(wait)
 

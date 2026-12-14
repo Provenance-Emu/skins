@@ -596,3 +596,17 @@ class TestRotationAndCacheOnly:
         monkeypatch.setenv("POLITE_CACHE_ONLY", "0")
         assert not ph.get_client().cache_only
         monkeypatch.setattr(ph, "_client", None)
+
+
+def test_short_streamed_body_is_not_cached(tmp_path):
+    import http.client
+    url = "https://github.com/a/b/releases/download/t/x.zip"
+    client, opener, _ = make_client(tmp_path, {url: [
+        lambda u: Resp(u, 200, SKIN[:10], Content_Length=str(len(SKIN))),
+        ok(SKIN, Content_Length=str(len(SKIN))),
+    ]})
+    with pytest.raises(http.client.IncompleteRead):
+        client.get_bytes(url)
+    assert not list((tmp_path / "cache").glob("*/*.part"))
+    assert client.get_bytes(url) == SKIN
+    assert len(opener.calls) == 2
