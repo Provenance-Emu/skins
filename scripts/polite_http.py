@@ -135,7 +135,7 @@ def _retry_after_seconds(value) -> float | None:
     if not value:
         return None
     value = str(value).strip()
-    if value.isdigit():
+    if value.isascii() and value.isdigit():
         return float(value)
     try:
         when = email.utils.parsedate_to_datetime(value)
@@ -315,10 +315,11 @@ class PoliteClient:
                 f.write(chunk)
         # A connection cut on a chunk boundary reads as a clean end of stream:
         # never cache a short body as the whole file.
-        try:
-            expected = int((resp.headers or {}).get("Content-Length", ""))
-        except (TypeError, ValueError):
-            expected = None
+        # A proxy can fold repeated headers into "100, 100": agreeing values still count.
+        lengths = {part.strip() for part in
+                   str((resp.headers or {}).get("Content-Length") or "").split(",") if part.strip()}
+        value = lengths.pop() if len(lengths) == 1 else ""
+        expected = int(value) if value.isascii() and value.isdigit() else None
         if expected is not None and total < expected:
             tmp.unlink(missing_ok=True)
             raise http.client.IncompleteRead(b"", expected - total)

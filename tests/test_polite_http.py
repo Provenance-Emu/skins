@@ -610,3 +610,21 @@ def test_short_streamed_body_is_not_cached(tmp_path):
     assert not list((tmp_path / "cache").glob("*/*.part"))
     assert client.get_bytes(url) == SKIN
     assert len(opener.calls) == 2
+
+
+def test_short_body_with_folded_content_length_is_not_cached(tmp_path):
+    import http.client
+    url = "https://github.com/a/b/releases/download/t/y.zip"
+    size = str(len(SKIN))
+    client, _, _ = make_client(tmp_path, {url: [
+        lambda u: Resp(u, 200, SKIN[:10], Content_Length=f"{size}, {size}"),
+        ok(SKIN, Content_Length=size),
+    ]})
+    with pytest.raises(http.client.IncompleteRead):
+        client.get_bytes(url)
+    assert client.get_bytes(url) == SKIN
+
+
+def test_retry_after_ignores_non_ascii_digits():
+    assert ph._retry_after_seconds("²") is None
+    assert ph._retry_after_seconds("30") == 30.0
