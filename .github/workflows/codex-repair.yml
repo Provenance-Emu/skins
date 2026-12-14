@@ -118,7 +118,14 @@ jobs:
         run: mkdir -p "$RUNNER_TEMP/codex-result"
       - name: Install Claude Code
         if: env.PROVIDER == 'claude'
-        run: npm install --global @anthropic-ai/claude-code@2.1.337
+        # CLAUDE_CODE_SUBPROCESS_ENV_SCRUB needs bubblewrap, and Ubuntu 24.04's
+        # AppArmor blocks the unprivileged user namespaces bwrap creates.
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          bwrap --ro-bind / / --dev /dev true
+          npm install --global @anthropic-ai/claude-code@2.1.337
       - name: Generate and verify repair (Claude)
         if: env.PROVIDER == 'claude'
         env:
