@@ -338,3 +338,15 @@ def test_read_fails_at_once_on_a_cooldown_past_the_budget():
     with pytest.raises(importer.urllib.error.HTTPError):
         importer.read_with_retry(fetch, "url", sleep=lambda _: None)
     assert len(calls) == 1
+
+
+def test_read_retries_a_tls_stream_cut():
+    import ssl
+    failures = [ssl.SSLEOFError("EOF occurred in violation of protocol")]
+    waits = []
+    def fetch():
+        if failures:
+            raise failures.pop(0)
+        return b"ok"
+    assert importer.read_with_retry(fetch, "url", sleep=waits.append) == b"ok"
+    assert waits == [importer.READ_BACKOFF]

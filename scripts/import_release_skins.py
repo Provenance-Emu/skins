@@ -12,6 +12,7 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import re
+import ssl
 import tempfile
 import time
 import urllib.error
@@ -237,7 +238,8 @@ def read_with_retry(fetch, url, attempts=READ_ATTEMPTS, backoff=READ_BACKOFF, sl
             reason = f"HTTP {error.code}"
         except polite_http.HostBlocked:
             raise
-        except (http.client.IncompleteRead, ConnectionError, TimeoutError, urllib.error.URLError) as error:
+        except (http.client.IncompleteRead, ConnectionError, TimeoutError, ssl.SSLEOFError,
+                urllib.error.URLError) as error:
             if attempt == attempts:
                 raise
             reason = type(error).__name__
