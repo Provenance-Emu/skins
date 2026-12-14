@@ -119,11 +119,16 @@ jobs:
       - name: Install Claude Code
         if: env.PROVIDER == 'claude'
         # CLAUDE_CODE_SUBPROCESS_ENV_SCRUB needs bubblewrap, and Ubuntu 24.04's
-        # AppArmor blocks the unprivileged user namespaces bwrap creates.
+        # AppArmor blocks the unprivileged user namespaces bwrap creates. Grant
+        # userns to /usr/bin/bwrap alone (Ubuntu's documented profile) rather than
+        # lifting the restriction for the whole runner, which later runs the patch.
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq bubblewrap
-          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          printf '%s\n' 'abi <abi/4.0>,' 'include <tunables/global>' \
+            'profile bwrap /usr/bin/bwrap flags=(unconfined) {' '  userns,' '}' \
+            | sudo tee /etc/apparmor.d/bwrap > /dev/null
+          sudo apparmor_parser -r /etc/apparmor.d/bwrap
           bwrap --ro-bind / / --dev /dev true
           npm install --global @anthropic-ai/claude-code@2.1.337
       - name: Generate and verify repair (Claude)
