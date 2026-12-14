@@ -617,7 +617,7 @@ def test_short_body_with_folded_content_length_is_not_cached(tmp_path):
     url = "https://github.com/a/b/releases/download/t/y.zip"
     size = str(len(SKIN))
     client, _, _ = make_client(tmp_path, {url: [
-        lambda u: Resp(u, 200, SKIN[:10], Content_Length=f"{size}, {size}"),
+        lambda u: Resp(u, 200, SKIN[:10], Content_Length=f"{size}, 0{size}"),
         ok(SKIN, Content_Length=size),
     ]})
     with pytest.raises(http.client.IncompleteRead):

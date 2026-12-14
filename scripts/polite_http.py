@@ -316,12 +316,13 @@ class PoliteClient:
         # A connection cut on a chunk boundary reads as a clean end of stream:
         # never cache a short body as the whole file.
         # A proxy can fold repeated headers into "100, 100": agreeing values still count.
-        lengths = {part.strip() for part in
-                   str((resp.headers or {}).get("Content-Length") or "").split(",") if part.strip()}
+        parts = [part.strip() for part in
+                 str((resp.headers or {}).get("Content-Length") or "").split(",") if part.strip()]
+        valid = all(part.isascii() and part.isdigit() for part in parts)
+        lengths = {int(part) for part in parts} if valid else set()
         # Chunked framing ends the body itself, and http.client catches a cut chunk.
         chunked = "chunked" in str((resp.headers or {}).get("Transfer-Encoding") or "").lower()
-        value = lengths.pop() if len(lengths) == 1 and not chunked else ""
-        expected = int(value) if value.isascii() and value.isdigit() else None
+        expected = lengths.pop() if len(lengths) == 1 and not chunked else None
         if expected is not None and total < expected:
             tmp.unlink(missing_ok=True)
             raise http.client.IncompleteRead(b"", expected - total)
