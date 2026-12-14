@@ -628,3 +628,11 @@ def test_short_body_with_folded_content_length_is_not_cached(tmp_path):
 def test_retry_after_ignores_non_ascii_digits():
     assert ph._retry_after_seconds("²") is None
     assert ph._retry_after_seconds("30") == 30.0
+
+
+def test_chunked_body_ignores_content_length(tmp_path):
+    url = "https://github.com/a/b/releases/download/t/z.zip"
+    client, _, _ = make_client(tmp_path, {url: [
+        lambda u: Resp(u, 200, SKIN, Content_Length=str(len(SKIN) + 100), Transfer_Encoding="chunked"),
+    ]})
+    assert client.get_bytes(url) == SKIN
