@@ -313,29 +313,53 @@ class Check:
 
 DELTASTYLES = "deltastyles.com"
 DS_BASE = "https://deltastyles.com"
+DS_MAX_SKIN_PAGES = 3
+DS_MAX_BYTES = 2 * 1024 * 1024
 _DS_GROUP_RE = re.compile(r"^deltastyles:(\d+)$")
-_DS_USER_RE = re.compile(r'href="(?:https?://(?:www\.)?deltastyles\.com)?/user/(\d+)-([^"/?#]+)"', re.I)
+# The skin page's uploader: the sidebar's "Author:" item, not any /user/ link (comments have those too).
+_DS_UPLOADER_RE = re.compile(r'<li class="author">(?:(?!</li>).)*?href="/user/(\d+)-([^"/?#]+)"', re.S)
+# The profile's own bio. It ends at the first </div>: a bio that holds a div of its own is cut short,
+# which can only fail the check, never pass it.
+_DS_BIO_RE = re.compile(r'<div class="bio" id="bio">(.*?)</div>', re.S)
 
 
-def fetch_page(url: str) -> str:
-    """A deltastyles.com page through the polite client (spaced, stops on 403/429)."""
-    return polite_http.get_client().get_bytes(url, component="claim").decode("utf-8", errors="replace")
+def fetch_page(url: str) -> tuple[str, str]:
+    """(final URL, text) of a deltastyles.com page through the polite client (spaced, stops on
+    403/429). Never cached: a claimant who just edited their bio must see it read again."""
+    r = polite_http.get_client().request(url, component="claim", max_bytes=DS_MAX_BYTES)
+    return r.url, r.body.decode("utf-8", errors="replace")
+
+
+def _on_deltastyles(url: str, path_prefix: str) -> bool:
+    parts = urlsplit(url)
+    return (parts.scheme == "https" and (parts.hostname or "").lower() in ("deltastyles.com", "www.deltastyles.com")
+            and parts.path.startswith(path_prefix))
 
 
 def issue_link_re(repo: str, issue_number: int):
-    return re.compile(r"github\.com/" + re.escape(repo) + r"/issues/" + str(issue_number) + r"(?!\d)", re.I)
+    """The issue's exact URL, as a whole URL (not inside a longer host, path or number)."""
+    return re.compile(r"(?<![\w./-])https?://(?:www\.)?github\.com/" + re.escape(repo) + r"/issues/"
+                      + str(issue_number) + r"(?=$|[/?#\s\"'<>)\].,;!])", re.I)
 
 
 def deltastyles_profile(author: str, entries: list[dict], fetch) -> str | None:
-    """The profile URL of DeltaStyles user `author`, read from one of their skin pages.
-    The catalog's author is the DeltaStyles user name, and names are unique there."""
+    """The profile URL of DeltaStyles user `author`: the uploader named on one of their skin pages.
+    The catalog's author is the DeltaStyles user name (the crawler reads it from the same link),
+    and names are unique there. A page that fails or names someone else is skipped."""
     from urllib.parse import unquote
     ids = sorted({m.group(1) for e in entries if (m := _DS_GROUP_RE.match(e.get("groupId") or ""))}, key=int)
-    for landing in ids[:2]:
-        html = fetch(f"{DS_BASE}/skins/{landing}")
-        for m in _DS_USER_RE.finditer(html):
-            if unquote(m.group(2)).replace("+", " ") == author:
-                return f"{DS_BASE}/user/{m.group(1)}-{m.group(2)}"
+    for landing in ids[:DS_MAX_SKIN_PAGES]:
+        try:
+            final, html = fetch(f"{DS_BASE}/skins/{landing}")
+        except polite_http.HostBlocked:
+            raise
+        except Exception:
+            continue
+        if not _on_deltastyles(final, f"/skins/{landing}"):
+            continue
+        m = _DS_UPLOADER_RE.search(html)
+        if m and unquote(m.group(2)).replace("+", " ") == author:
+            return f"{DS_BASE}/user/{m.group(1)}-{m.group(2)}"
     return None
 
 
@@ -351,8 +375,10 @@ def verify_deltastyles(authors: dict[str, list], repo: str, issue_number: int, f
                 ok = False
                 notes.append(f"{n} skin(s) by {code(author)} come from `{DELTASTYLES}`, and I couldn't find that DeltaStyles profile.")
                 continue
-            if link.search(fetch(url)):
-                notes.append(f"{n} skin(s) by {code(author)} from `{DELTASTYLES}`: verified (the DeltaStyles profile links to this issue).")
+            final, html = fetch(url)
+            bio = _DS_BIO_RE.search(html) if _on_deltastyles(final, urlsplit(url).path) else None
+            if bio and link.search(bio.group(1)):
+                notes.append(f"{n} skin(s) by {code(author)} from `{DELTASTYLES}`: verified (the DeltaStyles bio links to this issue).")
                 continue
         except polite_http.HostBlocked:
             ok = False
@@ -364,7 +390,7 @@ def verify_deltastyles(authors: dict[str, list], repo: str, issue_number: int, f
             continue
         ok = False
         missing[author] = url
-        notes.append(f"{n} skin(s) by {code(author)} come from `{DELTASTYLES}`; the DeltaStyles profile {url} doesn't link to this issue yet.")
+        notes.append(f"{n} skin(s) by {code(author)} come from `{DELTASTYLES}`; the bio of the DeltaStyles profile {url} doesn't link to this issue yet.")
     return ok, notes, missing
 
 
@@ -492,7 +518,8 @@ def self_verify_lines(ctx, check: Check) -> list[str]:
     return ["", f"@{ctx.issue_author}, you can finish this yourself:",
             f"1. Add a link to this issue ({issue_url}) to the bio of your DeltaStyles profile"
             + ("s" if len(check.profiles) > 1 else "") + ": " + ", ".join(check.profiles[a] for a in sorted(check.profiles)) + ".",
-            "2. Comment `/verify` here. I'll read the profile again and publish if the link is there. "
+            "2. Comment `/verify` here and I'll read the bio again. If that was the only thing missing, I publish the profile; "
+            + "anything else listed above (a repo to verify, a bio for a maintainer to look at) still applies. "
             + "You can take the link out once your page is up."]
 
 

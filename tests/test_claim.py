@@ -455,63 +455,103 @@ class TestManualVerification:
 class TestDeltaStylesVerification:
     """A DeltaStyles uploader proves the name by linking the issue from their profile bio."""
 
-    SKIN = '<a href="/user/7-Commenter">Commenter</a> <a href="/user/42-Dana">Dana</a>'
+    ISSUE = f"https://github.com/{REPO}/issues/135"
 
-    def tree_with_groups(self, tree):
-        for path in (tree / "skins").rglob("*.json"):
-            e = json.loads(path.read_text())
-            if e["author"] == "Dana":
-                e["groupId"] = "deltastyles:205"
-                path.write_text(json.dumps(e))
+    @staticmethod
+    def skin_page(uploader="42-Dana"):
+        return ('<p>Comment by <a href="/user/42-Dana">Dana</a></p>'
+                f'<ul><li class="author"><strong>Author: <a href="/user/{uploader}"><span>x</span></a></strong></li></ul>')
+
+    @staticmethod
+    def profile(bio="", outside=""):
+        return f'<div class="member">Dana</div><div class="bio" id="bio"><p>{bio}</p></div><span></span>{outside}'
+
+    def tree_with_groups(self, tree, groups=("deltastyles:205",)):
+        dana = [p for p in sorted((tree / "skins").rglob("*.json")) if json.loads(p.read_text())["author"] == "Dana"]
+        for k, g in enumerate(groups):
+            path = dana[0].with_name(f"dana{k}.json") if k else dana[0]
+            e = json.loads(dana[0].read_text())
+            e.update(groupId=g, id=f"{900 + k:016x}")
+            path.write_text(json.dumps(e))
         return tree
 
-    def fetch(self, profile_html, calls=None):
-        pages = {"https://deltastyles.com/skins/205": self.SKIN, "https://deltastyles.com/user/42-Dana": profile_html}
-
+    def fetch(self, pages, calls=None):
         def fetch(url):
             if calls is not None:
                 calls.append(url)
-            if isinstance(profile_html, Exception) and "/user/" in url:
-                raise profile_html
-            return pages[url]
+            page = pages[url]
+            if isinstance(page, Exception):
+                raise page
+            return page if isinstance(page, tuple) else (url, page)
         return fetch
 
-    def run(self, tree, fetch, **kw):
-        return pc.run_claim(ctx(form_body(names="Dana"), author="dana", number=135, **kw), FakeAPI(),
+    def pages(self, profile, skin=None):
+        return {"https://deltastyles.com/skins/205": skin if skin is not None else self.skin_page(),
+                "https://deltastyles.com/user/42-Dana": profile}
+
+    def run(self, tree, fetch, api=None, number=135, **kw):
+        return pc.run_claim(ctx(form_body(names="Dana"), author="dana", number=number, **kw), api or FakeAPI(),
                             run=FakeRun(), skins_dir=str(tree / "skins"), creators_dir=str(tree / "creators"),
                             maintainers=MAINTAINERS, today="2026-11-10", prepare_image=fake_prepare, fetch=fetch)
 
-    def test_profile_linking_the_issue_completes(self, tree):
+    def test_bio_linking_the_issue_completes(self, tree):
         tree = self.tree_with_groups(tree)
         calls = []
-        out = self.run(tree, self.fetch(f'<p>Bio: see https://github.com/{REPO}/issues/135 thanks</p>', calls),
+        out = self.run(tree, self.fetch(self.pages(self.profile(f'see <a href="{self.ISSUE}">{self.ISSUE}</a>')), calls),
                        event="issue_comment", comment_body="/verify", comment_author="dana")
         assert out["outcome"] == "claimed" and out["method"] == "host"
         assert written(tree, "dana")["claim"]["method"] == "host"
         assert calls == ["https://deltastyles.com/skins/205", "https://deltastyles.com/user/42-Dana"]
 
-    def test_a_different_issue_number_does_not_count(self, tree):
+    @pytest.mark.parametrize("profile", [
+        profile.__func__(outside=f"<p>{ISSUE}</p>"),                                    # outside the bio
+        profile.__func__(bio=f"{ISSUE}0"),                                              # another issue
+        profile.__func__(bio=f"https://evil.example/{ISSUE[8:]}"),                       # inside another URL
+        profile.__func__(bio=f"https://github.com/{REPO}x/issues/135"),                 # another repo
+        f'<div class="about"><p>{ISSUE}</p></div>',                                     # no bio found
+    ])
+    def test_link_must_be_the_exact_issue_in_the_bio(self, tree, profile):
+        tree = self.tree_with_groups(tree)
+        assert self.run(tree, self.fetch(self.pages(profile)))["outcome"] == "needs_maintainer"
+
+    def test_other_issue_gets_self_verify_instructions_and_details_hint(self, tree):
         tree = self.tree_with_groups(tree)
         api = FakeAPI()
-        out = pc.run_claim(ctx(form_body(names="Dana"), author="dana", number=13), api, run=FakeRun(),
-                           skins_dir=str(tree / "skins"), creators_dir=str(tree / "creators"), maintainers=MAINTAINERS,
-                           prepare_image=fake_prepare,
-                           fetch=self.fetch(f"https://github.com/{REPO}/issues/135"))
+        out = self.run(tree, self.fetch(self.pages(self.profile(self.ISSUE))), api=api, number=13)
         assert out["outcome"] == "needs_maintainer"
         text = api.comments()[0]
         assert "https://deltastyles.com/user/42-Dana" in text and f"https://github.com/{REPO}/issues/13)" in text
         assert "/verify" in text and "@dana, you can finish this yourself" in text
         assert "**Bio**" in text and "**Socials**" in text
 
+    def test_a_commenter_link_is_not_the_uploader(self, tree):
+        tree = self.tree_with_groups(tree)
+        pages = self.pages(self.profile(self.ISSUE), skin=self.skin_page(uploader="7-Mallory"))
+        assert self.run(tree, self.fetch(pages))["outcome"] == "needs_maintainer"
+
+    @pytest.mark.parametrize("which", ["skin", "profile"])
+    def test_a_redirect_off_the_page_does_not_count(self, tree, which):
+        tree = self.tree_with_groups(tree)
+        pages = self.pages(self.profile(self.ISSUE))
+        url = "https://deltastyles.com/skins/205" if which == "skin" else "https://deltastyles.com/user/42-Dana"
+        pages[url] = ("https://evil.example/page", pages[url])
+        assert self.run(tree, self.fetch(pages))["outcome"] == "needs_maintainer"
+
+    def test_a_dead_skin_page_tries_the_next(self, tree):
+        tree = self.tree_with_groups(tree, groups=("deltastyles:205", "deltastyles:300"))
+        pages = self.pages(self.profile(self.ISSUE))
+        pages["https://deltastyles.com/skins/205"] = OSError("gone")
+        pages["https://deltastyles.com/skins/300"] = self.skin_page()
+        assert self.run(tree, self.fetch(pages))["outcome"] == "claimed"
+
     def test_unreachable_host_goes_to_a_maintainer(self, tree):
         tree = self.tree_with_groups(tree)
-        out = self.run(tree, self.fetch(polite_http.HostBlocked("deltastyles.com", 403)))
-        assert out["outcome"] == "needs_maintainer"
+        pages = self.pages(polite_http.HostBlocked("deltastyles.com", 403))
+        assert self.run(tree, self.fetch(pages))["outcome"] == "needs_maintainer"
 
     def test_no_known_skin_page_goes_to_a_maintainer_without_fetching(self, tree):
         calls = []
-        out = self.run(tree, self.fetch("", calls))
-        assert out["outcome"] == "needs_maintainer" and calls == []
+        assert self.run(tree, self.fetch({}, calls))["outcome"] == "needs_maintainer" and calls == []
 
     def test_filled_in_form_gets_no_details_hint(self):
         form = pc.parse_form(form_body(bio="Hi", links="https://example.com", socials="discord: d",
