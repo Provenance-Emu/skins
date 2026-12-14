@@ -596,3 +596,56 @@ class TestRotationAndCacheOnly:
         monkeypatch.setenv("POLITE_CACHE_ONLY", "0")
         assert not ph.get_client().cache_only
         monkeypatch.setattr(ph, "_client", None)
+
+
+def test_short_streamed_body_is_not_cached(tmp_path):
+    import http.client
+    url = "https://github.com/a/b/releases/download/t/x.zip"
+    client, opener, _ = make_client(tmp_path, {url: [
+        lambda u: Resp(u, 200, SKIN[:10], Content_Length=str(len(SKIN))),
+        ok(SKIN, Content_Length=str(len(SKIN))),
+    ]})
+    with pytest.raises(http.client.IncompleteRead):
+        client.get_bytes(url)
+    assert not list((tmp_path / "cache").glob("*/*.part"))
+    assert client.get_bytes(url) == SKIN
+    assert len(opener.calls) == 2
+
+
+def test_short_body_with_folded_content_length_is_not_cached(tmp_path):
+    import http.client
+    url = "https://github.com/a/b/releases/download/t/y.zip"
+    size = str(len(SKIN))
+    client, _, _ = make_client(tmp_path, {url: [
+        lambda u: Resp(u, 200, SKIN[:10], Content_Length=f"{size}, 0{size}"),
+        ok(SKIN, Content_Length=size),
+    ]})
+    with pytest.raises(http.client.IncompleteRead):
+        client.get_bytes(url)
+    assert client.get_bytes(url) == SKIN
+
+
+def test_retry_after_ignores_non_ascii_digits():
+    assert ph._retry_after_seconds("²") is None
+    assert ph._retry_after_seconds("30") == 30.0
+
+
+def test_chunked_body_ignores_content_length(tmp_path):
+    url = "https://github.com/a/b/releases/download/t/z.zip"
+    client, _, _ = make_client(tmp_path, {url: [
+        lambda u: Resp(u, 200, SKIN, Content_Length=str(len(SKIN) + 100), Transfer_Encoding="chunked"),
+    ]})
+    assert client.get_bytes(url) == SKIN
+
+
+def test_retry_after_asctime_is_utc(monkeypatch):
+    import datetime
+    when = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(seconds=120)
+    value = when.strftime("%a %b %d %H:%M:%S %Y")
+    monkeypatch.setenv("TZ", "America/Los_Angeles")
+    time.tzset()
+    try:
+        assert 100 <= ph._retry_after_seconds(value) <= 121
+    finally:
+        monkeypatch.delenv("TZ")
+        time.tzset()

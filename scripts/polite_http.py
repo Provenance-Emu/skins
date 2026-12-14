@@ -34,8 +34,10 @@ Environment (read once by `get_client()`):
 """
 
 import atexit
+import datetime
 import email.utils
 import hashlib
+import http.client
 import json
 import os
 import shutil
@@ -134,10 +136,12 @@ def _retry_after_seconds(value) -> float | None:
     if not value:
         return None
     value = str(value).strip()
-    if value.isdigit():
+    if value.isascii() and value.isdigit():
         return float(value)
     try:
         when = email.utils.parsedate_to_datetime(value)
+        if when.tzinfo is None:  # HTTP dates are always UTC (RFC 9110 §5.6.7)
+            when = when.replace(tzinfo=datetime.timezone.utc)
         return max(0.0, when.timestamp() - time.time())
     except (TypeError, ValueError):
         return None
@@ -312,6 +316,19 @@ class PoliteClient:
                     tmp.unlink(missing_ok=True)
                     raise ValueError(f"response larger than {max_bytes} bytes")
                 f.write(chunk)
+        # A connection cut on a chunk boundary reads as a clean end of stream:
+        # never cache a short body as the whole file.
+        # A proxy can fold repeated headers into "100, 100": agreeing values still count.
+        parts = [part.strip() for part in
+                 str((resp.headers or {}).get("Content-Length") or "").split(",") if part.strip()]
+        valid = all(part.isascii() and part.isdigit() for part in parts)
+        lengths = {int(part) for part in parts} if valid else set()
+        # Chunked framing ends the body itself, and http.client catches a cut chunk.
+        chunked = "chunked" in str((resp.headers or {}).get("Transfer-Encoding") or "").lower()
+        expected = lengths.pop() if len(lengths) == 1 and not chunked else None
+        if expected is not None and total < expected:
+            tmp.unlink(missing_ok=True)
+            raise http.client.IncompleteRead(b"", expected - total)
         os.replace(tmp, dest)
         return b""
 
