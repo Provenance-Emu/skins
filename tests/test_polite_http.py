@@ -636,3 +636,16 @@ def test_chunked_body_ignores_content_length(tmp_path):
         lambda u: Resp(u, 200, SKIN, Content_Length=str(len(SKIN) + 100), Transfer_Encoding="chunked"),
     ]})
     assert client.get_bytes(url) == SKIN
+
+
+def test_retry_after_asctime_is_utc(monkeypatch):
+    import datetime
+    when = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(seconds=120)
+    value = when.strftime("%a %b %d %H:%M:%S %Y")
+    monkeypatch.setenv("TZ", "America/Los_Angeles")
+    time.tzset()
+    try:
+        assert 100 <= ph._retry_after_seconds(value) <= 121
+    finally:
+        monkeypatch.delenv("TZ")
+        time.tzset()

@@ -34,6 +34,7 @@ Environment (read once by `get_client()`):
 """
 
 import atexit
+import datetime
 import email.utils
 import hashlib
 import http.client
@@ -139,6 +140,8 @@ def _retry_after_seconds(value) -> float | None:
         return float(value)
     try:
         when = email.utils.parsedate_to_datetime(value)
+        if when.tzinfo is None:  # HTTP dates are always UTC (RFC 9110 §5.6.7)
+            when = when.replace(tzinfo=datetime.timezone.utc)
         return max(0.0, when.timestamp() - time.time())
     except (TypeError, ValueError):
         return None
