@@ -223,6 +223,8 @@ def plan_import(source, existing, assets, read, baseline_dir=None, stage_dir=Non
 
 
 def read_with_retry(fetch, url, attempts=READ_ATTEMPTS, backoff=READ_BACKOFF, sleep=time.sleep):
+    if attempts < 1:
+        raise ValueError("attempts must be at least 1")
     for attempt in range(1, attempts + 1):
         asked = None
         try:
@@ -246,6 +248,7 @@ def read_with_retry(fetch, url, attempts=READ_ATTEMPTS, backoff=READ_BACKOFF, sl
         wait = max(backoff * 2 ** (attempt - 1), asked or 0)
         print(f"  {url}: {reason}, retrying in {wait:.0f}s ({attempt}/{attempts - 1})")
         sleep(wait)
+    raise AssertionError("unreachable: the last attempt returns or raises")
 
 
 def release_assets(repo, tags, token):
