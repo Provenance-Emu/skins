@@ -271,3 +271,41 @@ def test_creator_shards_are_listed_in_small_release_pages(monkeypatch, tmp_path)
     importer.upload_creator_packs([{"asset": "a.manicskin", "skin": {"staged": staged}, "entry": {}}], "Artist", "")
     assert importer.RELEASES_PER_PAGE <= 20
     assert len(paths) == 2 and all(f"per_page={importer.RELEASES_PER_PAGE}&" in p for p in paths)
+
+
+def _http_error(code):
+    import urllib.error
+    return urllib.error.HTTPError("url", code, "error", {}, None)
+
+
+def test_read_retries_server_and_network_errors():
+    import urllib.error
+    failures = [_http_error(504), urllib.error.URLError("reset")]
+    waits = []
+    def fetch():
+        if failures:
+            raise failures.pop(0)
+        return b"ok"
+    assert importer.read_with_retry(fetch, "url", sleep=waits.append) == b"ok"
+    assert waits == [importer.READ_BACKOFF, importer.READ_BACKOFF * 2]
+
+
+@pytest.mark.parametrize("error", [_http_error(404), importer.polite_http.HostBlocked("host", 403, "url")])
+def test_read_does_not_retry_client_errors_or_blocks(error):
+    calls = []
+    def fetch():
+        calls.append(1)
+        raise error
+    with pytest.raises(type(error)):
+        importer.read_with_retry(fetch, "url", sleep=lambda _: None)
+    assert len(calls) == 1
+
+
+def test_read_gives_up_after_its_attempts():
+    calls = []
+    def fetch():
+        calls.append(1)
+        raise _http_error(504)
+    with pytest.raises(importer.urllib.error.HTTPError):
+        importer.read_with_retry(fetch, "url", attempts=3, sleep=lambda _: None)
+    assert len(calls) == 3

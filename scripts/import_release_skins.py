@@ -6,12 +6,15 @@ new entries. An unavailable existing archive aborts the import before publicatio
 
 import argparse
 import hashlib
+import http.client
 import io
 import json
 import os
 from pathlib import Path, PurePosixPath
 import re
 import tempfile
+import time
+import urllib.error
 from urllib.parse import quote, unquote, urlsplit
 from zipfile import ZipFile
 
@@ -29,6 +32,11 @@ from variants_sidecar import flush_imports, note_import
 MAX_EXPANDED = 512 * 1024 * 1024
 MAX_FILES = 10000
 SKIN_EXTENSIONS = (".deltaskin", ".manicskin")
+# GitHub's release downloads time out now and then (a 504 on one of ~150 mirror
+# assets stopped the weekly crawl, #137). Retry server and network errors; a
+# 4xx or a blocked polite host still stops the import at once.
+READ_ATTEMPTS = 4
+READ_BACKOFF = 10.0
 
 
 def unpack_skins(data):
@@ -212,6 +220,25 @@ def plan_import(source, existing, assets, read, baseline_dir=None, stage_dir=Non
     return plans, skipped
 
 
+def read_with_retry(fetch, url, attempts=READ_ATTEMPTS, backoff=READ_BACKOFF, sleep=time.sleep):
+    for attempt in range(1, attempts + 1):
+        try:
+            return fetch()
+        except urllib.error.HTTPError as error:
+            if error.code < 500 or attempt == attempts:
+                raise
+            reason = f"HTTP {error.code}"
+        except polite_http.HostBlocked:
+            raise
+        except (http.client.IncompleteRead, ConnectionError, TimeoutError, urllib.error.URLError) as error:
+            if attempt == attempts:
+                raise
+            reason = type(error).__name__
+        wait = backoff * 2 ** (attempt - 1)
+        print(f"  {url}: {reason}, retrying in {wait:.0f}s ({attempt}/{attempts - 1})")
+        sleep(wait)
+
+
 def release_assets(repo, tags, token):
     assets, seen = [], set()
     for tag in tags:
@@ -298,7 +325,8 @@ def run_source(source, existing, skins_dir, publish, tags=None, baseline_dir=Non
     client = polite_http.get_client()
 
     def read(url):
-        return client.get_bytes(url, component="release-import", max_bytes=MAX_FULL_DOWNLOAD)
+        return read_with_retry(
+            lambda: client.get_bytes(url, component="release-import", max_bytes=MAX_FULL_DOWNLOAD), url)
 
     assets = release_assets(source["repo"], tags, token)
     with tempfile.TemporaryDirectory(prefix="release-skins-") as directory:
