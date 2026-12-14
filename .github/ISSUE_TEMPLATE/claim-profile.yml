@@ -78,7 +78,7 @@ body:
     attributes:
       label: Socials
       description: |
-        One per line as `service: handle`. Handles only, not links. Services: github, discord, x, bluesky, mastodon (user@host), instagram, youtube, twitch, tiktok, kofi, patreon, buymeacoffee, deltastyles, reddit.
+        One per line as `service: handle`. Handles only, not links. Services: github, discord, x, bluesky, mastodon (user@host), instagram, youtube, twitch, tiktok, kofi, patreon, buymeacoffee, deltastyles, reddit. For deltastyles, use the end of your profile address, number included: `deltastyles: 33-yourname` for `https://deltastyles.com/user/33-yourname`.
       placeholder: |
         github: yourname
         bluesky: yourname.bsky.social
