@@ -13,7 +13,7 @@ body:
         **How you're verified**
         - Your skins are hosted in a GitHub repo you own, or an org repo where you are a public member (GitHub, org People page, visibility Public): open this issue from that account and the bot finishes on its own.
         - Your skins are in other GitHub repos: the bot asks you to commit a `.emuskins-creator` file containing this issue's number to each repo's default branch, then comment `/verify`.
-        - Your skins come from deltastyles.com: add a link to this issue to the bio of your DeltaStyles profile, then comment `/verify`. The bot reads your profile and finishes on its own. You can remove the link afterwards.
+        - Your skins come from deltastyles.com: add a link to this issue to the bio of your DeltaStyles profile, then comment `/verify`. The bot finds your profile through one of your skin pages and finishes on its own; if it can't find the profile, it says so and a maintainer checks instead. You can remove the link afterwards.
         - Your skins come from delta-skins.github.io, or you can't edit your DeltaStyles bio: a maintainer matches you to the uploader (a Discord handle, a message on your DeltaStyles page) and comments `/approve`.
 
         A bio with a link in it, or with words on the mature list, also waits for a maintainer.

@@ -61,6 +61,7 @@ import json
 import os
 import re
 import sys
+import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
@@ -323,39 +324,70 @@ _DS_UPLOADER_RE = re.compile(r'<li class="author">(?:(?!</li>).)*?href="/user/(\
 _DS_BIO_RE = re.compile(r'<div class="bio" id="bio">(.*?)</div>', re.S)
 
 
+DS_MAX_REDIRECTS = 3
+DS_TIME_BUDGET = 120.0   # seconds for every DeltaStyles lookup of one run; past it, the rest go to a maintainer
+
+
+def _is_deltastyles(url: str) -> bool:
+    parts = urlsplit(url)
+    return parts.scheme == "https" and (parts.hostname or "").lower() in ("deltastyles.com", "www.deltastyles.com")
+
+
 def fetch_page(url: str) -> tuple[str, str]:
     """(final URL, text) of a deltastyles.com page through the polite client (spaced, stops on
-    403/429). Never cached: a claimant who just edited their bio must see it read again."""
-    r = polite_http.get_client().request(url, component="claim", max_bytes=DS_MAX_BYTES)
-    return r.url, r.body.decode("utf-8", errors="replace")
+    403/429). Never cached: a claimant who just edited their bio must see it read again.
+    Redirects are followed by hand and only to deltastyles.com, so no other host is ever contacted."""
+    from urllib.parse import urljoin
+    client = polite_http.get_client()
+    for _ in range(DS_MAX_REDIRECTS + 1):
+        if not _is_deltastyles(url):
+            raise ValueError("redirected off deltastyles.com")
+        r = client.request(url, component="claim", max_bytes=DS_MAX_BYTES, follow_redirects=False)
+        if 300 <= r.status < 400:
+            url = urljoin(url, r.headers.get("location") or "")
+            continue
+        return url, r.body.decode("utf-8", errors="replace")
+    raise ValueError("too many redirects")
 
 
-def _on_deltastyles(url: str, path_prefix: str) -> bool:
-    parts = urlsplit(url)
-    return (parts.scheme == "https" and (parts.hostname or "").lower() in ("deltastyles.com", "www.deltastyles.com")
-            and parts.path.startswith(path_prefix))
+_DS_SKIN_PATH_RE = re.compile(r"^/skins/(\d+)(?:-[^/]*)?/?$")
+_DS_USER_PATH_RE = re.compile(r"^/user/(\d+)-[^/]+/?$")
+
+
+def _same_page(final: str, expected: str) -> bool:
+    """`final` is the page `expected` names: the same skin id (the slugged URL counts) or the same profile."""
+    if not _is_deltastyles(final):
+        return False
+    got, want = urlsplit(final).path, urlsplit(expected).path
+    for route in (_DS_SKIN_PATH_RE, _DS_USER_PATH_RE):
+        a, b = route.match(got), route.match(want)
+        if b:
+            return bool(a) and a.group(1) == b.group(1)
+    return False
 
 
 def issue_link_re(repo: str, issue_number: int):
     """The issue's exact URL, as a whole URL (not inside a longer host, path or number)."""
     return re.compile(r"(?<![\w./-])https?://(?:www\.)?github\.com/" + re.escape(repo) + r"/issues/"
-                      + str(issue_number) + r"(?=$|[/?#\s\"'<>)\].,;!])", re.I)
+                      + str(issue_number) + r"/?(?=$|[?#\s\"'<>)\];,!]|\.(?:$|[\s\"'<]))", re.I)
 
 
-def deltastyles_profile(author: str, entries: list[dict], fetch) -> str | None:
+def deltastyles_profile(author: str, entries: list[dict], fetch, deadline: float = float("inf")) -> str | None:
     """The profile URL of DeltaStyles user `author`: the uploader named on one of their skin pages.
     The catalog's author is the DeltaStyles user name (the crawler reads it from the same link),
     and names are unique there. A page that fails or names someone else is skipped."""
     from urllib.parse import unquote
     ids = sorted({m.group(1) for e in entries if (m := _DS_GROUP_RE.match(e.get("groupId") or ""))}, key=int)
     for landing in ids[:DS_MAX_SKIN_PAGES]:
+        if time.monotonic() > deadline:
+            raise TimeoutError("DeltaStyles lookups took too long")
         try:
             final, html = fetch(f"{DS_BASE}/skins/{landing}")
         except polite_http.HostBlocked:
             raise
         except Exception:
             continue
-        if not _on_deltastyles(final, f"/skins/{landing}"):
+        if not _same_page(final, f"{DS_BASE}/skins/{landing}"):
             continue
         m = _DS_UPLOADER_RE.search(html)
         if m and unquote(m.group(2)).replace("+", " ") == author:
@@ -367,16 +399,19 @@ def verify_deltastyles(authors: dict[str, list], repo: str, issue_number: int, f
     """(all verified, notes, author -> profile URL still lacking the link)."""
     link = issue_link_re(repo, issue_number)
     notes, missing, ok = [], {}, True
+    deadline = time.monotonic() + DS_TIME_BUDGET
     for author in sorted(authors):
         n = len(authors[author])
         try:
-            url = deltastyles_profile(author, authors[author], fetch)
+            if time.monotonic() > deadline:
+                raise TimeoutError("DeltaStyles lookups took too long")
+            url = deltastyles_profile(author, authors[author], fetch, deadline)
             if url is None:
                 ok = False
                 notes.append(f"{n} skin(s) by {code(author)} come from `{DELTASTYLES}`, and I couldn't find that DeltaStyles profile.")
                 continue
             final, html = fetch(url)
-            bio = _DS_BIO_RE.search(html) if _on_deltastyles(final, urlsplit(url).path) else None
+            bio = _DS_BIO_RE.search(html) if _same_page(final, url) else None
             if bio and link.search(bio.group(1)):
                 notes.append(f"{n} skin(s) by {code(author)} from `{DELTASTYLES}`: verified (the DeltaStyles bio links to this issue).")
                 continue

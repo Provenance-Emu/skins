@@ -559,6 +559,54 @@ class TestDeltaStylesVerification:
         assert pc.details_hint(form) == []
 
 
+class TestDeltaStylesFetch:
+    def with_client(self, monkeypatch, responses):
+        client = FakeClient(responses)
+        monkeypatch.setattr(pc.polite_http, "get_client", lambda: client)
+        return client
+
+    def test_on_site_redirect_is_followed(self, monkeypatch):
+        c = self.with_client(monkeypatch, {
+            "https://deltastyles.com/skins/205": resp(status=301, location="/skins/205-r3bel"),
+            "https://deltastyles.com/skins/205-r3bel": resp(b"page")})
+        assert pc.fetch_page("https://deltastyles.com/skins/205") == ("https://deltastyles.com/skins/205-r3bel", "page")
+        assert all(kw["follow_redirects"] is False for _, kw in c.requested)
+
+    def test_off_site_redirect_is_never_requested(self, monkeypatch):
+        c = self.with_client(monkeypatch, {
+            "https://deltastyles.com/skins/205": resp(status=302, location="https://evil.example/x")})
+        with pytest.raises(ValueError):
+            pc.fetch_page("https://deltastyles.com/skins/205")
+        assert [u for u, _ in c.requested] == ["https://deltastyles.com/skins/205"]
+
+    def test_redirect_loop_stops(self, monkeypatch):
+        self.with_client(monkeypatch, {"https://deltastyles.com/a": resp(status=302, location="/a")})
+        with pytest.raises(ValueError):
+            pc.fetch_page("https://deltastyles.com/a")
+
+    @pytest.mark.parametrize("final,expected,same", [
+        ("https://deltastyles.com/skins/205-r3bel-x", "https://deltastyles.com/skins/205", True),
+        ("https://deltastyles.com/skins/2050-other", "https://deltastyles.com/skins/205", False),
+        ("https://deltastyles.com/skins/205/comments", "https://deltastyles.com/skins/205", False),
+        ("https://deltastyles.com/user/42-Dana", "https://deltastyles.com/user/42-Dana", True),
+        ("https://deltastyles.com/user/420-Dana", "https://deltastyles.com/user/42-Dana", False),
+        ("http://deltastyles.com/user/42-Dana", "https://deltastyles.com/user/42-Dana", False),
+    ])
+    def test_same_page(self, final, expected, same):
+        assert pc._same_page(final, expected) is same
+
+    def test_issue_link_allows_a_trailing_slash_only(self):
+        link = pc.issue_link_re(REPO, 135)
+        assert link.search(f"https://github.com/{REPO}/issues/135/")
+        assert not link.search(f"https://github.com/{REPO}/issues/135/../136")
+
+    def test_time_budget_sends_the_rest_to_a_maintainer(self, monkeypatch):
+        monkeypatch.setattr(pc, "DS_TIME_BUDGET", -1)
+        ok, notes, _ = pc.verify_deltastyles({"Dana": [{"groupId": "deltastyles:205"}]}, REPO, 135,
+                                             lambda url: pytest.fail("fetched past the deadline"))
+        assert not ok and "TimeoutError" in notes[0]
+
+
 class TestPolicyReview:
     def test_url_in_bio_routes_a_verified_claim_to_a_maintainer(self, tree):
         body = form_body(bio="Find me at https://example.com")
