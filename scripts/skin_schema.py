@@ -645,7 +645,7 @@ SOCIAL_HANDLES = {
 }
 SOCIAL_KEYS = tuple(SOCIAL_HANDLES)
 
-CLAIM_METHODS = ("source", "file", "manual")
+CLAIM_METHODS = ("source", "file", "host", "manual")
 _GITHUB_LOGIN_RE = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})")
 CREATOR_FIELDS = {
     "slug", "displayName", "aliases", "githubLogin", "bio", "avatarURL",

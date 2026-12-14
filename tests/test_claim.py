@@ -452,6 +452,161 @@ class TestManualVerification:
             claim(tree, ctx(), api)
 
 
+class TestDeltaStylesVerification:
+    """A DeltaStyles uploader proves the name by linking the issue from their profile bio."""
+
+    ISSUE = f"https://github.com/{REPO}/issues/135"
+
+    @staticmethod
+    def skin_page(uploader="42-Dana"):
+        return ('<p>Comment by <a href="/user/42-Dana">Dana</a></p>'
+                f'<ul><li class="author"><strong>Author: <a href="/user/{uploader}"><span>x</span></a></strong></li></ul>')
+
+    @staticmethod
+    def profile(bio="", outside=""):
+        return f'<div class="member">Dana</div><div class="bio" id="bio"><p>{bio}</p></div><span></span>{outside}'
+
+    def tree_with_groups(self, tree, groups=("deltastyles:205",)):
+        dana = [p for p in sorted((tree / "skins").rglob("*.json")) if json.loads(p.read_text())["author"] == "Dana"]
+        for k, g in enumerate(groups):
+            path = dana[0].with_name(f"dana{k}.json") if k else dana[0]
+            e = json.loads(dana[0].read_text())
+            e.update(groupId=g, id=f"{900 + k:016x}")
+            path.write_text(json.dumps(e))
+        return tree
+
+    def fetch(self, pages, calls=None):
+        def fetch(url):
+            if calls is not None:
+                calls.append(url)
+            page = pages[url]
+            if isinstance(page, Exception):
+                raise page
+            return page if isinstance(page, tuple) else (url, page)
+        return fetch
+
+    def pages(self, profile, skin=None):
+        return {"https://deltastyles.com/skins/205": skin if skin is not None else self.skin_page(),
+                "https://deltastyles.com/user/42-Dana": profile}
+
+    def run(self, tree, fetch, api=None, number=135, **kw):
+        return pc.run_claim(ctx(form_body(names="Dana"), author="dana", number=number, **kw), api or FakeAPI(),
+                            run=FakeRun(), skins_dir=str(tree / "skins"), creators_dir=str(tree / "creators"),
+                            maintainers=MAINTAINERS, today="2026-11-10", prepare_image=fake_prepare, fetch=fetch)
+
+    def test_bio_linking_the_issue_completes(self, tree):
+        tree = self.tree_with_groups(tree)
+        calls = []
+        out = self.run(tree, self.fetch(self.pages(self.profile(f'see <a href="{self.ISSUE}">{self.ISSUE}</a>')), calls),
+                       event="issue_comment", comment_body="/verify", comment_author="dana")
+        assert out["outcome"] == "claimed" and out["method"] == "host"
+        assert written(tree, "dana")["claim"]["method"] == "host"
+        assert calls == ["https://deltastyles.com/skins/205", "https://deltastyles.com/user/42-Dana"]
+
+    @pytest.mark.parametrize("profile", [
+        profile.__func__(outside=f"<p>{ISSUE}</p>"),                                    # outside the bio
+        profile.__func__(bio=f"{ISSUE}0"),                                              # another issue
+        profile.__func__(bio=f"https://evil.example/{ISSUE[8:]}"),                       # inside another URL
+        profile.__func__(bio=f"https://github.com/{REPO}x/issues/135"),                 # another repo
+        f'<div class="about"><p>{ISSUE}</p></div>',                                     # no bio found
+    ])
+    def test_link_must_be_the_exact_issue_in_the_bio(self, tree, profile):
+        tree = self.tree_with_groups(tree)
+        assert self.run(tree, self.fetch(self.pages(profile)))["outcome"] == "needs_maintainer"
+
+    def test_other_issue_gets_self_verify_instructions_and_details_hint(self, tree):
+        tree = self.tree_with_groups(tree)
+        api = FakeAPI()
+        out = self.run(tree, self.fetch(self.pages(self.profile(self.ISSUE))), api=api, number=13)
+        assert out["outcome"] == "needs_maintainer"
+        text = api.comments()[0]
+        assert "https://deltastyles.com/user/42-Dana" in text and f"https://github.com/{REPO}/issues/13)" in text
+        assert "/verify" in text and "@dana, you can finish this yourself" in text
+        assert "**Bio**" in text and "**Socials**" in text
+
+    def test_a_commenter_link_is_not_the_uploader(self, tree):
+        tree = self.tree_with_groups(tree)
+        pages = self.pages(self.profile(self.ISSUE), skin=self.skin_page(uploader="7-Mallory"))
+        assert self.run(tree, self.fetch(pages))["outcome"] == "needs_maintainer"
+
+    @pytest.mark.parametrize("which", ["skin", "profile"])
+    def test_a_redirect_off_the_page_does_not_count(self, tree, which):
+        tree = self.tree_with_groups(tree)
+        pages = self.pages(self.profile(self.ISSUE))
+        url = "https://deltastyles.com/skins/205" if which == "skin" else "https://deltastyles.com/user/42-Dana"
+        pages[url] = ("https://evil.example/page", pages[url])
+        assert self.run(tree, self.fetch(pages))["outcome"] == "needs_maintainer"
+
+    def test_a_dead_skin_page_tries_the_next(self, tree):
+        tree = self.tree_with_groups(tree, groups=("deltastyles:205", "deltastyles:300"))
+        pages = self.pages(self.profile(self.ISSUE))
+        pages["https://deltastyles.com/skins/205"] = OSError("gone")
+        pages["https://deltastyles.com/skins/300"] = self.skin_page()
+        assert self.run(tree, self.fetch(pages))["outcome"] == "claimed"
+
+    def test_unreachable_host_goes_to_a_maintainer(self, tree):
+        tree = self.tree_with_groups(tree)
+        pages = self.pages(polite_http.HostBlocked("deltastyles.com", 403))
+        assert self.run(tree, self.fetch(pages))["outcome"] == "needs_maintainer"
+
+    def test_no_known_skin_page_goes_to_a_maintainer_without_fetching(self, tree):
+        calls = []
+        assert self.run(tree, self.fetch({}, calls))["outcome"] == "needs_maintainer" and calls == []
+
+    def test_filled_in_form_gets_no_details_hint(self):
+        form = pc.parse_form(form_body(bio="Hi", links="https://example.com", socials="discord: d",
+                                       avatar="https://example.com/a.png", banner="https://example.com/b.png"))
+        assert pc.details_hint(form) == []
+
+
+class TestDeltaStylesFetch:
+    def with_client(self, monkeypatch, responses):
+        client = FakeClient(responses)
+        monkeypatch.setattr(pc.polite_http, "get_client", lambda: client)
+        return client
+
+    def test_on_site_redirect_is_followed(self, monkeypatch):
+        c = self.with_client(monkeypatch, {
+            "https://deltastyles.com/skins/205": resp(status=301, location="/skins/205-r3bel"),
+            "https://deltastyles.com/skins/205-r3bel": resp(b"page")})
+        assert pc.fetch_page("https://deltastyles.com/skins/205") == ("https://deltastyles.com/skins/205-r3bel", "page")
+        assert all(kw["follow_redirects"] is False for _, kw in c.requested)
+
+    def test_off_site_redirect_is_never_requested(self, monkeypatch):
+        c = self.with_client(monkeypatch, {
+            "https://deltastyles.com/skins/205": resp(status=302, location="https://evil.example/x")})
+        with pytest.raises(ValueError):
+            pc.fetch_page("https://deltastyles.com/skins/205")
+        assert [u for u, _ in c.requested] == ["https://deltastyles.com/skins/205"]
+
+    def test_redirect_loop_stops(self, monkeypatch):
+        self.with_client(monkeypatch, {"https://deltastyles.com/a": resp(status=302, location="/a")})
+        with pytest.raises(ValueError):
+            pc.fetch_page("https://deltastyles.com/a")
+
+    @pytest.mark.parametrize("final,expected,same", [
+        ("https://deltastyles.com/skins/205-r3bel-x", "https://deltastyles.com/skins/205", True),
+        ("https://deltastyles.com/skins/2050-other", "https://deltastyles.com/skins/205", False),
+        ("https://deltastyles.com/skins/205/comments", "https://deltastyles.com/skins/205", False),
+        ("https://deltastyles.com/user/42-Dana", "https://deltastyles.com/user/42-Dana", True),
+        ("https://deltastyles.com/user/420-Dana", "https://deltastyles.com/user/42-Dana", False),
+        ("http://deltastyles.com/user/42-Dana", "https://deltastyles.com/user/42-Dana", False),
+    ])
+    def test_same_page(self, final, expected, same):
+        assert pc._same_page(final, expected) is same
+
+    def test_issue_link_allows_a_trailing_slash_only(self):
+        link = pc.issue_link_re(REPO, 135)
+        assert link.search(f"https://github.com/{REPO}/issues/135/")
+        assert not link.search(f"https://github.com/{REPO}/issues/135/../136")
+
+    def test_time_budget_sends_the_rest_to_a_maintainer(self, monkeypatch):
+        monkeypatch.setattr(pc, "DS_TIME_BUDGET", -1)
+        ok, notes, _ = pc.verify_deltastyles({"Dana": [{"groupId": "deltastyles:205"}]}, REPO, 135,
+                                             lambda url: pytest.fail("fetched past the deadline"))
+        assert not ok and "TimeoutError" in notes[0]
+
+
 class TestPolicyReview:
     def test_url_in_bio_routes_a_verified_claim_to_a_maintainer(self, tree):
         body = form_body(bio="Find me at https://example.com")
