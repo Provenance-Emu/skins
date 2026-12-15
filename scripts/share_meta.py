@@ -17,7 +17,6 @@ SITE_URL = "https://emuskins.com/"
 SITE_NAME = "EmuSkins"
 DOCS_DIR = Path(__file__).parent.parent / "docs"
 HOME_CARD = "cards/home.jpg"
-GA_MEASUREMENT_ID = "G-QDSX4RNMQ3"
 HOME_CARD_ALT = ("EmuSkins logo above the words Free Controller Skins for iPhone & iPad emulators, "
                  "with five skin previews")
 
@@ -83,13 +82,9 @@ def head_meta(*, title, description, path, image=HOME_CARD, image_alt=HOME_CARD_
 
 
 def ga_tags(indent="  "):
-    """Google Analytics 4 tags. The config lives in docs/js/ga.js, so the page
-    needs no inline script for it."""
-    lines = [
-        f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"></script>',
-        '<script src="/js/ga.js"></script>',
-    ]
-    return "".join(f"{indent}{line}\n" for line in lines)
+    """Google Analytics 4. docs/js/ga.js holds the measurement ID and loads
+    Google's tag on the live site only, so local runs and CI send no hits."""
+    return f'{indent}<script async src="/js/ga.js"></script>\n'
 
 
 def breadcrumb_jsonld(crumbs, indent="  "):
