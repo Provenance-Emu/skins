@@ -78,7 +78,13 @@ def head_meta(*, title, description, path, image=HOME_CARD, image_alt=HOME_CARD_
     ]
     if noindex:
         lines.append('<meta name="robots" content="noindex">')
-    return "".join(f"{indent}{line}\n" for line in lines)
+    return "".join(f"{indent}{line}\n" for line in lines) + ga_tags(indent)
+
+
+def ga_tags(indent="  "):
+    """Google Analytics 4. docs/js/ga.js holds the measurement ID and loads
+    Google's tag on the live site only, so local runs and CI send no hits."""
+    return f'{indent}<script async src="/js/ga.js"></script>\n'
 
 
 def breadcrumb_jsonld(crumbs, indent="  "):
