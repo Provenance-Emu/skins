@@ -40,8 +40,11 @@ def test_page_pins_every_cdn_script():
     assert urls, "the page loads pdf.js and JSZip from cdnjs"
     for url in urls:
         assert re.search(r"/\d+\.\d+\.\d+/", url), f"not pinned to an exact version: {url}"
-    # A classic <script> from a CDN carries an integrity hash.
+    # A classic <script> from a CDN carries an integrity hash. Google's analytics
+    # loader is the exception: it changes without a version, so it can't be pinned.
     for tag in re.findall(r"<script [^>]*src=\"https://[^>]+>", html):
+        if "https://www.googletagmanager.com/gtag/js" in tag:
+            continue
         assert 'integrity="sha' in tag, f"missing integrity: {tag}"
 
 

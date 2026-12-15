@@ -41,6 +41,9 @@ def page(*, current, file, title, description, heading, lede, body, scripts="", 
   <link rel="icon" href="../logo.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <meta name="theme-color" content="#FA3399">
+  <!-- Google Analytics 4 (G-QDSX4RNMQ3) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QDSX4RNMQ3"></script>
+  <script src="../js/ga.js"></script>
 </head>
 <body>
 
