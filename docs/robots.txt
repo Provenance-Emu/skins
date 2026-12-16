@@ -1,0 +1,6 @@
+# EmuSkins. Every page may be crawled, AI crawlers included; per-skin pages
+# for mature skins carry their own noindex. Agents: start at /llms.txt.
+User-agent: *
+Allow: /
+
+Sitemap: https://emuskins.com/sitemap.xml

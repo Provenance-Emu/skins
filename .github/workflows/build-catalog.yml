@@ -34,6 +34,8 @@ on:
       - "scripts/generate_share_cards.py"
       - "scripts/generate_skin_pages.py"
       - "scripts/generate_sitemap.py"
+      - "scripts/generate_llms.py"
+      - "scripts/check_links.py"
       - "scripts/generate_rss.py"
       - "scripts/share_meta.py"
       - "scripts/assets/**"
@@ -90,8 +92,30 @@ jobs:
         with:
           path: docs/
 
-  notify-failure:
+  # Every internal link in the site just built, so a page that links to
+  # one the build did not write (a 404) fails the run and opens the failure
+  # issue below. It runs beside the deploy, not before it.
+  link-check:
     needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/check_links.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/pages
+      - name: Check internal links
+        run: |
+          mkdir -p "$RUNNER_TEMP/site"
+          tar -xf "$RUNNER_TEMP/pages/artifact.tar" -C "$RUNNER_TEMP/site"
+          python3 scripts/check_links.py "$RUNNER_TEMP/site" | tee -a "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
+
+  notify-failure:
+    needs: [build, link-check]
     if: failure()
     runs-on: ubuntu-latest
     permissions:

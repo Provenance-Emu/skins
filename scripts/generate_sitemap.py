@@ -91,7 +91,28 @@ SYSTEM_LABELS = {
 }
 
 
+def skin_date(skin: dict) -> "str | None":
+    """YYYY-MM-DD a skin last changed: lastUpdated, else the day it was added."""
+    value = skin.get("lastUpdated") or skin.get("addedAt") or skin.get("submittedAt")
+    return str(value)[:10] if value else None
+
+
+def newest(skins) -> "str | None":
+    """The newest skin_date among skins (what a listing page shows changes with it)."""
+    return max((d for d in map(skin_date, skins) if d), default=None)
+
+
 def url_entry(loc, lastmod, changefreq, priority):
+    # lastmod is the day the page's content changed, never the build date:
+    # Google stops trusting a sitemap whose every lastmod is today.
+    if not lastmod:
+        return (
+            f"  <url>\n"
+            f"    <loc>{loc}</loc>\n"
+            f"    <changefreq>{changefreq}</changefreq>\n"
+            f"    <priority>{priority:.1f}</priority>\n"
+            f"  </url>"
+        )
     return (
         f"  <url>\n"
         f"    <loc>{loc}</loc>\n"
@@ -114,7 +135,7 @@ def main():
 
     # Mature skins have no listed pages (their skin pages are noindex).
     skins, mature_skins = split_mature(catalog.get("skins", []))
-    today = date.today().isoformat()
+    site_date = newest(skins) or date.today().isoformat()
     print(f"Total skins in catalog: {len(skins) + len(mature_skins)} ({len(mature_skins)} mature, not listed)")
 
     entries = []
@@ -139,7 +160,7 @@ def main():
     for page in main_pages:
         entries.append(url_entry(
             loc=BASE_URL + page,
-            lastmod=today,
+            lastmod=site_date if page in ("", "systems/", "authors/") else None,
             changefreq="daily",
             priority=1.0,
         ))
@@ -156,7 +177,7 @@ def main():
             continue
         entries.append(url_entry(
             loc=BASE_URL + f"systems/{code}.html",
-            lastmod=today,
+            lastmod=newest(sk_list),
             changefreq="weekly",
             priority=0.8,
         ))
@@ -164,19 +185,25 @@ def main():
     # Author pages — priority 0.8. One per creator with a listed skin
     # (generate_author_pages.py); redirect stubs for old alias slugs are left out.
     creators = creator_pages.load_profiles()
-    for slug in sorted(creator_pages.page_slugs(listed(skins), creators)):
+    by_creator = creator_pages.group_by_creator(listed(skins), creators)
+    for slug in sorted(by_creator):
         entries.append(url_entry(
             loc=BASE_URL + f"authors/{slug}.html",
-            lastmod=today,
+            lastmod=newest(by_creator[slug]),
             changefreq="weekly",
             priority=0.8,
         ))
 
     # Line pages (generate_line_pages.py) — priority 0.8: one design in many configurations
+    line_dates = {}
+    for skin in skins:
+        if skin.get("lineId"):
+            line_dates.setdefault(skin["lineId"], []).append(skin)
     for page in line_pages(catalog):
+        line_id = page[len("l/"):-len(".html")]
         entries.append(url_entry(
             loc=BASE_URL + page,
-            lastmod=today,
+            lastmod=newest(line_dates.get(line_id, [])),
             changefreq="weekly",
             priority=0.8,
         ))
@@ -188,7 +215,7 @@ def main():
             continue
         entries.append(url_entry(
             loc=BASE_URL + f"s/{skin_id}.html",
-            lastmod=today,
+            lastmod=skin_date(skin),
             changefreq="monthly",
             priority=0.6,
         ))
