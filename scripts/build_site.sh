@@ -18,6 +18,7 @@ python3 scripts/generate_author_pages.py
 python3 scripts/generate_skin_pages.py
 python3 scripts/generate_line_pages.py
 python3 scripts/generate_sitemap.py
+python3 scripts/generate_llms.py
 python3 scripts/generate_rss.py
 
 CSS_VER=$(md5sum docs/style.css | cut -c1-8)

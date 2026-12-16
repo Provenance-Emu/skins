@@ -5,7 +5,7 @@ set -euo pipefail
 generated=(
   docs/catalog.json docs/catalog.min.json catalog.json added-dates.json
   badge-dates.json count-holds.json docs/creators.json docs/creators/
-  docs/cards/ docs/s/ docs/systems/ docs/authors/ docs/sitemap.xml docs/feed.xml
+  docs/cards/ docs/s/ docs/l/ docs/lines/ docs/systems/ docs/authors/ docs/sitemap.xml docs/llms.txt docs/feed.xml
   docs/index.html docs/submit.html docs/retroarch.html docs/edit.html
 )
 git config user.name 'github-actions[bot]'

@@ -99,7 +99,7 @@ python3 scripts/merge_variants.py
 - `docs/l/*.html` — built by `generate_line_pages.py` (one per skin line)
 - `docs/lines/*.json` — built by `build_catalog.py`: one line and its members, for the line page
 - `docs/cards/**/*.jpg` — built by `generate_share_cards.py`
-- `docs/feed.xml`, `docs/sitemap.xml` — built by respective generators
+- `docs/feed.xml`, `docs/sitemap.xml`, `docs/llms.txt` — built by `generate_rss.py`, `generate_sitemap.py` (each URL's `lastmod` is its newest skin's `lastUpdated`/`addedAt`, never the build date) and `generate_llms.py`. `docs/robots.txt` and `docs/favicon.ico` are hand-maintained
 - `thumbnails/*.png` — built by `generate_thumbnails.py`
 - `link-health.json` — written by `link_health.py` and `repack_skins.py`
 
@@ -166,7 +166,7 @@ Overview, tutorial, examples, playground and the schema reference, under the sit
 
 ### CI/CD Workflows (`.github/workflows/`)
 
-- **build-catalog.yml** — rebuilds catalog + static pages on push to main
+- **build-catalog.yml** — rebuilds catalog + static pages on push to main; its `link-check` job runs `scripts/check_links.py` over the deployed artifact (every internal href/src/og:image must resolve; ~20 s for the whole site, where htmlproofer took 8+ minutes) and a failure opens the workflow-failure issue
 - **process-submission.yml** — processes skin submissions from GitHub Issues
 - **crawl-sources.yml** — weekly Monday 3am UTC crawl of external sources
 - **dispute.yml** — on the `disputed`/`resolved` label of a `content-report` issue, runs `disputed.py`, pushes `disputed.json` and dispatches the catalog build
