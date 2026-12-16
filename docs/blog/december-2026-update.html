@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9,197 skins, and what EmuSkins does besides list them — EmuSkins</title>
+  <meta name="description" content="EmuSkins indexes 9,197 controller skins from 158 authors across 24 systems. What changed since March: format 2.0, an in-browser editor, a RetroArch converter, creator profiles and self-serve removal.">
+  <link rel="canonical" href="https://emuskins.com/blog/december-2026-update.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="EmuSkins">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="9,197 skins, and what EmuSkins does besides list them — EmuSkins">
+  <meta property="og:description" content="EmuSkins indexes 9,197 controller skins from 158 authors across 24 systems. What changed since March: format 2.0, an in-browser editor, a RetroArch converter, creator profiles and self-serve removal.">
+  <meta property="og:url" content="https://emuskins.com/blog/december-2026-update.html">
+  <meta property="og:image" content="https://emuskins.com/cards/home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="9,197 skins, and what EmuSkins does besides list them — EmuSkins">
+  <meta name="twitter:description" content="EmuSkins indexes 9,197 controller skins from 158 authors across 24 systems. What changed since March: format 2.0, an in-browser editor, a RetroArch converter, creator profiles and self-serve removal.">
+  <meta name="twitter:image" content="https://emuskins.com/cards/home.jpg">
+  <link rel="stylesheet" href="../style.css?v=24fe728e">
+  <link rel="icon" href="../logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="EmuSkins" href="../feed.xml">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "9,197 skins, and what EmuSkins does besides list them", "description": "EmuSkins indexes 9,197 controller skins from 158 authors across 24 systems. What changed since March: format 2.0, an in-browser editor, a RetroArch converter, creator profiles and self-serve removal.", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Person", "name": "Joe Mattiello", "url": "https://joemattiello.dev"}, "publisher": {"@type": "Organization", "name": "EmuSkins", "url": "https://emuskins.com/"}, "mainEntityOfPage": "https://emuskins.com/blog/december-2026-update.html"}</script>
+  <!-- Google Analytics 4 (G-QDSX4RNMQ3) -->
+  <script async src="../js/ga.js"></script>
+  <style>
+    .post { max-width: 760px; margin: 0 auto; padding: 8px 20px 48px; line-height: 1.65; }
+    .post h2 { margin: 32px 0 12px; }
+    .post p, .post ul { margin: 0 0 16px; }
+    .post ul { padding-left: 22px; }
+    .post li { margin-bottom: 6px; }
+    .post .meta { opacity: .7; font-size: 14px; }
+    .post-list { list-style: none; padding: 0; }
+    .post-list li { margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo" title="EmuSkins home"><img src="../logo.svg" alt="" width="28" height="28"><b>Emu<span>Skins</span></b></a>
+    <div class="nav-links">
+      <a href="../index.html">Browse</a>
+      <a href="../systems/index.html">Systems</a>
+      <a href="../authors/index.html">Authors</a>
+      <a href="../submit.html">Submit</a>
+      <a href="../format/">Create</a>
+      <a href="https://wiki.provenance-emu.com/info/skins-guide" target="_blank">Docs</a>
+      <a href="https://github.com/Provenance-Emu/skins" target="_blank" class="nav-cta">GitHub</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="padding-bottom: 24px;">
+  <h1>9,197 skins, and what EmuSkins does besides list them</h1>
+  <p class="meta"><a href="index.html">Blog</a> · <time datetime="2026-12-16">December 16, 2026</time> · Joe Mattiello</p>
+</div>
+
+<article class="post">
+<p>The skin catalog went up in March as a page on provenance-emu.com. It moved to its own domain, and today it lists 9,197 skins from 158 authors across 24 systems. 5,102 of those are MAME arcade layouts and 2,319 are Genesis, so the count leans hard on two prolific sources (the next biggest system, DS, has 412). 7,937 are <code>.manicskin</code> files and 1,248 are <code>.deltaskin</code>.</p>
+
+<p>Provenance, <a href="https://icube-emu.com">iCube</a> and <a href="https://ifly-emu.com">iFly</a> read the same <code>catalog.json</code> for their in-app skin browsers, and Provenance 3.4.0 loads it from emuskins.com first. Every file also installs in Delta and Manic EMU.</p>
+
+<h2>Variant families</h2>
+<p>A lot of skins come in sets: one design in several colors, or a portrait and a landscape build. Listed one by one, a single set could fill a page. Skins that share a <code>groupId</code> now show as one card with the variants inside it, 535 families so far, and Provenance offers Install All for a family.</p>
+
+<h2>Tools that run in the page</h2>
+<ul>
+  <li><a href="../edit.html">Edit a skin</a>: move and resize buttons and screens on a device frame, change the fields and artwork, download the result.</li>
+  <li><a href="../retroarch.html">Convert a skin to a RetroArch overlay</a>: a <code>.cfg</code> plus PNG images, zipped. Inside Provenance there's a Send to RetroArch button that does the same and asks where to save it.</li>
+  <li><a href="../format/">Skin format 2.0</a>: one <code>skin.json</code> that each app lays out per device, instead of one hand-placed layout per screen size. Tutorial, examples, a live playground and the schema reference. iCube and iFly already draw 2.0 skins with service panels (arcade Coin, Service and Test; Triforce).</li>
+</ul>
+<p>None of these upload your file anywhere. The work happens in your browser.</p>
+
+<h2>Creators</h2>
+<p>Every author gets a page, built from the catalog. If the skins are yours, <a href="https://github.com/Provenance-Emu/skins/issues/new?template=claim-profile.yml">claim the profile</a>: a bot checks the skins are yours and publishes your bio, avatar and links. Badges come from rules computed on each catalog build, never by hand. Unclaimed profiles get the first-release and systems badges; claiming unlocks the rest.</p>
+<p>If you'd rather not be listed, <a href="https://github.com/Provenance-Emu/skins#remove-your-skins">remove your repo</a> yourself. Opening the form from the account that owns the repo is the proof, and the skins come out without waiting for a maintainer. A copied skin can be reported as disputed; it stays listed but stops counting toward the copier's stats.</p>
+
+<h2>Submitting</h2>
+<p>Paste a link on <a href="../submit.html">the submit page</a> and a bot opens the pull request, usually inside a minute. If you keep a repo of skins, register it once and the weekly crawler picks up new files as you push them.</p>
+
+<h2>Known gaps</h2>
+<p>Google Drive and GitHub release downloads can't be loaded straight into the editor or converter (those hosts don't allow it), so download the file and drop it in. Questions and bug reports go to <a href="https://github.com/Provenance-Emu/skins/issues">GitHub issues</a> or the <a href="https://discord.gg/provenance">Discord</a>.</p>
+</article>
+
+
+<footer>
+  <p>
+    <a href="https://provenance-emu.com" target="_blank">Provenance</a> ·
+    <a href="https://icube-emu.com" target="_blank">iCube</a> ·
+    <a href="https://ifly-emu.com" target="_blank">iFly</a> ·
+    <a href="../index.html">Browse Skins</a> ·
+    <a href="https://github.com/Provenance-Emu/skins" target="_blank">GitHub</a> ·
+    <a href="https://github.com/Provenance-Emu/skins#remove-your-skins" target="_blank">Remove your skins</a> ·
+    <a href="https://discord.gg/provenance" target="_blank">Discord</a> ·
+    <a href="https://wiki.provenance-emu.com" target="_blank">Wiki</a>
+  </p>
+  <p style="margin-top:8px;font-size:12px">EmuSkins is run by the team behind Provenance, iCube and iFly. Skins are made by their authors. Not affiliated with Delta, Manic EMU, DeltaStyles or RetroArch.</p>
+</footer>
+</body>
+</html>
