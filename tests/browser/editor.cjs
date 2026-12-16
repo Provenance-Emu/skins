@@ -48,6 +48,9 @@ async function run(name, engine) {
     viewport: { width: 1280, height: 900 },
     serviceWorkers: "block",
   });
+  // The home page fetches creators.json when idle; the test leaves for the editor right away, and WebKit
+  // reports the aborted fetch as a page error. Answer it, as the other browser tests do.
+  await context.route("**/creators.json", route => route.fulfill({ json: { creators: [] } }));
   const page = await context.newPage();
   const errors = [];
   page.on("pageerror", e => errors.push(e.message));
