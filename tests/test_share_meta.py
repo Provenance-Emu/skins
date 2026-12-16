@@ -231,3 +231,128 @@ def test_skin_page_nav_links_resolve():
     assert "../authors/index.html" in hrefs
     for href in hrefs:
         assert (ROOT / "docs" / "s" / href).resolve().exists(), href
+
+
+# --- Share cards for skins, families and lines -------------------------------
+
+THUMB_BASE = "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/"
+
+
+def _card_skin(i, **extra):
+    """A catalog skin whose thumbnail is a real file in thumbnails/."""
+    name = sorted((ROOT / "thumbnails").glob("*.png"))[i].name
+    return dict(SKINS[i % len(SKINS)], id=f"card{i:012x}", name=f"Card Skin {i}", thumbnailURL=THUMB_BASE + name, **extra)
+
+
+@pytest.fixture
+def card_docs(tmp_path, monkeypatch):
+    """An empty docs/ for cards, so a page is generated against known card files."""
+    import share_meta
+    monkeypatch.setattr(share_meta, "DOCS_DIR", tmp_path)
+    return tmp_path
+
+
+def check_card_page(html, docs, expected_url, expected_card):
+    """check_page for a page whose card sits in a temporary docs/."""
+    p = parse(html)
+    assert not [k for k in REQUIRED if not p.meta.get(k)]
+    assert p.canonical == p.meta["og:url"] == expected_url
+    assert p.meta["twitter:card"] == "summary_large_image"
+    assert p.meta["og:image"] == p.meta["twitter:image"] == SITE_URL + expected_card
+    assert p.meta["og:image:type"] == "image/jpeg"
+    card = docs / expected_card
+    assert card.stat().st_size <= MAX_BYTES
+    with Image.open(card) as im:
+        assert im.size == (1200, 630) == (int(p.meta["og:image:width"]), int(p.meta["og:image:height"]))
+        assert im.mode == "RGB"
+    return p
+
+
+def test_skin_with_own_card_gets_large_preview(card_docs):
+    import generate_share_cards as cards
+    import generate_skin_pages as skin_pages
+    skin = _card_skin(0)
+    cards.write_skin_cards([skin], cards_dir=card_docs / "cards")
+    html = skin_pages.generate_skin_page(skin, system_pages={"snes"}, author_pages=set())
+    p = check_card_page(html, card_docs, SITE_URL + f"s/{skin['id']}.html", f"cards/skins/{skin['id']}.jpg")
+    assert "Card Skin 0" in p.meta["og:image:alt"]
+
+
+def test_variants_share_one_family_card(card_docs):
+    import generate_share_cards as cards
+    import generate_skin_pages as skin_pages
+    from share_meta import family_card_path
+    group = "deltastyles:464"  # real groupIds hold characters a file name can't
+    family = [_card_skin(i, groupId=group, groupOrder=i, variantLabel=f"V{i}") for i in range(3)]
+    lone = _card_skin(3)
+    cards.write_skin_cards(family + [lone], cards_dir=card_docs / "cards")
+    rel = family_card_path(group)
+    assert re.fullmatch(r"cards/families/[0-9a-f]{16}\.jpg", rel)
+    assert sorted(f.name for f in (card_docs / "cards" / "skins").iterdir()) == [f"{lone['id']}.jpg"]
+    for member in family:
+        html = skin_pages.generate_skin_page(member, system_pages=set(), author_pages=set(), siblings=family)
+        p = check_card_page(html, card_docs, SITE_URL + f"s/{member['id']}.html", rel)
+        assert "variants" in p.meta["og:image:alt"]
+
+
+def test_mature_skin_page_never_shows_a_card(card_docs):
+    import generate_share_cards as cards
+    import generate_skin_pages as skin_pages
+    from share_meta import skin_card_path
+    skin = _card_skin(0)
+    cards.write_skin_cards([skin], cards_dir=card_docs / "cards")
+    assert (card_docs / skin_card_path(skin["id"])).exists()  # as if it was tagged mature after its card was made
+    (card_docs / "cards").joinpath("home.jpg").write_bytes((ROOT / "docs" / "cards" / "home.jpg").read_bytes())
+    html = skin_pages.generate_skin_page(dict(skin, tags=["mature"]), system_pages=set(), author_pages=set())
+    p = parse(html)
+    assert p.meta["og:image"] == SITE_URL + "cards/home.jpg"
+    assert "Card Skin" not in p.meta["og:title"]
+
+
+def test_skin_cards_skip_what_has_no_picture_and_drop_stale_ones(card_docs):
+    import generate_share_cards as cards
+    stale = card_docs / "cards" / "skins" / "gone.jpg"
+    stale.parent.mkdir(parents=True)
+    stale.write_bytes(b"old")
+    third_party = dict(SKINS[1], id="thirdparty", thumbnailURL="https://example.com/t.png")
+    cards.write_skin_cards([_card_skin(0), third_party], cards_dir=card_docs / "cards")
+    assert sorted(f.name for f in stale.parent.iterdir()) == [f"{_card_skin(0)['id']}.jpg"]
+
+
+def test_card_plan_groups_listed_variants():
+    from generate_share_cards import plan_skin_cards
+    skins = [
+        {"id": "a2", "groupId": "g", "groupOrder": 2}, {"id": "a1", "groupId": "g", "groupOrder": 1},
+        {"id": "b", "groupId": "alone"},  # its siblings are hidden (mature or samples): a card of its own
+        {"id": "c"},
+    ]
+    singles, families = plan_skin_cards(skins)
+    assert sorted(singles) == ["b", "c"]
+    assert [m["id"] for m in families["g"]] == ["a1", "a2"]
+
+
+def test_strip_shows_the_range_of_a_family():
+    from generate_share_cards import spread
+    assert spread(list(range(41)), 5) == [0, 10, 20, 30, 40]
+    assert spread([1, 2, 3], 5) == [1, 2, 3]
+
+
+@pytest.mark.parametrize("name", [
+    "Indigo",
+    "Kawapad Starter Pack \u2014 Big Buttons XL + Photo Background (GBA) \u2014 Kawapad-Big Buttons XL",
+    "Supercalifragilisticexpialidocious" * 3,
+])
+def test_skin_name_fits_square_crop(name):
+    from generate_share_cards import SAFE_WIDTH, fit_title
+    f, lines = fit_title(name)
+    assert 1 <= len(lines) <= 2
+    assert all(f.getlength(line) <= SAFE_WIDTH for line in lines)
+
+
+def test_skin_card_with_every_part_is_valid():
+    """Two-line name, credit, variants note and three previews: the fullest card still has room for its tiles."""
+    import generate_share_cards as cards
+    previews = [Image.open(p) for p in sorted((ROOT / "thumbnails").glob("*.png"))[:3]]
+    img = cards.render_skin_card("A Skin Name Long Enough To Need Two Lines On The Card", "Game Boy Advance skin by Someone",
+                                 previews, "Includes Jet, Platinum and Spice")
+    assert img.size == (1200, 630)

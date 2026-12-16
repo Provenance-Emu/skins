@@ -98,3 +98,18 @@ def test_line_badge():
     assert family_cards.line_badge(LINE) == "6 layouts · 2 colours"
     no_colour = {**LINE, "axes": [a for a in LINE["axes"] if a["role"] != "colour"], "layoutCount": 1}
     assert family_cards.line_badge(no_colour) == "1 layout"
+
+
+def test_line_page_uses_its_own_card_when_there_is_one(tmp_path, monkeypatch):
+    import share_meta
+    from generate_share_cards import render_strip_card, save_card
+    from PIL import Image
+    thumb = Image.open(sorted((Path(__file__).parent.parent / "thumbnails").glob("*.png"))[0])
+    save_card(render_strip_card(LINE["name"], "MAME skins by Designer", family_cards.line_badge(LINE), [thumb] * 5),
+              tmp_path / share_meta.line_card_path(LINE["id"]))
+    monkeypatch.setattr(share_meta, "DOCS_DIR", tmp_path)
+    html = lp.generate_line_page(LINE, members()[0])
+    card = SITE_URL + f"cards/lines/{LINE['id']}.jpg"
+    assert f'<meta property="og:image" content="{card}">' in html
+    assert '<meta name="twitter:card" content="summary_large_image">' in html
+    assert '<meta property="og:image:width" content="1200">' in html

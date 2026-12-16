@@ -99,6 +99,7 @@ python3 scripts/merge_variants.py
 - `docs/l/*.html` — built by `generate_line_pages.py` (one per skin line)
 - `docs/lines/*.json` — built by `build_catalog.py`: one line and its members, for the line page
 - `docs/cards/**/*.jpg` — built by `generate_share_cards.py`
+- `docs/cards/skins/*.jpg`, `docs/cards/families/*.jpg`, `docs/cards/lines/*.jpg` — the same script: one card per skin that stands alone, one per family (two or more listed skins sharing a `groupId`; every member's page uses it, the file is named by a hash of the `groupId`) and one per skin line. They are drawn from `thumbnails/` in the repo, never downloaded (release downloads count as views). A variant has no card of its own on purpose: one each would add about half a gigabyte to the site. `share_meta.skin_page_card()` picks a skin page's card; a page with no card keeps its small thumbnail preview, and a mature skin's page never names one
 - `docs/feed.xml`, `docs/sitemap.xml`, `docs/llms.txt` — built by `generate_rss.py`, `generate_sitemap.py` (each URL's `lastmod` is its newest skin's `lastUpdated`/`addedAt`, never the build date) and `generate_llms.py`. `docs/robots.txt` and `docs/favicon.ico` are hand-maintained
 - `thumbnails/*.png` — built by `generate_thumbnails.py`
 - `link-health.json` — written by `link_health.py` and `repack_skins.py`
