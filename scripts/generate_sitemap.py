@@ -133,6 +133,8 @@ def main():
         "format/reference.html",
         "systems/",
         "authors/",
+        "blog/",
+        "blog/december-2026-update.html",
     ]
     for page in main_pages:
         entries.append(url_entry(
