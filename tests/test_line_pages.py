@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 import family_cards
 import generate_line_pages as lp
 import generate_sitemap
-from share_meta import SITE_URL
+from share_meta import SITE_URL, line_card_path
 from .test_share_meta import check_page
 
 CASES = json.loads((Path(__file__).parent.parent / "fixtures" / "lines" / "resolve-cases.json").read_text())
@@ -101,13 +101,12 @@ def test_line_badge():
 
 
 def test_line_page_uses_its_own_card_when_there_is_one(tmp_path, monkeypatch):
-    import share_meta
     from generate_share_cards import render_strip_card, save_card
     from PIL import Image
     thumb = Image.open(sorted((Path(__file__).parent.parent / "thumbnails").glob("*.png"))[0])
     save_card(render_strip_card(LINE["name"], "MAME skins by Designer", family_cards.line_badge(LINE), [thumb] * 5),
-              tmp_path / share_meta.line_card_path(LINE["id"]))
-    monkeypatch.setattr(share_meta, "DOCS_DIR", tmp_path)
+              tmp_path / line_card_path(LINE["id"]))
+    monkeypatch.setattr("share_meta.DOCS_DIR", tmp_path)
     html = lp.generate_line_page(LINE, members()[0])
     card = SITE_URL + f"cards/lines/{LINE['id']}.jpg"
     assert f'<meta property="og:image" content="{card}">' in html

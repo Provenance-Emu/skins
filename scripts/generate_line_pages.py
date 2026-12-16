@@ -30,7 +30,7 @@ from generate_skin_pages import (  # noqa: E402
     PAGE_CSS, file_ext, install_hint, own_thumbnail, system_label,
 )
 from generate_system_pages import FOOTER, INSTALL_JS, apps_phrase  # noqa: E402
-from share_meta import SITE_URL, breadcrumb_jsonld, head_meta, line_card, system_card  # noqa: E402
+from share_meta import breadcrumb_jsonld, head_meta, line_card, system_card  # noqa: E402
 
 REPO_ROOT = SCRIPTS_DIR.parent
 CATALOG_PATH = REPO_ROOT / "docs" / "catalog.json"

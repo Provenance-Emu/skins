@@ -24,7 +24,7 @@ import generate_author_pages as authors  # noqa: E402
 import generate_system_pages as systems  # noqa: E402
 from generate_share_cards import MAX_BYTES  # noqa: E402
 from generate_sitemap import BASE_URL  # noqa: E402
-from share_meta import SITE_URL  # noqa: E402
+from share_meta import SITE_URL, family_card_path, skin_card_path  # noqa: E402
 
 REQUIRED = [
     "description", "og:type", "og:site_name", "og:title", "og:description", "og:url",
@@ -247,8 +247,7 @@ def _card_skin(i, **extra):
 @pytest.fixture
 def card_docs(tmp_path, monkeypatch):
     """An empty docs/ for cards, so a page is generated against known card files."""
-    import share_meta
-    monkeypatch.setattr(share_meta, "DOCS_DIR", tmp_path)
+    monkeypatch.setattr("share_meta.DOCS_DIR", tmp_path)
     return tmp_path
 
 
@@ -281,7 +280,6 @@ def test_skin_with_own_card_gets_large_preview(card_docs):
 def test_variants_share_one_family_card(card_docs):
     import generate_share_cards as cards
     import generate_skin_pages as skin_pages
-    from share_meta import family_card_path
     group = "deltastyles:464"  # real groupIds hold characters a file name can't
     family = [_card_skin(i, groupId=group, groupOrder=i, variantLabel=f"V{i}") for i in range(3)]
     lone = _card_skin(3)
@@ -298,7 +296,6 @@ def test_variants_share_one_family_card(card_docs):
 def test_mature_skin_page_never_shows_a_card(card_docs):
     import generate_share_cards as cards
     import generate_skin_pages as skin_pages
-    from share_meta import skin_card_path
     skin = _card_skin(0)
     cards.write_skin_cards([skin], cards_dir=card_docs / "cards")
     assert (card_docs / skin_card_path(skin["id"])).exists()  # as if it was tagged mature after its card was made
