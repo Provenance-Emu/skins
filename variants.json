@@ -20755,6 +20755,16 @@
       "iphone-portrait"
     ]
   },
+  "3ebb61b5dbd51424": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror/3ebb61b5dbd51424.manicskin",
+    "variants": [],
+    "dualScreen": true,
+    "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "3ed5109c02200144": {
     "url": "https://deltastyles.com/files/skins/741/lilrad_flat_dark_sd_fitted_nes.deltaskin",
     "variants": [],
@@ -60969,6 +60979,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "b56cd0a441456878": {
+    "url": "https://drive.google.com/uc?export=download&id=1YaETIm_7ulBo_8P7T0_1nYXAxGRN4IcW",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "b574ee83065b3f79": {
