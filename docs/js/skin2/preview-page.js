@@ -30,7 +30,9 @@ export function pullPreviewURL(number, file) {
 }
 
 /** Fills the layout picker and draws the first layout. `previews` maps a layout
-    key to its canvas, or to a function that draws it when the layout is picked. */
+    key to its canvas, or to a function that draws it when the layout is picked.
+    Resolves to false when the first layout could not be drawn: the picker stays,
+    with the reason in the status line, so another layout can still be picked. */
 async function renderPicker(panel, previews, names = layouts, first = names[0]?.[0]) {
   const layout = panel.querySelector("select");
   const output = panel.querySelector("[data-preview-output]");
@@ -39,29 +41,38 @@ async function renderPicker(panel, previews, names = layouts, first = names[0]?.
   async function show() {
     const key = layout.value;
     const preview = previews.get(key);
-    if (!preview) return;
+    if (!preview) return true;
     const ticket = ++drawing;
-    const canvas = typeof preview === "function" ? await preview() : preview;
-    if (ticket !== drawing || layout.onchange !== change) return;
-    const name = names.find(([name]) => name === key)[1];
-    canvas.dataset.layout = key;
-    canvas.setAttribute("role", "img");
-    canvas.setAttribute("aria-label", name + " controller layout");
-    canvas.style.cssText = "display:block;width:auto;max-width:100%;height:auto;max-height:68vh;margin:1rem auto;object-fit:contain";
-    output.replaceChildren(canvas);
+    // A draw that ends after another layout was picked, or after the picker was
+    // handed to another skin, leaves the page alone whether it worked or failed.
+    const current = () => ticket === drawing && layout.onchange === change;
+    try {
+      const canvas = typeof preview === "function" ? await preview() : preview;
+      if (!current()) return true;
+      const name = names.find(([name]) => name === key)[1];
+      canvas.dataset.layout = key;
+      canvas.setAttribute("role", "img");
+      canvas.setAttribute("aria-label", name + " controller layout");
+      canvas.style.cssText = "display:block;width:auto;max-width:100%;height:auto;max-height:68vh;margin:1rem auto;object-fit:contain";
+      output.replaceChildren(canvas);
+      return true;
+    } catch (error) {
+      if (current()) {
+        output.replaceChildren();
+        status.textContent = error.message || "Could not draw this layout.";
+      }
+      return false;
+    }
   }
   const change = () => {
     status.textContent = "";
-    show().catch((error) => {
-      output.replaceChildren();
-      status.textContent = error.message || "Could not draw this layout.";
-    });
+    void show();
   };
   layout.replaceChildren(...names.map(([key, name]) => new Option(name, key)));
   layout.value = first;
   layout.onchange = change;
   layout.closest("label").hidden = false;
-  await show();
+  return show();
 }
 
 const classicWords = { iphone: "iPhone", ipad: "iPad", tv: "TV", edgeToEdge: "edge-to-edge", splitView: "Split View", stageManager: "Stage Manager" };
@@ -114,8 +125,8 @@ export function attachToolPreview(panel, { read, source }) {
     try {
       const previews = await renderArchivePreviews(await read(), renderOptions);
       if (panel.ontoggle !== toggle) return;
-      await renderPicker(panel, previews);
-      if (panel.ontoggle === toggle) status.textContent = "";
+      const drawn = await renderPicker(panel, previews);
+      if (drawn && panel.ontoggle === toggle) status.textContent = "";
     } catch (error) {
       if (panel.ontoggle === toggle) {
         status.textContent = error.message || "Could not draw this skin.";
@@ -223,8 +234,8 @@ if (page) {
     try {
       const { previews, names, first } = await load();
       if (ticket !== request) return;
-      await renderPicker(page, previews, names, first);
-      if (ticket === request) status.textContent = "";
+      const drawn = await renderPicker(page, previews, names, first);
+      if (drawn && ticket === request) status.textContent = "";
     } catch (error) {
       if (ticket !== request) return;
       clearPreview();

@@ -5,6 +5,8 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 
 import skin_lines
@@ -252,6 +254,19 @@ def test_load_rules_reports_bad_files(tmp_path):
     assert len(problems) == 4
     for name in ("broken.json", "noaxes.json", "badas.json", "baddefault.json"):
         assert any(name in p for p in problems), name
+
+
+@pytest.mark.parametrize("key, value", [
+    ("id", "../pad"), ("id", "a/b"), ("id", "Pad"), ("id", "pad.v2"), ("id", "pad\n"),
+    ("creator", "../a"), ("creator", "a b"), ("creator", "x" * 51),
+])
+def test_load_rules_rejects_ids_that_are_not_slugs(tmp_path, key, value):
+    """The creator and id become file names, so only slug characters get through."""
+    tmp_path = rules_dir(tmp_path)
+    (tmp_path / "bad.json").write_text(json.dumps({"lines": [{**RULES, key: value}]}))
+    rules, problems = skin_lines.load_rules(str(tmp_path))
+    assert rules == []
+    assert len(problems) == 1 and f"`{key}` must be lowercase" in problems[0]
 
 
 def test_load_rules_reports_duplicate_line_ids(tmp_path):

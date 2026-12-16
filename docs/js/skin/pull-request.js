@@ -156,11 +156,14 @@ export async function loadPull(number, opts = {}) {
   }));
   // An archive an entry already downloads is that entry's skin, not a second one.
   const listed = new Set(entries.map(item => item.source));
+  // A loose file has no tags to read. Beside a mature entry it may be a second copy
+  // of that skin, so every loose file of such a pull request gets the warning too.
+  const mature = entries.some(item => item.mature);
   const archives = archivePaths
-    .map(path => ({ kind: "archive", path, name: baseName(path), source: rawURL(pull.headRepo, sha, path) }))
+    .map(path => ({ kind: "archive", path, name: baseName(path), mature, source: rawURL(pull.headRepo, sha, path) }))
     .filter(item => !listed.has(item.source));
   const sources = sourcePaths.map(path => ({
-    kind: "source", path, name: path.split("/").slice(-2, -1)[0] || "skin.json", source: rawURL(pull.headRepo, sha, path),
+    kind: "source", path, name: path.split("/").slice(-2, -1)[0] || "skin.json", mature, source: rawURL(pull.headRepo, sha, path),
   }));
 
   const total = entryPaths.length + archives.length + sources.length;
