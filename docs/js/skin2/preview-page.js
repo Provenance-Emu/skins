@@ -32,7 +32,9 @@ export function pullPreviewURL(number, file) {
 /** Fills the layout picker and draws the first layout. `previews` maps a layout
     key to its canvas, or to a function that draws it when the layout is picked.
     Resolves to false when the first layout could not be drawn: the picker stays,
-    with the reason in the status line, so another layout can still be picked. */
+    with the reason in the status line, so another layout can still be picked.
+    Also false when another layout was picked before the first one finished: the
+    status line then belongs to that layout, and the caller leaves it alone. */
 async function renderPicker(panel, previews, names = layouts, first = names[0]?.[0]) {
   const layout = panel.querySelector("select");
   const output = panel.querySelector("[data-preview-output]");
@@ -48,7 +50,7 @@ async function renderPicker(panel, previews, names = layouts, first = names[0]?.
     const current = () => ticket === drawing && layout.onchange === change;
     try {
       const canvas = typeof preview === "function" ? await preview() : preview;
-      if (!current()) return true;
+      if (!current()) return false;
       const name = names.find(([name]) => name === key)[1];
       canvas.dataset.layout = key;
       canvas.setAttribute("role", "img");
