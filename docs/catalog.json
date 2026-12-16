@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "lastUpdated": "2026-12-15T01:40:21Z",
-  "totalSkins": 9196,
+  "lastUpdated": "2026-12-16T00:23:21Z",
+  "totalSkins": 9197,
   "heldDownloadURLHashes": [
     "016441375caa242e393f733b764eebbfff79bd5bed0f35f17a7773af3217bf46",
     "0191b0041bfab75a9af01d4d7f3d449eaf609b2e42fc69dc40fb54c0b885e7b3",
@@ -105,7 +105,6 @@
     "a237b328f8f1ff15ee2475446c2fdd6420d473bb0c2f84e1570c385e396f9762",
     "a36ea9672e6ca71ff901c7beb4d0cfc4090031f7c418cc917760a400d0fad480",
     "a37c6e444def120d7ce5770a15fd30661ab0224565528a2149cb06ac8ef310ab",
-    "a50697e3a1c15c9eb727ea4a8eb90979fe6b2a0daf8058699c4e5ca9eac22efa",
     "a618549c3f5f746b5424782cb17c9c6c117335edf24e2975eeb501c7aa7ce8a7",
     "a7fa2a23edb3bddb081a901599c517c45057a5756377b8c4935b833dc354e447",
     "a839173f77da99ae2f6fd0746153b594d7778d18e25b4a8c961b89e41716b5b9",
@@ -3452,7 +3451,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 447,
+      "downloadCount": 481,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -3484,7 +3483,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 240,
+      "downloadCount": 246,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -3870,7 +3869,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 466,
+      "downloadCount": 476,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -4080,7 +4079,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 397,
+      "downloadCount": 409,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -4286,7 +4285,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 290,
+      "downloadCount": 300,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -5184,7 +5183,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 271,
+      "downloadCount": 279,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -5968,7 +5967,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 958,
+      "downloadCount": 963,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -6788,7 +6787,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 1000,
+      "downloadCount": 1006,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -7062,7 +7061,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 137,
+      "downloadCount": 143,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -7582,7 +7581,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 135,
+      "downloadCount": 140,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -8805,7 +8804,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 127,
+      "downloadCount": 134,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -9018,7 +9017,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 125,
+      "downloadCount": 131,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -9371,6 +9370,32 @@
       "author": "HoriZon",
       "gameTypeIdentifier": null,
       "version": null,
+      "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/30083131f7f90a08.png",
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:123",
+      "groupOrder": 1,
+      "name": "HZN-gba-classic-purple",
+      "downloadURL": "https://deltastyles.com/files/skins/HZN-gba-classic-purple.deltaskin",
+      "systems": [
+        "gba"
+      ],
+      "source": "deltastyles.com",
+      "id": "30083131f7f90a08",
+      "addedAt": "2026-04-02",
+      "creator": "horizon"
+    },
+    {
+      "author": "HoriZon",
+      "gameTypeIdentifier": null,
+      "version": null,
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/9dfc3b10abaecc7d.png",
       "screenshotURLs": [
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/9dfc3b10abaecc7d-landscape.png"
@@ -9413,7 +9438,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 126,
+      "downloadCount": 134,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -9442,7 +9467,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 62,
+      "downloadCount": 66,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -9871,7 +9896,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 112,
+      "downloadCount": 116,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -11079,7 +11104,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 95,
+      "downloadCount": 99,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -12235,7 +12260,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 67,
+      "downloadCount": 70,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -12572,7 +12597,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 72,
+      "downloadCount": 75,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -13338,7 +13363,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 113,
+      "downloadCount": 117,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -13561,7 +13586,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 578,
+      "downloadCount": 581,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -13735,7 +13760,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 82,
+      "downloadCount": 85,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -14090,7 +14115,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 1708,
+      "downloadCount": 1745,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -14696,7 +14721,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 145,
+      "downloadCount": 150,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -15197,7 +15222,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 172,
+      "downloadCount": 176,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -15528,7 +15553,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 193,
+      "downloadCount": 198,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -16407,7 +16432,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 87,
+      "downloadCount": 91,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -17109,7 +17134,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 99,
+      "downloadCount": 103,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -17205,7 +17230,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 82,
+      "downloadCount": 87,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -17295,7 +17320,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 61,
+      "downloadCount": 64,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -17686,7 +17711,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 73,
+      "downloadCount": 75,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -17824,7 +17849,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 108,
+      "downloadCount": 111,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -18187,7 +18212,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 52,
+      "downloadCount": 55,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -18476,7 +18501,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 60,
+      "downloadCount": 64,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -19116,7 +19141,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 67,
+      "downloadCount": 68,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -19386,7 +19411,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 56,
+      "downloadCount": 58,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -19446,7 +19471,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 52,
+      "downloadCount": 53,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -20004,7 +20029,14 @@
         "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/b56cd0a441456878-landscape.png"
       ],
       "tags": [],
-      "deviceSupport": [],
+      "deviceSupport": [
+        "ipad",
+        "ipad-landscape",
+        "ipad-portrait",
+        "iphone",
+        "iphone-landscape",
+        "iphone-portrait"
+      ],
       "downloadCount": 455,
       "rating": null,
       "lastUpdated": null,
@@ -20167,7 +20199,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 85,
+      "downloadCount": 88,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -99715,7 +99747,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 221,
+      "downloadCount": 225,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -99831,7 +99863,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 220,
+      "downloadCount": 224,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -330073,7 +330105,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 126,
+      "downloadCount": 127,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -330589,7 +330621,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 803,
+      "downloadCount": 808,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -330738,7 +330770,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 99,
+      "downloadCount": 101,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -330887,7 +330919,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 79,
+      "downloadCount": 81,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -331071,7 +331103,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 82,
+      "downloadCount": 85,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -331375,7 +331407,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 498,
+      "downloadCount": 507,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -331616,7 +331648,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 1076,
+      "downloadCount": 1087,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -332167,7 +332199,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 321,
+      "downloadCount": 328,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -332227,7 +332259,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 302,
+      "downloadCount": 309,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -332330,7 +332362,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 326,
+      "downloadCount": 333,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -332426,7 +332458,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 223,
+      "downloadCount": 228,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -332879,7 +332911,7 @@
         "ipad",
         "ipad-portrait"
       ],
-      "downloadCount": 299,
+      "downloadCount": 305,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -332913,7 +332945,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 185,
+      "downloadCount": 189,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -333039,7 +333071,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 278,
+      "downloadCount": 282,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -333402,7 +333434,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 271,
+      "downloadCount": 275,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -334056,7 +334088,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 139,
+      "downloadCount": 143,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -334592,7 +334624,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 161,
+      "downloadCount": 166,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -334850,7 +334882,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 195,
+      "downloadCount": 199,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -335090,7 +335122,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 201,
+      "downloadCount": 206,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -335227,7 +335259,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 138,
+      "downloadCount": 145,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -335660,7 +335692,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 177,
+      "downloadCount": 183,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -335691,7 +335723,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 172,
+      "downloadCount": 178,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -336994,7 +337026,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 173,
+      "downloadCount": 176,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -337087,7 +337119,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 2239,
+      "downloadCount": 2247,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -337280,7 +337312,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 1987,
+      "downloadCount": 1996,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -337822,7 +337854,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 206,
+      "downloadCount": 210,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -337950,7 +337982,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 846,
+      "downloadCount": 849,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -338075,7 +338107,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 150,
+      "downloadCount": 154,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -338214,7 +338246,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 125,
+      "downloadCount": 128,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -338279,7 +338311,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 141,
+      "downloadCount": 143,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -338583,7 +338615,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 160,
+      "downloadCount": 164,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -338762,7 +338794,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 149,
+      "downloadCount": 151,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -338830,7 +338862,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 123,
+      "downloadCount": 124,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -339117,7 +339149,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 165,
+      "downloadCount": 166,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -339146,7 +339178,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 711,
+      "downloadCount": 712,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -339630,7 +339662,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 83,
+      "downloadCount": 84,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -339666,7 +339698,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 106,
+      "downloadCount": 107,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -339725,7 +339757,11 @@
       "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3ebb61b5dbd51424.png",
       "screenshotURLs": [],
       "tags": [],
-      "deviceSupport": [],
+      "deviceSupport": [
+        "iphone",
+        "iphone-landscape",
+        "iphone-portrait"
+      ],
       "downloadCount": null,
       "rating": null,
       "lastUpdated": null,
@@ -339743,6 +339779,7 @@
       "id": "3ebb61b5dbd51424",
       "originalURL": "https://deltastyles.com/files/skins/836/Oni%20Duo%20DS.zip",
       "addedAt": "2026-04-02",
+      "dualScreen": true,
       "creator": "oreice"
     },
     {
@@ -340026,7 +340063,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 93,
+      "downloadCount": 94,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -340126,7 +340163,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 121,
+      "downloadCount": 123,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -340280,7 +340317,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 124,
+      "downloadCount": 125,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -340819,7 +340856,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 127,
+      "downloadCount": 128,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -341002,7 +341039,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 122,
+      "downloadCount": 123,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -341188,7 +341225,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 83,
+      "downloadCount": 84,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -341312,7 +341349,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 80,
+      "downloadCount": 83,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -341749,7 +341786,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 117,
+      "downloadCount": 120,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -341917,7 +341954,7 @@
         "ipad-landscape",
         "ipad-portrait"
       ],
-      "downloadCount": 79,
+      "downloadCount": 81,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -342281,7 +342318,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 71,
+      "downloadCount": 72,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -342588,7 +342625,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 110,
+      "downloadCount": 111,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -343023,7 +343060,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 104,
+      "downloadCount": 106,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -343055,7 +343092,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 101,
+      "downloadCount": 105,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -343779,7 +343816,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 137,
+      "downloadCount": 140,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -343872,7 +343909,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 136,
+      "downloadCount": 138,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -344027,7 +344064,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 135,
+      "downloadCount": 137,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -344745,7 +344782,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 95,
+      "downloadCount": 98,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -344895,7 +344932,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 50,
+      "downloadCount": 52,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -345300,7 +345337,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 634,
+      "downloadCount": 638,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -346086,7 +346123,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 61,
+      "downloadCount": 62,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -346146,7 +346183,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 68,
+      "downloadCount": 69,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -346176,7 +346213,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 105,
+      "downloadCount": 107,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -346238,7 +346275,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 77,
+      "downloadCount": 79,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -346296,7 +346333,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 56,
+      "downloadCount": 57,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -346486,7 +346523,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 51,
+      "downloadCount": 52,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -346618,7 +346655,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 109,
+      "downloadCount": 111,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -346960,7 +346997,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 52,
+      "downloadCount": 53,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -349795,7 +349832,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 255,
+      "downloadCount": 268,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -349823,7 +349860,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 250,
+      "downloadCount": 263,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -350060,7 +350097,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 162,
+      "downloadCount": 172,
       "rating": null,
       "lastUpdated": "2025-09-28",
       "fileSize": null,
@@ -350178,7 +350215,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 211,
+      "downloadCount": 221,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -352998,7 +353035,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 186,
+      "downloadCount": 192,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -358539,7 +358576,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 449,
+      "downloadCount": 453,
       "rating": null,
       "lastUpdated": "2025-08-09",
       "fileSize": null,
@@ -358655,7 +358692,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 93,
+      "downloadCount": 96,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -358723,7 +358760,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 68,
+      "downloadCount": 69,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -358845,7 +358882,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 911,
+      "downloadCount": 915,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -358910,7 +358947,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 274,
+      "downloadCount": 278,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -359120,7 +359157,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 176,
+      "downloadCount": 179,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -359356,7 +359393,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 77,
+      "downloadCount": 80,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -359571,7 +359608,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 64,
+      "downloadCount": 69,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -360010,7 +360047,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 83,
+      "downloadCount": 87,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -360254,7 +360291,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 65,
+      "downloadCount": 68,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -360514,7 +360551,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 61,
+      "downloadCount": 64,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -360577,7 +360614,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 63,
+      "downloadCount": 66,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -360820,7 +360857,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 56,
+      "downloadCount": 58,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -361051,7 +361088,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 50,
+      "downloadCount": 52,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -361142,7 +361179,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 538,
+      "downloadCount": 540,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -361267,7 +361304,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 854,
+      "downloadCount": 859,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -362180,7 +362217,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 102,
+      "downloadCount": 105,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -362395,7 +362432,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 579,
+      "downloadCount": 582,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -362481,7 +362518,7 @@
         "ipad",
         "ipad-portrait"
       ],
-      "downloadCount": 792,
+      "downloadCount": 822,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -362543,7 +362580,7 @@
         "ipad",
         "ipad-portrait"
       ],
-      "downloadCount": 689,
+      "downloadCount": 717,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -362641,7 +362678,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 701,
+      "downloadCount": 732,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -362934,7 +362971,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 587,
+      "downloadCount": 616,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -363163,7 +363200,7 @@
         "ipad",
         "ipad-portrait"
       ],
-      "downloadCount": 535,
+      "downloadCount": 561,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -363455,7 +363492,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 480,
+      "downloadCount": 503,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -363548,7 +363585,7 @@
         "ipad",
         "ipad-portrait"
       ],
-      "downloadCount": 453,
+      "downloadCount": 474,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -363582,7 +363619,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 452,
+      "downloadCount": 473,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -364105,7 +364142,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 716,
+      "downloadCount": 749,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -364698,7 +364735,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 387,
+      "downloadCount": 408,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -364762,7 +364799,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 434,
+      "downloadCount": 456,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -364979,7 +365016,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 412,
+      "downloadCount": 432,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -365010,7 +365047,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 401,
+      "downloadCount": 421,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -365359,7 +365396,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 393,
+      "downloadCount": 413,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -365452,7 +365489,7 @@
         "ipad",
         "ipad-portrait"
       ],
-      "downloadCount": 334,
+      "downloadCount": 352,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -365483,7 +365520,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 326,
+      "downloadCount": 344,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
