@@ -6,14 +6,32 @@ Generate 1200x630 social share cards for the EmuSkins site.
   docs/cards/systems/{code}.jpg  — one per system page (systems with 3+ skins)
   docs/cards/authors/{slug}.jpg  — one per claimed creator and per creator with 3+ skins:
                                    avatar, display name and a row of their skins
+  docs/cards/skins/{id}.jpg      — one per skin that stands alone: its name, who made it
+                                   and up to three of its own previews, drawn large
+  docs/cards/families/{key}.jpg  — one per family (skins sharing a groupId), used by every
+                                   member's page: the family name, how many variants,
+                                   and a strip of them
+  docs/cards/lines/{id}.jpg      — one per skin line: its name, its layouts and colours,
+                                   and a strip of its designs
+
+Skin, family and line cards are drawn from the repo's own thumbnails/ folder
+and never fetched: a build would otherwise download thousands of release
+assets, and those downloads are counted as views. A skin with no picture
+there gets no card and its page keeps the small thumbnail preview.
+
+A variant has no card of its own. The catalog is mostly variants (thousands
+of files in a few hundred families), and a card each would add about half a
+gigabyte to the site. Members of a family share its card.
 
 Every card is one image that has to survive every platform's crop: Facebook,
 X, LinkedIn and Discord show it at 1.91:1, WhatsApp and some iMessage layouts
 crop it square. So the logo and title sit inside the centre 630x630, and the
 thumbnail row underneath can lose its edges. Text is wrapped to SAFE_WIDTH.
 
-No counts are drawn into the images. They change on every catalog rebuild and
-would rewrite every card; they go in og:description instead. A card is only
+No catalog counts are drawn into the home, system and author images. They
+change on every catalog rebuild and would rewrite every card; they go in
+og:description instead. A family or line card does say how many variants it
+has: that number only moves when the family itself changes. A card is only
 rewritten when its bytes change, so an unchanged catalog commits nothing.
 
 Exits non-zero if a font is missing or a card isn't 1200x630 and under
@@ -35,16 +53,19 @@ REPO_ROOT = SCRIPTS_DIR.parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 
 import creator_pages  # noqa: E402
+import thumbnail_shards  # noqa: E402
 from mirror_creator_images import is_mirrored_image  # noqa: E402
-from family_cards import listed  # noqa: E402
+from family_cards import family_name, inner_variant_labels, line_badge, listed  # noqa: E402
 from content_policy import split_mature  # noqa: E402
 from generate_system_pages import FAMILY_APPS_BY_SYSTEM, SYSTEM_LABELS  # noqa: E402
+from share_meta import family_card_path, line_card_path, skin_card_path  # noqa: E402
 
 CATALOG_PATH = REPO_ROOT / "docs" / "catalog.json"
 FEATURED_PATH = REPO_ROOT / "docs" / "featured.json"
 CARDS_DIR = REPO_ROOT / "docs" / "cards"
 ASSETS_DIR = SCRIPTS_DIR / "assets"
 CACHE_DIR = SCRIPTS_DIR / ".cache" / "thumbs"
+THUMBS_DIR = REPO_ROOT / "thumbnails"
 
 WIDTH, HEIGHT = 1200, 630
 MAX_BYTES = 300 * 1024
@@ -54,6 +75,11 @@ AVATAR_SIZE = 120
 AVATAR_MAX_BYTES = 2 * 1024 * 1024
 THUMBS_PER_CARD = 5
 THUMB_SIZE = 180
+SKIN_PREVIEWS = 3  # a skin's own card: its thumbnail and up to two more of its previews
+SKIN_TILE = 340
+STRIP_TILES = 5  # a family or line card: this many of its variants
+STRIP_TILE = 300  # the most; five across come out near 215
+STRIP_GAP = 16
 # Text stays inside this width, centred, so a 630x630 centre crop keeps it.
 SAFE_WIDTH = 590
 IPHONE_IPAD = "iPhone\u00a0&\u00a0iPad"  # never split across lines
@@ -331,6 +357,226 @@ def render_author_card(name, avatar, thumbs):
     return img
 
 
+def own_image_path(url):
+    """Where a thumbnail or preview we host sits in the repo's thumbnails/ folder; None when it isn't there."""
+    if not thumbnail_shards.is_own_thumbnail_url(url):
+        return None
+    path = THUMBS_DIR / url.rsplit("/", 1)[-1]
+    return path if path.is_file() else None
+
+
+def own_image(url):
+    """A thumbnail or preview we host, read from the repo; None when it is missing or unreadable."""
+    path = own_image_path(url)
+    if path is None:
+        return None
+    try:
+        im = Image.open(path)
+        im.load()
+        return im
+    except Exception:  # a damaged file: the card goes without it
+        return None
+
+
+def skin_previews(skin, limit=SKIN_PREVIEWS):
+    """The skin's thumbnail, then its other previews in catalog order, as images."""
+    urls = [skin.get("thumbnailURL"), *(skin.get("screenshotURLs") or [])]
+    images = []
+    for url in dict.fromkeys(u for u in urls if isinstance(u, str)):
+        image = own_image(url)
+        if image is not None:
+            images.append(image)
+        if len(images) == limit:
+            break
+    return images
+
+
+def spread(items, limit):
+    """Up to `limit` items spaced evenly through the list, first and last included,
+    so a strip shows the range of a family and not its first few look-alikes."""
+    if len(items) <= limit:
+        return list(items)
+    if limit == 1:
+        return [items[0]]
+    return [items[round(i * (len(items) - 1) / (limit - 1))] for i in range(limit)]
+
+
+def strip_thumbs(members, limit=STRIP_TILES):
+    """Thumbnails for a strip: the members that have a picture, spread through the family."""
+    pictured = [m for m in members if own_image_path(m.get("thumbnailURL"))]  # no file is opened to choose
+    images = (own_image(m["thumbnailURL"]) for m in spread(pictured, limit))
+    return [image for image in images if image is not None]
+
+
+def system_name(skin):
+    code = (skin.get("systems") or [""])[0]
+    return SYSTEM_LABELS.get(code, code)
+
+
+def credit(skin, plural=False):
+    """'SNES skin by Author', the line under a card's title."""
+    kind = " ".join(part for part in (system_name(skin), "skins" if plural else "skin") if part)
+    author = skin.get("author") or ""
+    return kind[0].upper() + kind[1:] + (f" by {author}" if author else "")
+
+
+def includes_note(skin):
+    """'Includes Jet, Platinum and Spice' for one file that brings its own variants."""
+    labels = inner_variant_labels(skin)
+    if not labels:
+        return None
+    if len(labels) > 4:
+        return f"Includes {len(labels)} variants"
+    return "Includes " + (", ".join(labels[:-1]) + " and " + labels[-1] if len(labels) > 1 else labels[0])
+
+
+def ellipsize(text, f, max_width=SAFE_WIDTH):
+    if f.getlength(text) <= max_width:
+        return text
+    while len(text) > 1 and f.getlength(text.rstrip() + "\u2026") > max_width:
+        text = text[:-1]
+    return text.rstrip() + "\u2026"
+
+
+def fit_title(text, size=56, min_size=38):
+    """A skin's name on at most two lines inside SAFE_WIDTH: the largest size that
+    fits, and at the smallest size the second line is cut with an ellipsis."""
+    f, lines = fit_lines(text, "Outfit-Bold.ttf", size, min_size)
+    if len(lines) > 2:
+        lines = [lines[0], " ".join(lines[1:])]
+    return f, [ellipsize(line, f) for line in lines]
+
+
+def draw_heading(img, title, subtitle, badge=None):
+    """Wordmark, title (one or two lines), one-line subtitle and an optional accent
+    line, all inside SAFE_WIDTH. Returns the y below the last line."""
+    draw_wordmark(img, 36)
+    y = 114
+    title_font, title_lines = fit_title(title)
+    for line in title_lines:
+        draw_centered(img, line, title_font, y, TEXT)
+        y += round(title_font.size * 1.12)
+    y += 6
+    sub_font, sub_line = fit_one_line(subtitle, "Outfit-Regular.ttf", 28, 20)
+    draw_centered(img, sub_line, sub_font, y, MUTED)
+    y += round(sub_font.size * 1.3)
+    if badge:
+        badge_font, badge_line = fit_one_line(badge, "Outfit-Bold.ttf", 26, 18)
+        draw_centered(img, badge_line, badge_font, y + 4, CYAN)
+        y += 4 + round(badge_font.size * 1.3)
+    return y
+
+
+def draw_tiles_below(img, images, top, max_size, gap=22):
+    """A centred row of equal tiles in the space under the heading: as large as the
+    space and `max_size` allow, and centred in it top to bottom."""
+    if not images:
+        return
+    bottom = HEIGHT - 6 - 22
+    top += 14
+    across = (WIDTH - 2 * 28 - (len(images) - 1) * gap) // len(images)
+    size = min(max_size, bottom - top, across)
+    draw_thumb_row(img, images, top + (bottom - top - size) // 2, size=size, gap=gap)
+
+
+def render_skin_card(name, subtitle, previews, note=None):
+    """One skin: its name and credit inside SAFE_WIDTH, then its own previews as
+    large tiles filling the rest of the card. The outer tiles may lose their edges
+    to a square crop, so the thumbnail goes in the middle."""
+    img = background()
+    top = draw_heading(img, name, subtitle, note)
+    order = previews[1:2] + previews[:1] + previews[2:] if len(previews) > 2 else previews
+    draw_tiles_below(img, order, top, SKIN_TILE)
+    return img
+
+
+def render_strip_card(name, subtitle, badge, thumbs):
+    """A family or a line: name, credit, a line saying how many variants, and a strip of them."""
+    img = background()
+    top = draw_heading(img, name, subtitle, badge)
+    draw_tiles_below(img, thumbs, top, STRIP_TILE, gap=STRIP_GAP)
+    return img
+
+
+def plan_skin_cards(skins):
+    """Which card each skin page shares: ({skin id: skin}, {groupId: members}).
+    A groupId with two or more listed members is a family and gets one card for
+    all of them; every other skin gets a card of its own. `skins` is the listed,
+    non-mature catalog, so a family never shows a mature variant."""
+    by_group = {}
+    for skin in skins:
+        if skin.get("id") and skin.get("groupId"):
+            by_group.setdefault(skin["groupId"], []).append(skin)
+    families = {group: sorted(members, key=lambda m: (m.get("groupOrder") is None, m.get("groupOrder") or 0,
+                                                      (m.get("name") or "").lower(), m["id"]))
+                for group, members in by_group.items() if len(members) > 1}
+    singles = {skin["id"]: skin for skin in skins
+               if skin.get("id") and skin.get("groupId") not in families}
+    return singles, families
+
+
+def variants_badge(count):
+    return f"{count} variants"
+
+
+def remove_stale(folder, kept, why):
+    """Cards whose page moved to another card (or left the catalog) would keep previewing a stale picture."""
+    if not folder.is_dir():
+        return
+    for stale in sorted(folder.glob("*.jpg")):
+        if stale.name not in kept:
+            stale.unlink()
+            print(f"  - cards/{folder.name}/{stale.name} ({why})")
+
+
+def write_skin_cards(skins, lines=(), cards_dir=None):
+    """Skin, family and line cards, written under `cards_dir` (docs/cards). Prints a
+    summary, not a line per card: there are about a thousand."""
+    cards_dir = cards_dir or CARDS_DIR
+    singles, families = plan_skin_cards(skins)
+    counts = {"written": 0, "unchanged": 0, "no picture": 0}
+
+    def save(card, rel):
+        result = save_card(card, cards_dir / Path(rel).relative_to("cards"))
+        counts["unchanged" if result == "unchanged" else "written"] += 1
+        return Path(rel).name
+
+    kept = set()
+    for skin_id, skin in sorted(singles.items()):
+        previews = skin_previews(skin)
+        if not previews:
+            counts["no picture"] += 1
+            continue
+        card = render_skin_card(skin.get("name") or "Unnamed skin", credit(skin), previews, includes_note(skin))
+        kept.add(save(card, skin_card_path(skin_id)))
+    remove_stale(cards_dir / "skins", kept, "no longer a skin with its own card")
+
+    kept = set()
+    for group, members in sorted(families.items()):
+        thumbs = strip_thumbs(members)
+        if not thumbs:
+            counts["no picture"] += 1
+            continue
+        card = render_strip_card(family_name(members[0]), credit(members[0], plural=True), variants_badge(len(members)), thumbs)
+        kept.add(save(card, family_card_path(group)))
+    remove_stale(cards_dir / "families", kept, "no longer a family")
+
+    kept = set()
+    for line in lines or ():
+        members = [s for s in skins if s.get("lineId") == line.get("id")]
+        # One per family first, so the strip shows different designs before different colours.
+        firsts = list({m.get("groupId") or m["id"]: m for m in reversed(members)}.values())[::-1]
+        thumbs = strip_thumbs(firsts if len(firsts) >= STRIP_TILES else members)
+        if not line.get("id") or not thumbs:
+            continue
+        card = render_strip_card(line.get("name") or "Unnamed", credit(members[0], plural=True), line_badge(line), thumbs)
+        kept.add(save(card, line_card_path(line["id"])))
+    remove_stale(cards_dir / "lines", kept, "no longer a line")
+
+    print(f"  v cards/skins, cards/families, cards/lines: {counts['written']} written, "
+          f"{counts['unchanged']} unchanged, {counts['no picture']} without a picture of ours")
+
+
 def save_card(img, path):
     assert img.size == (WIDTH, HEIGHT), img.size
     buf = io.BytesIO()
@@ -352,7 +598,8 @@ def system_subtitle(code):
 
 def main():
     with open(CATALOG_PATH, encoding="utf-8") as f:
-        skins, _mature = split_mature(listed(json.load(f).get("skins", [])))  # no samples or mature art on share cards
+        catalog = json.load(f)
+    skins, _mature = split_mature(listed(catalog.get("skins", [])))  # no samples or mature art on share cards
     featured = []
     if FEATURED_PATH.exists():
         featured = [p["id"] for p in json.loads(FEATURED_PATH.read_text()).get("picks", [])]
@@ -395,6 +642,8 @@ def main():
             if stale.name not in kept:
                 stale.unlink()
                 print(f"  - cards/authors/{stale.name} (no longer qualifies)")
+
+    write_skin_cards(skins, catalog.get("lines") or [])
 
 
 if __name__ == "__main__":

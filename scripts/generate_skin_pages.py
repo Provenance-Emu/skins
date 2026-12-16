@@ -6,10 +6,14 @@ Generate a static page per skin, so a shared link shows that skin.
 
 The catalog's own links (`index.html?skin=ID`) only open the skin with
 JavaScript, and link-preview crawlers don't run it, so every shared skin used
-to preview as the home page. These pages carry the skin's own title,
-description and thumbnail. The thumbnail is square and small, so they use
-twitter:card=summary (small square preview); a skin whose thumbnail isn't one
-of ours (size unknown, third-party host) uses its system's large card instead.
+to preview as the home page. These pages carry the skin's own title and
+description, and the large share card generate_share_cards.py drew for it: the
+skin's own card, or its family's card when it is one of several variants.
+
+A skin with no card (no picture of ours to draw one from) falls back to its
+thumbnail. That is square and small, so the page uses twitter:card=summary
+(small square preview); a skin whose thumbnail isn't one of ours (size
+unknown, third-party host) uses its system's large card instead.
 
 Pages for skins no longer in the catalog are deleted.
 """
@@ -26,7 +30,7 @@ sys.path.insert(0, str(SCRIPTS_DIR))
 
 from PIL import Image  # noqa: E402
 
-from family_cards import line_badge, listed, variant_label  # noqa: E402
+from family_cards import family_name, line_badge, listed, variant_label  # noqa: E402
 from content_policy import is_mature, report_link_html, split_mature  # noqa: E402
 import creator_pages  # noqa: E402
 import thumbnail_shards  # noqa: E402
@@ -34,7 +38,7 @@ from generate_author_pages import build_nav, slugify as author_slug  # noqa: E40
 from generate_system_pages import (  # noqa: E402
     DUAL_SCREEN_ISSUE, DUAL_SCREEN_SYSTEMS, FOOTER, INSTALL_JS, SYSTEM_LABELS, apps_phrase,
 )
-from share_meta import SITE_URL, breadcrumb_jsonld, head_meta, system_card  # noqa: E402
+from share_meta import SITE_URL, breadcrumb_jsonld, head_meta, skin_page_card, system_card  # noqa: E402
 
 REPO_ROOT = SCRIPTS_DIR.parent
 CATALOG_PATH = REPO_ROOT / "docs" / "catalog.json"
@@ -175,6 +179,7 @@ def generate_skin_page(skin, system_pages, author_pages, siblings=(), line=None)
     mature = is_mature(skin)
 
     thumb = own_thumbnail(skin.get("thumbnailURL"))
+    card, kind = (None, None) if mature else skin_page_card(skin)
     alt = f"{name}, a {system_name} controller skin" + (f" by {author}" if author else "")
     if mature:
         # Nothing about the skin in the head: search results and link previews show
@@ -183,6 +188,13 @@ def generate_skin_page(skin, system_pages, author_pages, siblings=(), line=None)
                          description="This skin is marked mature. Confirm on the page to view it.",
                          path=path, noindex=True)
         thumb = None
+    elif card:
+        if kind == "family":
+            alt = (f"EmuSkins card: {family_name(skin)}, {system_name} controller skins"
+                   + (f" by {author}" if author else "") + ", with previews of its variants")
+        else:
+            alt = f"EmuSkins card: {alt}, with its previews"
+        meta = head_meta(title=title, description=description, path=path, image=card, image_alt=alt)
     elif thumb:
         meta = head_meta(title=title, description=description, path=path, image_alt=alt,
                          external_image=thumb, card="summary")
@@ -366,7 +378,7 @@ def main():
         members.sort(key=lambda m: m.get("groupOrder", float("inf")))
 
     SKIN_DIR.mkdir(parents=True, exist_ok=True)
-    keep, small = set(), 0
+    keep, small, large = set(), 0, 0
     for s in skins:
         out = SKIN_DIR / f"{s['id']}.html"
         html = generate_skin_page(s, system_pages, author_pages, families.get(s.get("groupId"), ()),
@@ -374,7 +386,10 @@ def main():
         if not out.exists() or out.read_text(encoding="utf-8") != html:
             out.write_text(html, encoding="utf-8")
         keep.add(out.name)
-        small += own_thumbnail(s.get("thumbnailURL")) is not None
+        if not is_mature(s) and skin_page_card(s)[0]:
+            large += 1
+        else:
+            small += own_thumbnail(s.get("thumbnailURL")) is not None
 
     active_ids = {skin["id"] for skin in skins}
     author_slugs = author_pages | set(creator_pages.redirect_slugs(creators, author_pages))
@@ -394,7 +409,8 @@ def main():
     removed = [p for p in SKIN_DIR.glob("*.html") if p.name not in keep]
     for p in removed:
         p.unlink()
-    print(f"Done. {len(keep)} skin pages ({small} with the skin's own thumbnail), {len(removed)} removed.")
+    print(f"Done. {len(keep)} skin pages ({large} with a share card, {small} with the skin's own thumbnail), "
+          f"{len(removed)} removed.")
 
 
 if __name__ == "__main__":

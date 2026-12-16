@@ -30,7 +30,7 @@ from generate_skin_pages import (  # noqa: E402
     PAGE_CSS, file_ext, install_hint, own_thumbnail, system_label,
 )
 from generate_system_pages import FOOTER, INSTALL_JS, apps_phrase  # noqa: E402
-from share_meta import SITE_URL, breadcrumb_jsonld, head_meta, system_card  # noqa: E402
+from share_meta import breadcrumb_jsonld, head_meta, line_card, system_card  # noqa: E402
 
 REPO_ROOT = SCRIPTS_DIR.parent
 CATALOG_PATH = REPO_ROOT / "docs" / "catalog.json"
@@ -78,7 +78,11 @@ def generate_line_page(line: dict, default_member: dict, author_pages=frozenset(
     alt = f"{name}, {system_name} controller skins" + (f" by {author}" if author else "")
 
     thumb = own_thumbnail(default_member.get("thumbnailURL"))
-    if thumb:
+    card = line_card(line_id)
+    if card:
+        meta = head_meta(title=title, description=description, path=path, image=card,
+                         image_alt=f"EmuSkins card: {alt}, with previews of its designs")
+    elif thumb:
         meta = head_meta(title=title, description=description, path=path, image_alt=alt,
                          external_image=thumb, card="summary")
     else:

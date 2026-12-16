@@ -7,6 +7,7 @@ Image width/height come from the file itself, so the tags can't disagree with
 the card. `tests/test_share_meta.py` checks every generated page against this.
 """
 
+import hashlib
 import json
 from html import escape
 from pathlib import Path
@@ -31,6 +32,36 @@ def author_card(slug):
     """The author's own card if generate_share_cards.py made one, else the home card."""
     rel = f"cards/authors/{slug}.jpg"
     return rel if (DOCS_DIR / rel).exists() else HOME_CARD
+
+
+def skin_card_path(skin_id):
+    return f"cards/skins/{skin_id}.jpg"
+
+
+def family_card_path(group_id):
+    """A groupId can hold any character ("deltastyles:464"), so the file is named by its hash."""
+    return f"cards/families/{hashlib.sha1(str(group_id).encode('utf-8')).hexdigest()[:16]}.jpg"
+
+
+def line_card_path(line_id):
+    return f"cards/lines/{line_id}.jpg"
+
+
+def skin_page_card(skin):
+    """(card, kind) for a skin's page, from the cards generate_share_cards.py made:
+    its family's card ("family") when the skin is one of several variants, its own
+    ("skin") when it stands alone, else (None, None) and the page keeps its thumbnail."""
+    for kind, rel in (("family", skin.get("groupId") and family_card_path(skin["groupId"])),
+                      ("skin", skin.get("id") and skin_card_path(skin["id"]))):
+        if rel and (DOCS_DIR / rel).exists():
+            return rel, kind
+    return None, None
+
+
+def line_card(line_id):
+    """The line's own card if generate_share_cards.py made one, else None."""
+    rel = line_card_path(line_id)
+    return rel if (DOCS_DIR / rel).exists() else None
 
 
 def image_size(rel):
