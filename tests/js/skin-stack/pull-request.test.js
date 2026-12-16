@@ -87,8 +87,9 @@ test("entries, committed archives and loose Format 2 sources are listed at the h
       source: `${head}/first-party/gamecube/indigo/indigo.deltaskin` },
     { kind: "entry", path: "skins/gba/hosted.json", name: "Hosted", author: "", systems: [], mature: false,
       source: "https://deltastyles.com/files/skins/1/hosted.deltaskin" },
-    { kind: "archive", path: "first-party/gba/extra/Extra.manicskin", name: "Extra.manicskin", source: `${head}/first-party/gba/extra/Extra.manicskin` },
-    { kind: "source", path: "first-party/n64/draft/skin.json", name: "draft", source: `${head}/first-party/n64/draft/skin.json` },
+    // The pull request has a mature entry, so its loose files carry the warning too.
+    { kind: "archive", path: "first-party/gba/extra/Extra.manicskin", name: "Extra.manicskin", mature: true, source: `${head}/first-party/gba/extra/Extra.manicskin` },
+    { kind: "source", path: "first-party/n64/draft/skin.json", name: "draft", mature: true, source: `${head}/first-party/n64/draft/skin.json` },
   ]);
   assert.equal(result.total, 4);
   assert.equal(result.truncated, false);
@@ -96,6 +97,21 @@ test("entries, committed archives and loose Format 2 sources are listed at the h
   assert.deepEqual(calls.map(([url]) => url).sort(), [api, `${api}/files?per_page=100`,
     `${head}/skins/gamecube/indigo.json`, `${head}/skins/gba/hosted.json`].sort());
   for (const [, opts] of calls) assert.equal(opts.credentials, "omit");
+});
+
+test("loose files carry the mature warning only beside a mature entry", async () => {
+  const files = [
+    { filename: "skins/gba/a.json", status: "added" },
+    { filename: "first-party/gba/copy/Copy.deltaskin", status: "added" },
+    { filename: "first-party/gba/draft/skin.json", status: "added" },
+  ];
+  const load = tags => loadPull(7, { fetch: fakeFetch({
+    [api]: pullData(), [`${api}/files?per_page=100`]: files,
+    [`${head}/skins/gba/a.json`]: { name: "A", tags, downloadURL: "https://example.com/a.deltaskin" },
+  }) });
+  const loose = result => result.items.filter(item => item.kind !== "entry").map(item => [item.kind, item.mature]);
+  assert.deepEqual(loose(await load(["mature"])), [["archive", true], ["source", true]]);
+  assert.deepEqual(loose(await load(["dark"])), [["archive", false], ["source", false]]);
 });
 
 test("merged and closed pull requests say so, and a deleted fork is read through the base repo", async () => {

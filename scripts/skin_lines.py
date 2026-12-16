@@ -21,6 +21,7 @@ import os
 import re
 
 import family_cards
+from creator_policy import SLUG_MAX, SLUG_RE
 
 LINES_DIR = "lines"
 
@@ -59,6 +60,12 @@ def _rule_problems(rule) -> list[str]:
     for key in ("id", "name", "creator"):
         if not isinstance(rule.get(key), str) or not rule.get(key):
             problems.append(f"missing `{key}`")
+    # The creator and id name the line's files (docs/lines/<creator>-<id>.json, its page and
+    # its share card), so neither may hold a slash, a dot or anything else a path reads.
+    for key in ("id", "creator"):
+        value = rule.get(key)
+        if isinstance(value, str) and value and not SLUG_RE.fullmatch(value):
+            problems.append(f"`{key}` must be lowercase [a-z0-9-], 1-{SLUG_MAX} chars")
     match = rule.get("match")
     if not isinstance(match, dict) or not isinstance(match.get("source"), str) or not match.get("source"):
         problems.append("missing `match.source`")

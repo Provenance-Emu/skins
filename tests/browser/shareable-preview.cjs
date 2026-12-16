@@ -57,14 +57,17 @@ const head = `https://raw.githubusercontent.com/someone/skins/${sha}/`;
 const classicPath = "hosted/classic/classic.deltaskin";
 const classicLayout = (width, height) => ({ assets: { large: "bg.png" }, items: [], mappingSize: { width, height } });
 
-function classicArchive() {
+const brokenPath = "hosted/broken/broken.deltaskin";
+
+/** `portrait` replaces the portrait layout, for a skin whose first layout cannot be drawn. */
+function classicArchive(portrait = classicLayout(390, 844)) {
   const art = new PNG({ width: 39, height: 84 });
   art.data.fill(200);
   const classicInfo = JSON.stringify({
     name: "Classic preview",
     identifier: "test.classic.preview",
     gameTypeIdentifier: "com.rileytestut.delta.game.gbc",
-    representations: { iphone: { edgeToEdge: { portrait: classicLayout(390, 844), landscape: classicLayout(844, 390) } } },
+    representations: { iphone: { edgeToEdge: { portrait, landscape: classicLayout(844, 390) } } },
   });
   return Buffer.from(zipSync({ "info.json": strToU8(classicInfo), "bg.png": new Uint8Array(PNG.sync.write(art)) }));
 }
@@ -94,6 +97,8 @@ async function pullRequests(context, page) {
     [`${head}hosted/gamecube/controller.deltaskin`, archive],
     [`${head}${classicPath}`, classicArchive()],
     ...pullFixture(902, "Add a mature skin", [{ filename: "skins/gamecube/mature.json", status: "added" }]),
+    ...pullFixture(904, "Add a skin with a broken layout", [{ filename: brokenPath, status: "added" }]),
+    [`${head}${brokenPath}`, classicArchive({ ...classicLayout(390, 844), assets: { large: "missing.png" } })],
     [`${head}skins/gamecube/mature.json`, entry({ tags: ["mature"], downloadURL: jsonURL })],
   ]);
   await context.route(/^https:\/\/(api\.github\.com|raw\.githubusercontent\.com)\//, (route) => {
@@ -136,6 +141,15 @@ async function pullRequests(context, page) {
   assert.equal(await canvas.count(), 0);
   await preview.getByRole("button", { name: "Show preview" }).click();
   await renderAll(page, "[data-shareable-preview]");
+
+  // A first layout that cannot be drawn says why and leaves the picker up for the layouts that can.
+  await page.goto(`${base}/preview/?pr=904`);
+  await preview.getByText("The layout has no usable background.").waitFor();
+  assert.equal(await preview.locator("select").isVisible(), true);
+  assert.equal(await canvas.count(), 0);
+  await preview.locator("select").selectOption("iphone/edgeToEdge/landscape");
+  await preview.locator('canvas[data-layout="iphone/edgeToEdge/landscape"]').waitFor();
+  assert.equal(await preview.getByText("The layout has no usable background.").count(), 0);
 
   await page.goto(`${base}/preview/?pr=903`);
   await preview.getByText("Pull request #903 was not found.").waitFor();

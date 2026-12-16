@@ -346,6 +346,29 @@ def test_skin_name_fits_square_crop(name):
     assert all(f.getlength(line) <= SAFE_WIDTH for line in lines)
 
 
+@pytest.mark.parametrize("count, whole", [(1, True), (2, True), (3, False)])
+def test_two_previews_stay_inside_square_crop(count, whole):
+    """A chat app may crop the card to its centre square. One or two previews are kept
+    whole there; three keep the middle one whole and may lose the edges of the others."""
+    import generate_share_cards as cards
+    from PIL import ImageChops
+    previews = [Image.new("RGB", (400, 400), (0, 255, 0))] * count
+    bare = cards.render_skin_card("Indigo", "GameCube skin by Someone", [])
+    left, _, right, _ = ImageChops.difference(cards.render_skin_card("Indigo", "GameCube skin by Someone", previews), bare).getbbox()
+    crop = ((1200 - 630) // 2, (1200 + 630) // 2)
+    assert (crop[0] <= left and right <= crop[1]) is whole
+
+
+def test_line_strip_shows_each_family_by_a_skin_with_a_picture():
+    from generate_share_cards import STRIP_TILES, line_strip_members
+    families = [[_card_skin(2 * f, groupId=f"g{f}"), _card_skin(2 * f + 1, groupId=f"g{f}")] for f in range(STRIP_TILES)]
+    families[1][0]["thumbnailURL"] = "https://example.com/elsewhere.png"  # the family's first skin has no picture of ours
+    members = [m for family in families for m in family]
+    assert line_strip_members(members) == [families[0][0], families[1][1], *(f[0] for f in families[2:])]
+    # With too few families to fill a strip, every pictured skin may be shown.
+    assert line_strip_members(members[:6]) == [m for m in members[:6] if m is not families[1][0]]
+
+
 def test_skin_card_with_every_part_is_valid():
     """Two-line name, credit, variants note and three previews: the fullest card still has room for its tiles."""
     import generate_share_cards as cards

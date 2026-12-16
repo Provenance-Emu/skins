@@ -77,6 +77,7 @@ THUMBS_PER_CARD = 5
 THUMB_SIZE = 180
 SKIN_PREVIEWS = 3  # a skin's own card: its thumbnail and up to two more of its previews
 SKIN_TILE = 340
+TILE_GAP = 22
 STRIP_TILES = 5  # a family or line card: this many of its variants
 STRIP_TILE = 300  # the most; five across come out near 215
 STRIP_GAP = 16
@@ -201,7 +202,7 @@ def thumb_tile(thumb, size):
     return tile
 
 
-def draw_thumb_row(img, thumbs, y, size=THUMB_SIZE, gap=22):
+def draw_thumb_row(img, thumbs, y, size=THUMB_SIZE, gap=TILE_GAP):
     if not thumbs:
         return
     total = len(thumbs) * size + (len(thumbs) - 1) * gap
@@ -401,11 +402,24 @@ def spread(items, limit):
     return [items[round(i * (len(items) - 1) / (limit - 1))] for i in range(limit)]
 
 
+def pictured(members):
+    """The members with a picture of ours. No file is opened to choose."""
+    return [m for m in members if own_image_path(m.get("thumbnailURL"))]
+
+
 def strip_thumbs(members, limit=STRIP_TILES):
     """Thumbnails for a strip: the members that have a picture, spread through the family."""
-    pictured = [m for m in members if own_image_path(m.get("thumbnailURL"))]  # no file is opened to choose
-    images = (own_image(m["thumbnailURL"]) for m in spread(pictured, limit))
+    images = (own_image(m["thumbnailURL"]) for m in spread(pictured(members), limit))
     return [image for image in images if image is not None]
+
+
+def line_strip_members(members):
+    """The skins a line's strip is chosen from: one per family, so the strip shows
+    different designs before different colours, unless that leaves too few to fill it.
+    A family is shown by its first skin that has a picture."""
+    shown = pictured(members)
+    firsts = list({m.get("groupId") or m["id"]: m for m in reversed(shown)}.values())[::-1]
+    return firsts if len(firsts) >= STRIP_TILES else shown
 
 
 def system_name(skin):
@@ -467,7 +481,7 @@ def draw_heading(img, title, subtitle, badge=None):
     return y
 
 
-def draw_tiles_below(img, images, top, max_size, gap=22):
+def draw_tiles_below(img, images, top, max_size, gap=TILE_GAP):
     """A centred row of equal tiles in the space under the heading: as large as the
     space and `max_size` allow, and centred in it top to bottom."""
     if not images:
@@ -481,12 +495,13 @@ def draw_tiles_below(img, images, top, max_size, gap=22):
 
 def render_skin_card(name, subtitle, previews, note=None):
     """One skin: its name and credit inside SAFE_WIDTH, then its own previews as
-    large tiles filling the rest of the card. The outer tiles may lose their edges
-    to a square crop, so the thumbnail goes in the middle."""
+    large tiles filling the rest of the card. With three, the outer tiles may lose
+    their edges to a square crop, so the thumbnail goes in the middle. Two have no
+    middle tile, so both are sized to stay inside SAFE_WIDTH."""
     img = background()
     top = draw_heading(img, name, subtitle, note)
     order = previews[1:2] + previews[:1] + previews[2:] if len(previews) > 2 else previews
-    draw_tiles_below(img, order, top, SKIN_TILE)
+    draw_tiles_below(img, order, top, (SAFE_WIDTH - TILE_GAP) // 2 if len(previews) == 2 else SKIN_TILE)
     return img
 
 
@@ -564,9 +579,7 @@ def write_skin_cards(skins, lines=(), cards_dir=None):
     kept = set()
     for line in lines or ():
         members = [s for s in skins if s.get("lineId") == line.get("id")]
-        # One per family first, so the strip shows different designs before different colours.
-        firsts = list({m.get("groupId") or m["id"]: m for m in reversed(members)}.values())[::-1]
-        thumbs = strip_thumbs(firsts if len(firsts) >= STRIP_TILES else members)
+        thumbs = strip_thumbs(line_strip_members(members))
         if not line.get("id") or not thumbs:
             continue
         card = render_strip_card(line.get("name") or "Unnamed", credit(members[0], plural=True), line_badge(line), thumbs)
