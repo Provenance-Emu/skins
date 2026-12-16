@@ -1,0 +1,61 @@
+# EmuSkins
+
+> Free, community-made controller skins (.deltaskin and .manicskin) for iPhone and iPad emulators: Provenance, iCube, iFly, Delta and Manic EMU. 9197 skins across 24 systems, each linking to its creator's own download.
+
+EmuSkins is run by the Provenance team (https://provenance-emu.com). Skins are indexed from creators' own repositories and sites; the catalog source is https://github.com/Provenance-Emu/skins. Every skin has a page at https://emuskins.com/s/<id>.html, listed in https://emuskins.com/sitemap.xml.
+
+## Browse
+
+- [EmuSkins — Free Controller Skins for iPhone and iPad Emulators](https://emuskins.com/): Hundreds of free, community-made controller skins for iPhone and iPad emulators: Provenance, iCube, iFly, Delta and Manic EMU. SNES, PlayStation, N64, GBA, GameCube, Dreamcast and 30+ more systems.
+- [All Systems — Free Emulator Skins for iPhone and iPad | EmuSkins](https://emuskins.com/systems/): Browse 19 retro gaming systems with 9177 free controller skins for Provenance, iCube, iFly, Delta and Manic EMU. SNES, N64, PlayStation, GBA, Dreamcast and more, for iPhone and iPad.
+- [Skin Contributors — Free Emulator Skins for iPhone and iPad | EmuSkins](https://emuskins.com/authors/): 158 community artists have made 9184 free controller skins for Provenance, iCube, iFly, Delta and Manic EMU.
+
+## Make and submit skins
+
+- [Submit a Skin — EmuSkins](https://emuskins.com/submit.html): Submit your controller skin to EmuSkins, the free skin catalog for Provenance, iCube, iFly, Delta and Manic EMU. Takes direct skin files, GitHub repos and GitHub releases.
+- [Edit a Skin — EmuSkins](https://emuskins.com/edit.html): Edit a .deltaskin or .manicskin in your browser: move and resize buttons and screens on a device frame, change the skin's fields and artwork, and download the result. Nothing is uploaded.
+- [Convert a Skin to a RetroArch Overlay — EmuSkins](https://emuskins.com/retroarch.html): Turn a .deltaskin or .manicskin into a RetroArch overlay (.cfg plus PNG images) in your browser. Nothing is uploaded. Works with any skin in the EmuSkins catalog or a file from your device.
+
+## Skin format 2.0
+
+- [Skin format 2.0 · EmuSkins](https://emuskins.com/format/): Skin format 2.0 describes a controller skin as one skin.json that apps lay out for each device. Tutorial, examples, a live playground and the schema reference.
+- [Build a GameCube skin · EmuSkins](https://emuskins.com/format/tutorial.html): A six-step tutorial for skin format 2.0: build a GameCube controller from standard parts, with the full source and a live preview at every step.
+- [Format 2.0 examples · EmuSkins](https://emuskins.com/format/examples.html): Six skin format 2.0 sources with live previews: a GameCube controller, tokens and themes, a two-button handheld, dual screens, parametric shapes and effects.
+- [Format 2.0 playground · EmuSkins](https://emuskins.com/format/playground.html): Edit a skin format 2.0 source in the browser with a live preview and validator. Nothing is uploaded.
+- [Skin format 2.0 reference · EmuSkins](https://emuskins.com/format/reference.html): Every node, field and allowed value in skin format 2.0, generated from the published JSON Schema.
+- [Convert a generated controller · EmuSkins](https://emuskins.com/format/migration.html): Notes for emulator developers replacing a controller that code generates with a skin format 2.0 source.
+- [Hosting a skin with panels · EmuSkins](https://emuskins.com/format/hosts.html): What an emulator app supplies to a format 2.0 skin with panels, and how it learns what the skin is showing.
+
+## Systems
+
+- [Dreamcast Skins — 69 Free Downloads | EmuSkins](https://emuskins.com/systems/dreamcast.html): Download 69 free Dreamcast controller skins for iFly, Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [GameCube Skins — 3 Free Downloads | EmuSkins](https://emuskins.com/systems/gamecube.html): Download 3 free GameCube controller skins for iCube, Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Game Boy Advance Skins — 335 Free Downloads | EmuSkins](https://emuskins.com/systems/gba.html): Download 335 free Game Boy Advance controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Game Boy Color Skins — 203 Free Downloads | EmuSkins](https://emuskins.com/systems/gbc.html): Download 203 free Game Boy Color controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Sega Genesis Skins — 2319 Free Downloads | EmuSkins](https://emuskins.com/systems/genesis.html): Download 2319 free Sega Genesis controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Atari Jaguar Skins — 7 Free Downloads | EmuSkins](https://emuskins.com/systems/jaguar.html): Download 7 free Atari Jaguar controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Atari Lynx Skins — 3 Free Downloads | EmuSkins](https://emuskins.com/systems/lynx.html): Download 3 free Atari Lynx controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [MAME Skins — 5102 Free Downloads | EmuSkins](https://emuskins.com/systems/mame.html): Download 5102 free MAME controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Master System Skins — 7 Free Downloads | EmuSkins](https://emuskins.com/systems/masterSystem.html): Download 7 free Master System controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Nintendo 64 Skins — 118 Free Downloads | EmuSkins](https://emuskins.com/systems/n64.html): Download 118 free Nintendo 64 controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Nintendo DS Skins — 411 Free Downloads | EmuSkins](https://emuskins.com/systems/nds.html): Download 411 free Nintendo DS controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [NES Skins — 85 Free Downloads | EmuSkins](https://emuskins.com/systems/nes.html): Download 85 free NES controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [PC Engine / TurboGrafx-16 Skins — 5 Free Downloads | EmuSkins](https://emuskins.com/systems/pce.html): Download 5 free PC Engine / TurboGrafx-16 controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [PSP Skins — 79 Free Downloads | EmuSkins](https://emuskins.com/systems/psp.html): Download 79 free PSP controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [PlayStation Skins — 72 Free Downloads | EmuSkins](https://emuskins.com/systems/psx.html): Download 72 free PlayStation controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Sega Saturn Skins — 136 Free Downloads | EmuSkins](https://emuskins.com/systems/saturn.html): Download 136 free Sega Saturn controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [SG-1000 Skins — 3 Free Downloads | EmuSkins](https://emuskins.com/systems/sg1000.html): Download 3 free SG-1000 controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [SNES Skins — 117 Free Downloads | EmuSkins](https://emuskins.com/systems/snes.html): Download 117 free SNES controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Nintendo 3DS Skins — 103 Free Downloads | EmuSkins](https://emuskins.com/systems/threeDS.html): Download 103 free Nintendo 3DS controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+
+## Skin lines
+
+- [Arcade Skins for Manic EMU](https://emuskins.com/l/themameking-arcade.html): one design in 233 layouts
+
+## Data
+
+- [catalog.json](https://emuskins.com/catalog.json): every listed skin as JSON (id, name, systems, author, downloadURL, thumbnailURL, screenshots, dates); the in-app skin browsers read this
+- [catalog.min.json](https://emuskins.com/catalog.min.json): the same, minified
+- [creators.json](https://emuskins.com/creators.json): skin creators and their profiles
+- [feed.xml](https://emuskins.com/feed.xml): RSS feed of newly added skins
+- [skin-2.0.schema.json](https://emuskins.com/format/skin-2.0.schema.json): JSON Schema for skin format 2.0
