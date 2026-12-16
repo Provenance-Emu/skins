@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Preview a Format 2 Skin · EmuSkins</title>
-  <meta name="description" content="Preview a Format 2 controller skin on iPhone and iPad in portrait or landscape.">
+  <title>Preview a Skin · EmuSkins</title>
+  <meta name="description" content="Preview a controller skin from a link, a file or a pull request, and share the preview before the skin is in the catalog.">
   <link rel="stylesheet" href="../style.css">
   <link rel="icon" href="../logo.svg" type="image/svg+xml">
   <!-- Google Analytics 4 (G-QDSX4RNMQ3) -->
@@ -24,19 +24,29 @@
   </div>
 </nav>
 <div class="hero" style="padding-bottom: 32px;">
-  <h1>Preview a <span>Format 2 Skin</span></h1>
+  <h1>Preview a <span>Skin</span></h1>
 </div>
 <main class="submit-wrap" data-shareable-preview>
   <section class="card-form">
     <form>
-      <label for="preview-url">Skin URL</label>
+      <label for="preview-url">Skin URL or pull request</label>
       <div class="url-row">
-        <input id="preview-url" name="skin" required placeholder="https://example.com/skin.json">
+        <input id="preview-url" name="skin" required placeholder="https://example.com/skin.json or #123">
         <button type="submit" class="btn btn-primary">Preview</button>
       </div>
     </form>
-    <p>Share the address of this page after loading a skin by URL.</p>
+    <p>Share the address of this page after loading a skin by URL or pull request.</p>
     <p><label>Or choose a skin archive <input type="file" accept=".deltaskin,.manicskin,.zip"></label></p>
+    <div data-pull hidden>
+      <p class="alert alert-info visible" data-pull-note></p>
+      <div data-pull-skins role="group" aria-label="Skins in this pull request"></div>
+      <p data-pull-more hidden>This pull request has more skins than are listed here.</p>
+      <p data-pull-skin></p>
+      <p>
+        <button type="button" class="btn btn-outline btn-sm" data-pull-copy>Copy link</button>
+        <button type="button" class="btn btn-primary btn-sm" data-pull-reveal hidden>Show preview</button>
+      </p>
+    </div>
     <p role="status"></p>
     <label hidden>Layout <select></select></label>
     <div data-preview-output></div>

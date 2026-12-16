@@ -592,6 +592,11 @@ nav {
 .url-row { display: flex; gap: 8px; }
 .url-row input { flex: 1; }
 
+/* Preview page: the skins of a pull request (docs/preview/, ?pr=<number>) */
+[data-pull-skins] { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+[data-pull-skins] button[aria-pressed="true"] { border-color: var(--accent); color: var(--text); background: var(--accent-dim); }
+[data-pull-note] a { color: inherit; }
+
 .preview-box {
   background: var(--surface2);
   border: 1px solid var(--border-subtle);

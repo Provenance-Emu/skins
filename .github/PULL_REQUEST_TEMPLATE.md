@@ -14,6 +14,7 @@
 ### Skin(s) Added
 
 <!-- Brief list of what's being added -->
+<!-- After opening, share a preview before it merges: https://emuskins.com/preview/?pr=NUMBER -->
 
 ### Source / Attribution
 
