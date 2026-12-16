@@ -55,6 +55,7 @@ def page(*, current, file, title, description, heading, lede, body, scripts="", 
       <a href="../authors/index.html">Authors</a>
       <a href="../submit.html">Submit</a>
       <a href="./" class="active">Create</a>
+      <a href="../blog/">Blog</a>
       <a href="https://wiki.provenance-emu.com/info/skins-guide" target="_blank">Docs</a>
       <a href="https://github.com/Provenance-Emu/skins" target="_blank" class="nav-cta">GitHub</a>
     </div>
