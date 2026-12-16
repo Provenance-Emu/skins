@@ -58,16 +58,18 @@ const classicPath = "hosted/classic/classic.deltaskin";
 const classicLayout = (width, height) => ({ assets: { large: "bg.png" }, items: [], mappingSize: { width, height } });
 
 const brokenPath = "hosted/broken/broken.deltaskin";
+const slowPath = "hosted/slow/slow.deltaskin";
+const missingArt = (width, height) => ({ ...classicLayout(width, height), assets: { large: "missing.png" } });
 
-/** `portrait` replaces the portrait layout, for a skin whose first layout cannot be drawn. */
-function classicArchive(portrait = classicLayout(390, 844)) {
+/** `portrait` and `landscape` replace a layout, for a skin with one that cannot be drawn. */
+function classicArchive(portrait = classicLayout(390, 844), landscape = classicLayout(844, 390)) {
   const art = new PNG({ width: 39, height: 84 });
   art.data.fill(200);
   const classicInfo = JSON.stringify({
     name: "Classic preview",
     identifier: "test.classic.preview",
     gameTypeIdentifier: "com.rileytestut.delta.game.gbc",
-    representations: { iphone: { edgeToEdge: { portrait, landscape: classicLayout(844, 390) } } },
+    representations: { iphone: { edgeToEdge: { portrait, landscape } } },
   });
   return Buffer.from(zipSync({ "info.json": strToU8(classicInfo), "bg.png": new Uint8Array(PNG.sync.write(art)) }));
 }
@@ -98,7 +100,9 @@ async function pullRequests(context, page) {
     [`${head}${classicPath}`, classicArchive()],
     ...pullFixture(902, "Add a mature skin", [{ filename: "skins/gamecube/mature.json", status: "added" }]),
     ...pullFixture(904, "Add a skin with a broken layout", [{ filename: brokenPath, status: "added" }]),
-    [`${head}${brokenPath}`, classicArchive({ ...classicLayout(390, 844), assets: { large: "missing.png" } })],
+    [`${head}${brokenPath}`, classicArchive(missingArt(390, 844))],
+    ...pullFixture(905, "Add a skin with a broken second layout", [{ filename: slowPath, status: "added" }]),
+    [`${head}${slowPath}`, classicArchive(undefined, missingArt(844, 390))],
     [`${head}skins/gamecube/mature.json`, entry({ tags: ["mature"], downloadURL: jsonURL })],
   ]);
   await context.route(/^https:\/\/(api\.github\.com|raw\.githubusercontent\.com)\//, (route) => {
@@ -150,6 +154,38 @@ async function pullRequests(context, page) {
   await preview.locator("select").selectOption("iphone/edgeToEdge/landscape");
   await preview.locator('canvas[data-layout="iphone/edgeToEdge/landscape"]').waitFor();
   assert.equal(await preview.getByText("The layout has no usable background.").count(), 0);
+
+  // A first layout that finishes after another was picked leaves that layout's error up.
+  // Artwork on this one page waits to decode until the test lets it.
+  await page.addInitScript(() => {
+    if (!location.search.includes("pr=905")) return;
+    const src = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, "src");
+    let held = [];
+    Object.defineProperty(HTMLImageElement.prototype, "src", {
+      ...src,
+      set(value) {
+        // The page's own load handler is attached first, so this one runs after it.
+        this.addEventListener("load", () => setTimeout(() => { window.artDrawn = true; }));
+        if (held) held.push(() => src.set.call(this, value));
+        else src.set.call(this, value);
+      },
+    });
+    window.releaseArt = () => {
+      const waiting = held;
+      held = null;
+      for (const set of waiting) set();
+    };
+  });
+  await page.goto(`${base}/preview/?pr=905`);
+  await preview.locator("select").waitFor();
+  assert.equal(await canvas.count(), 0);
+  await preview.locator("select").selectOption("iphone/edgeToEdge/landscape");
+  await preview.getByText("The layout has no usable background.").waitFor();
+  await page.evaluate(() => window.releaseArt());
+  await page.waitForFunction(() => window.artDrawn);
+  assert.equal(await preview.getByText("The layout has no usable background.").count(), 1);
+  assert.equal(await canvas.count(), 0);
+  assert.equal(await preview.locator("select").inputValue(), "iphone/edgeToEdge/landscape");
 
   await page.goto(`${base}/preview/?pr=903`);
   await preview.getByText("Pull request #903 was not found.").waitFor();
