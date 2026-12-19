@@ -198,7 +198,7 @@ def test_gallery_enumerates_distinct_devices_orientations_and_alt():
 
 
 def test_gallery_backfill_uploads_extra_views_and_keeps_creator_screenshots(tmp_path, monkeypatch):
-    import generate_thumbnails as gt
+    from generate_thumbnails import process_skin
     from unittest.mock import MagicMock
     sid = '0123456789abcdef'
     entry = tmp_path / 'skin.json'
@@ -209,13 +209,13 @@ def test_gallery_backfill_uploads_extra_views_and_keeps_creator_screenshots(tmp_
     tablet = {'assets': {'resizable': 'b.png'}}
     info = {'representations': {'iphone': {'standard': {'portrait': rep}},
                                 'ipad': {'standard': {'portrait': tablet}}}}
-    monkeypatch.setattr(gt, 'stream_extract_info_json', lambda *args: info)
-    monkeypatch.setattr(gt, 'extract_thumbnail_png', lambda url, assets: b'png' if assets else None)
-    monkeypatch.setattr(gt, 'GITHUB_TOKEN', 'test')
-    monkeypatch.setattr(gt, '_release_rate_limited', False)
+    monkeypatch.setattr("generate_thumbnails.stream_extract_info_json", lambda *args: info)
+    monkeypatch.setattr("generate_thumbnails.extract_thumbnail_png", lambda url, assets: b'png' if assets else None)
+    monkeypatch.setattr("generate_thumbnails.GITHUB_TOKEN", 'test')
+    monkeypatch.setattr("generate_thumbnails._release_rate_limited", False)
     shards = MagicMock()
     shards.upload.side_effect = lambda name, *a, **k: f'https://example.com/{name}'
-    assert gt.process_skin(str(entry), shards, str(tmp_path), False, False, gallery=True, no_enhance=True)
+    assert process_skin(str(entry), shards, str(tmp_path), False, False, gallery=True, no_enhance=True)
     shots = json.loads(entry.read_text())['screenshotURLs']
     assert shots[0] == 'https://example.com/creator.jpg'
     assert len(shots) == 2
@@ -256,3 +256,47 @@ def test_resting_control_art_from_mixed_archive(tmp_path, monkeypatch):
     assert canvas.getpixel((11, 3)) == (255, 0, 0, 255)
     assert canvas.getpixel((16, 4)) == (0, 0, 255, 255)
     assert canvas.getpixel((0, 0)) == (0, 0, 0, 0)
+
+
+@pytest.mark.parametrize("item", [{"thumbstick": {"name": "stick.png"}},
+                                  {"asset": {"normal": "A.pdf"}},
+                                  {"states": {"normal": {"image": "A.png"}}}])
+def test_preview_migration(item):
+    import preview_version as v
+    entry = {"id": "abc", "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/abc.png"}
+    assert not v.stale(entry)
+    assert v.stale(entry, v.has_control_art({"iphone": {"standard": {"portrait": {"items": [item]}}}}))
+    assert not v.stale(dict(entry, thumbnailURL="https://example.com/custom.png"), True)
+    assert not v.stale(dict(entry, thumbnailRendererVersion=v.RENDERER_VERSION), True)
+    assert v.stale(dict(entry, thumbnailRendererVersion=v.RENDERER_VERSION - 1))
+
+
+def test_failed_control_refresh_preserves_old_preview(tmp_path, monkeypatch):
+    from generate_thumbnails import process_skin
+    image = pytest.importorskip("PIL.Image")
+    entry = tmp_path / "test.json"
+    original = {"id": "abc", "thumbnailURL": "old", "thumbnailRendererVersion": 0,
+                "downloadURL": "https://example.org/skin"}
+    entry.write_text(json.dumps(original))
+    rep = {"mappingSize": {"width": 10, "height": 10}, "assets": {"small": "body.png"},
+           "items": [{"frame": {"x": 0, "y": 0, "width": 10, "height": 10},
+                      "thumbstick": {"name": "missing.png", "width": 5, "height": 5}}]}
+    info = {"representations": {"iphone": {"standard": {"portrait": rep}}}}
+    buf = io.BytesIO()
+    image.new("RGBA", (10, 10), "black").save(buf, "PNG")
+    monkeypatch.setattr("generate_thumbnails.stream_extract_info_json", lambda *args: info)
+    monkeypatch.setattr("generate_thumbnails.extract_thumbnail_png",
+                        lambda url, names: buf.getvalue() if "body.png" in names else None)
+    with pytest.raises(ValueError, match="Missing control artwork"):
+        process_skin(str(entry), None, str(tmp_path), False, False)
+    assert json.loads(entry.read_text()) == original
+    assert not (tmp_path / "abc.png").exists()
+
+    original.pop("thumbnailURL")
+    original.pop("thumbnailRendererVersion")
+    entry.write_text(json.dumps(original))
+    assert process_skin(str(entry), None, str(tmp_path), False, False)
+    fallback = json.loads(entry.read_text())
+    assert fallback["thumbnailRendererVersion"] == 0
+    assert process_skin(str(entry), None, str(tmp_path), False, False, no_enhance=True)
+    assert json.loads(entry.read_text())["thumbnailRendererVersion"] == 0

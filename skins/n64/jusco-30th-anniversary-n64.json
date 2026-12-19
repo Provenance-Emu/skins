@@ -2,11 +2,11 @@
   "author": "Darknessblend",
   "gameTypeIdentifier": "com.rileytestut.delta.game.n64",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/d6fe70949afa0c42.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42-landscape.png",
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42-preview-78645875086b.png",
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/d6fe70949afa0c42-preview-28a0abb058c5.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/d6fe70949afa0c42-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/d6fe70949afa0c42-preview-78645875086b.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/d6fe70949afa0c42-preview-28a0abb058c5.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -24,5 +24,6 @@
     "n64"
   ],
   "source": "deltastyles.com",
-  "id": "d6fe70949afa0c42"
+  "id": "d6fe70949afa0c42",
+  "thumbnailRendererVersion": 1
 }

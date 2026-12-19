@@ -2,7 +2,7 @@
   "author": "seanfletchr",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/73895df9ab9d3bb7.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/73895df9ab9d3bb7.png",
   "screenshotURLs": [
     "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/73895df9ab9d3bb7-landscape.png"
   ],
@@ -20,5 +20,6 @@
     "n64"
   ],
   "source": "deltastyles.com",
-  "id": "73895df9ab9d3bb7"
+  "id": "73895df9ab9d3bb7",
+  "thumbnailRendererVersion": 1
 }

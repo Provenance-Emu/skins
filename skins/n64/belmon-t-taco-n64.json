@@ -2,7 +2,7 @@
   "author": "BelmonT",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/90d4c35b48af0352.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/90d4c35b48af0352.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -21,5 +21,6 @@
     "n64"
   ],
   "source": "deltastyles.com",
-  "id": "90d4c35b48af0352"
+  "id": "90d4c35b48af0352",
+  "thumbnailRendererVersion": 1
 }
