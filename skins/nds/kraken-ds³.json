@@ -2,9 +2,10 @@
   "author": "KallmeKraken",
   "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/583fb58fa1d6c765.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/583fb58fa1d6c765.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/583fb58fa1d6c765-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/583fb58fa1d6c765-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/583fb58fa1d6c765-preview-5ae3fce0a0dc.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -22,5 +23,6 @@
     "nds"
   ],
   "source": "deltastyles.com",
-  "id": "583fb58fa1d6c765"
+  "id": "583fb58fa1d6c765",
+  "thumbnailRendererVersion": 1
 }

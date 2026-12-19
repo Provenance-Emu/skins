@@ -2,7 +2,7 @@
   "author": "starvingartist",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/4ce9beceec67aa26.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4ce9beceec67aa26.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -18,5 +18,6 @@
     "mame"
   ],
   "source": "deltastyles.com",
-  "id": "4ce9beceec67aa26"
+  "id": "4ce9beceec67aa26",
+  "thumbnailRendererVersion": 1
 }

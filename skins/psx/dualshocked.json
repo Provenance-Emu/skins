@@ -2,7 +2,7 @@
   "author": "starvingartist",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/544a0da8e618620c.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/544a0da8e618620c.png",
   "screenshotURLs": [
     "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/544a0da8e618620c-landscape.png"
   ],
@@ -20,5 +20,6 @@
     "psx"
   ],
   "source": "deltastyles.com",
-  "id": "544a0da8e618620c"
+  "id": "544a0da8e618620c",
+  "thumbnailRendererVersion": 1
 }

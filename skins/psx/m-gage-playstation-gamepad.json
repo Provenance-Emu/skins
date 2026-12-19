@@ -2,7 +2,7 @@
   "author": "JanZa",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/9ccd566cd5efc318.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/9ccd566cd5efc318.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -18,5 +18,6 @@
     "psx"
   ],
   "source": "deltastyles.com",
-  "id": "9ccd566cd5efc318"
+  "id": "9ccd566cd5efc318",
+  "thumbnailRendererVersion": 1
 }

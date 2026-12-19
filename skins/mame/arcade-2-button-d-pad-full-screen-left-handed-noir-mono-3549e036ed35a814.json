@@ -2,9 +2,9 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.arcade",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-3/3549e036ed35a814.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3549e036ed35a814.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-3/3549e036ed35a814-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3549e036ed35a814-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [
@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/3549e036ed35a814.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/2-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.1.zip",
-  "variantLabel": "Noir Mono"
+  "variantLabel": "Noir Mono",
+  "thumbnailRendererVersion": 1
 }

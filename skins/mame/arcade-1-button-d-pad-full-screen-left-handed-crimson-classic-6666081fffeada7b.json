@@ -2,9 +2,9 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.arcade",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/6666081fffeada7b.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/6666081fffeada7b.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/6666081fffeada7b-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/6666081fffeada7b-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [
@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/6666081fffeada7b.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/1-Button.D-Pad.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
-  "variantLabel": "Crimson Classic"
+  "variantLabel": "Crimson Classic",
+  "thumbnailRendererVersion": 1
 }

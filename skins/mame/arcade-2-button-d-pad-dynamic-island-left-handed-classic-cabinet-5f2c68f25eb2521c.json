@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/5f2c68f25eb2521c.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.6/2-Button.D-Pad.Dynamic.Island.Left-Handed.Zip.-.Part.1.zip",
-  "variantLabel": "Classic Cabinet"
+  "variantLabel": "Classic Cabinet",
+  "thumbnailRendererVersion": 1
 }

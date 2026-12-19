@@ -6,9 +6,13 @@
     "masterSystem"
   ],
   "downloadURL": "https://deltastyles.com/files/skins/509/MANIC_MS.manicskin",
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/20c59516de4f9361.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/20c59516de4f9361.png",
   "screenshotURLs": [
-    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/20c59516de4f9361-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/20c59516de4f9361-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/20c59516de4f9361-preview-3c683f318c8d.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/20c59516de4f9361-preview-3c06a9cd1b78.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/20c59516de4f9361-preview-35fe102e14e9.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/20c59516de4f9361-preview-534525e9a71c.png"
   ],
   "description": null,
   "tags": [
@@ -30,5 +34,6 @@
   "lastUpdated": "2025-07-01",
   "fileSize": null,
   "submittedBy": null,
-  "submittedAt": null
+  "submittedAt": null,
+  "thumbnailRendererVersion": 1
 }

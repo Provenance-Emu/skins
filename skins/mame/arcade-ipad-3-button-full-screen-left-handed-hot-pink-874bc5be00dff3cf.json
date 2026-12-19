@@ -2,9 +2,9 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.arcade",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-5/874bc5be00dff3cf.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/874bc5be00dff3cf.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-5/874bc5be00dff3cf-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/874bc5be00dff3cf-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [
@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/874bc5be00dff3cf.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.10/iPad.3.Button.Full.Screen.Left-Handed.Zip.-.Part.2.zip",
-  "variantLabel": "Hot Pink"
+  "variantLabel": "Hot Pink",
+  "thumbnailRendererVersion": 1
 }

@@ -2,9 +2,9 @@
   "author": "Dwichotomy",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/a6108cdb23c3cfe3.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/a6108cdb23c3cfe3.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/a6108cdb23c3cfe3-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/a6108cdb23c3cfe3-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -23,5 +23,6 @@
     "nds"
   ],
   "source": "deltastyles.com",
-  "id": "a6108cdb23c3cfe3"
+  "id": "a6108cdb23c3cfe3",
+  "thumbnailRendererVersion": 1
 }

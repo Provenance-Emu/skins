@@ -2,9 +2,9 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.arcade",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-4/741ee76bc79c22dd.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/741ee76bc79c22dd.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-4/741ee76bc79c22dd-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/741ee76bc79c22dd-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [
@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/741ee76bc79c22dd.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.9/5-Button.D-Pad.Pro.Left-Handed.Zip.-.Part.1.zip",
-  "variantLabel": "Rose Gold"
+  "variantLabel": "Rose Gold",
+  "thumbnailRendererVersion": 1
 }

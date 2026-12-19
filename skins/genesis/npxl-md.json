@@ -2,7 +2,7 @@
   "author": "atombone",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f179bce869082ecb.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f179bce869082ecb.png",
   "screenshotURLs": [
     "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f179bce869082ecb-landscape.png"
   ],
@@ -20,5 +20,6 @@
     "genesis"
   ],
   "source": "deltastyles.com",
-  "id": "f179bce869082ecb"
+  "id": "f179bce869082ecb",
+  "thumbnailRendererVersion": 1
 }

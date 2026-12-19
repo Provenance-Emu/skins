@@ -2,7 +2,7 @@
   "author": "ark",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/18e55dcc4b684aea.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/18e55dcc4b684aea.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -21,5 +21,6 @@
     "nds"
   ],
   "source": "deltastyles.com",
-  "id": "18e55dcc4b684aea"
+  "id": "18e55dcc4b684aea",
+  "thumbnailRendererVersion": 1
 }

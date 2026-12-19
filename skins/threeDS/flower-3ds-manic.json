@@ -2,7 +2,7 @@
   "author": "mavetchi",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/e9e694c8aa72f21f.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e9e694c8aa72f21f.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -18,5 +18,6 @@
     "threeDS"
   ],
   "source": "deltastyles.com",
-  "id": "e9e694c8aa72f21f"
+  "id": "e9e694c8aa72f21f",
+  "thumbnailRendererVersion": 1
 }

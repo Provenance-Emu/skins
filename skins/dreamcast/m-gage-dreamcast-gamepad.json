@@ -6,7 +6,7 @@
     "dreamcast"
   ],
   "downloadURL": "https://deltastyles.com/files/skins/571/DC_M-Gage_Gamepad.manicskin",
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/cc0d4148aecb1099.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/cc0d4148aecb1099.png",
   "screenshotURLs": [],
   "description": "Controller-focused Dreamcast pad, no on-screen touch controls.",
   "tags": [
@@ -23,5 +23,6 @@
   "lastUpdated": "2025-09-29",
   "fileSize": null,
   "submittedBy": null,
-  "submittedAt": null
+  "submittedAt": null,
+  "thumbnailRendererVersion": 1
 }

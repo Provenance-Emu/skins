@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/ec1da3d746e6a7ea.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/3-Button_Genesis.Notch.Full.Screen.Left-Handed.-.Part.1.zip",
-  "variantLabel": "Classic Cabinet"
+  "variantLabel": "Classic Cabinet",
+  "thumbnailRendererVersion": 1
 }

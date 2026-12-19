@@ -6,9 +6,13 @@
     "saturn"
   ],
   "downloadURL": "https://deltastyles.com/files/skins/510/MANIC_SS.manicskin",
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/dc6c834a957789e0.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/dc6c834a957789e0.png",
   "screenshotURLs": [
-    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/dc6c834a957789e0-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/dc6c834a957789e0-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/dc6c834a957789e0-preview-ae654c92cf54.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/dc6c834a957789e0-preview-5ad25786df15.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/dc6c834a957789e0-preview-df731c383b24.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/dc6c834a957789e0-preview-b458cb785b30.png"
   ],
   "description": null,
   "tags": [
@@ -30,5 +34,6 @@
   "lastUpdated": "2025-07-04",
   "fileSize": null,
   "submittedBy": null,
-  "submittedAt": null
+  "submittedAt": null,
+  "thumbnailRendererVersion": 1
 }

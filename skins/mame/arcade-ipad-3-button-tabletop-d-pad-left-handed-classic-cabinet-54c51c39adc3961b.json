@@ -2,9 +2,9 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.arcade",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-5/54c51c39adc3961b.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/54c51c39adc3961b.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-5/54c51c39adc3961b-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/54c51c39adc3961b-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [
@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/54c51c39adc3961b.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.11/iPad.3.Button.Tabletop.D-Pad.Left-Handed.Zip.-.Part.2.zip",
-  "variantLabel": "Classic Cabinet"
+  "variantLabel": "Classic Cabinet",
+  "thumbnailRendererVersion": 1
 }

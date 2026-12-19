@@ -2,7 +2,7 @@
   "author": "akiin",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-3/bdfc74bed1f58205.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/bdfc74bed1f58205.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -21,5 +21,6 @@
     "threeDS"
   ],
   "source": "deltastyles.com",
-  "id": "bdfc74bed1f58205"
+  "id": "bdfc74bed1f58205",
+  "thumbnailRendererVersion": 1
 }

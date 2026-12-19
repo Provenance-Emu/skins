@@ -22,5 +22,6 @@
   "name": "Neo Geo Pocket",
   "systems": [
     "gba"
-  ]
+  ],
+  "thumbnailRendererVersion": 1
 }

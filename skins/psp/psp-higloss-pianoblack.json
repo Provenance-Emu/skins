@@ -2,9 +2,9 @@
   "author": "starvingartist",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/24fefe1fb97c938a.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/24fefe1fb97c938a.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/24fefe1fb97c938a-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/24fefe1fb97c938a-landscape.png"
   ],
   "tags": [
     "edge-to-edge",
@@ -32,5 +32,6 @@
   ],
   "downloadURL": "https://deltastyles.com/files/skins/540/psp-higloss-pianoblack.manicskin",
   "description": null,
-  "source": "deltastyles.com"
+  "source": "deltastyles.com",
+  "thumbnailRendererVersion": 1
 }

@@ -2,9 +2,9 @@
   "author": "starvingartist",
   "gameTypeIdentifier": "com.rileytestut.delta.game.snes",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/e36ea2360b445a29.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e36ea2360b445a29.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-7/e36ea2360b445a29-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e36ea2360b445a29-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -23,5 +23,6 @@
   ],
   "source": "deltastyles.com",
   "variantLabel": "snes-pocket-joycon-delta-ver2",
-  "id": "e36ea2360b445a29"
+  "id": "e36ea2360b445a29",
+  "thumbnailRendererVersion": 1
 }

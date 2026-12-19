@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/c1e7d0dfc2ea7e1e.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-Left-Handed-Mirror/6-Button_Genesis.Notch.Left-Handed.-.Part.3.zip",
-  "variantLabel": "Blackout"
+  "variantLabel": "Blackout",
+  "thumbnailRendererVersion": 1
 }

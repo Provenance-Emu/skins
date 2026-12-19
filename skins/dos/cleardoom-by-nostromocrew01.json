@@ -2,7 +2,7 @@
   "author": "starvingartist",
   "gameTypeIdentifier": "public.aoshuang.game.dos",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/2c4a828741b3ac3f.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/2c4a828741b3ac3f.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -18,5 +18,6 @@
     "dos"
   ],
   "source": "deltastyles.com",
-  "id": "2c4a828741b3ac3f"
+  "id": "2c4a828741b3ac3f",
+  "thumbnailRendererVersion": 1
 }

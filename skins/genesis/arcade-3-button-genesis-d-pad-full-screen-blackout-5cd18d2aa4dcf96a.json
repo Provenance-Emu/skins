@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/5cd18d2aa4dcf96a.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis/3-Button_Genesis.D-Pad.Notch.Full.Screen.-.Part.3.zip",
-  "variantLabel": "Blackout"
+  "variantLabel": "Blackout",
+  "thumbnailRendererVersion": 1
 }

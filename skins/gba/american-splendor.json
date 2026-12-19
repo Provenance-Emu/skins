@@ -20,5 +20,6 @@
   "name": "American Splendor",
   "systems": [
     "gba"
-  ]
+  ],
+  "thumbnailRendererVersion": 1
 }

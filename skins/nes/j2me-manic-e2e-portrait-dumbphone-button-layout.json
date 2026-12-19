@@ -2,9 +2,13 @@
   "author": "Aleks",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/3d947381ec71f227.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3d947381ec71f227.png",
   "screenshotURLs": [
-    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3d947381ec71f227-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3d947381ec71f227-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3d947381ec71f227-preview-636511fe1eb9.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3d947381ec71f227-preview-3127059afb5c.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3d947381ec71f227-preview-3f31112d2159.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3d947381ec71f227-preview-533b1ab6ef86.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -20,5 +24,6 @@
     "nes"
   ],
   "source": "deltastyles.com",
-  "id": "3d947381ec71f227"
+  "id": "3d947381ec71f227",
+  "thumbnailRendererVersion": 1
 }

@@ -2,8 +2,10 @@
   "author": "BlueSteve945",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/c42ef3555a6e19b2.png",
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c42ef3555a6e19b2.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c42ef3555a6e19b2-preview-ae519025725f.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -18,5 +20,6 @@
     "gba"
   ],
   "source": "deltastyles.com",
-  "id": "c42ef3555a6e19b2"
+  "id": "c42ef3555a6e19b2",
+  "thumbnailRendererVersion": 1
 }

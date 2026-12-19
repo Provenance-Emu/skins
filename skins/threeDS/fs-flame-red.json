@@ -2,9 +2,9 @@
   "author": "stars33k",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-3/63a7694f5dbffe11.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/63a7694f5dbffe11.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-3/63a7694f5dbffe11-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/63a7694f5dbffe11-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -23,5 +23,6 @@
     "threeDS"
   ],
   "source": "deltastyles.com",
-  "id": "63a7694f5dbffe11"
+  "id": "63a7694f5dbffe11",
+  "thumbnailRendererVersion": 1
 }

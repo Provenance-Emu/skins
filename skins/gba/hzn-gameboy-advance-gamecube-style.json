@@ -2,7 +2,7 @@
   "author": "HoriZon",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/ac548bba782f5b21.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/ac548bba782f5b21.png",
   "screenshotURLs": [
     "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/ac548bba782f5b21-landscape.png"
   ],
@@ -20,5 +20,6 @@
     "gba"
   ],
   "source": "deltastyles.com",
-  "id": "ac548bba782f5b21"
+  "id": "ac548bba782f5b21",
+  "thumbnailRendererVersion": 1
 }

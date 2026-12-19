@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/01d2526f668fc97e.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.5/4-Button.Classic.D-Pad.Full.Screen.Zip.-.Part.1.zip",
-  "variantLabel": "Plain (No Glow)"
+  "variantLabel": "Plain (No Glow)",
+  "thumbnailRendererVersion": 1
 }

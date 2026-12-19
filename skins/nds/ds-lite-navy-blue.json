@@ -2,7 +2,7 @@
   "author": "pinedant",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/ad3d44462cc35376.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/ad3d44462cc35376.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -21,5 +21,6 @@
     "nds"
   ],
   "source": "deltastyles.com",
-  "id": "ad3d44462cc35376"
+  "id": "ad3d44462cc35376",
+  "thumbnailRendererVersion": 1
 }

@@ -2,7 +2,7 @@
   "author": "BelmonT",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/161704562e4e93d8.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/161704562e4e93d8.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -21,5 +21,6 @@
     "dreamcast"
   ],
   "source": "deltastyles.com",
-  "id": "161704562e4e93d8"
+  "id": "161704562e4e93d8",
+  "thumbnailRendererVersion": 1
 }

@@ -28,5 +28,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/d0f1f28e3a5e073f.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/v1.5/1-Button.D-Pad.Dynamic.Island.Zip.-.Part.1.zip",
-  "variantLabel": "Plain (No Glow)"
+  "variantLabel": "Plain (No Glow)",
+  "thumbnailRendererVersion": 1
 }

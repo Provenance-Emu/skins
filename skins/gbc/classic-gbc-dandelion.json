@@ -2,9 +2,13 @@
   "author": "pinedant",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/44ab85e1b6f2875a.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/44ab85e1b6f2875a.png",
   "screenshotURLs": [
-    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/44ab85e1b6f2875a-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/44ab85e1b6f2875a-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/44ab85e1b6f2875a-preview-b538a964edba.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/44ab85e1b6f2875a-preview-8c96d81ef8fb.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/44ab85e1b6f2875a-preview-9c3b754523bc.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/44ab85e1b6f2875a-preview-e6ba3298dc3f.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -23,5 +27,6 @@
     "gbc"
   ],
   "source": "deltastyles.com",
-  "id": "44ab85e1b6f2875a"
+  "id": "44ab85e1b6f2875a",
+  "thumbnailRendererVersion": 1
 }

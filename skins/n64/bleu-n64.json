@@ -22,5 +22,6 @@
   "name": "Bleu N64",
   "systems": [
     "n64"
-  ]
+  ],
+  "thumbnailRendererVersion": 1
 }

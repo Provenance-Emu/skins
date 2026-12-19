@@ -2,7 +2,7 @@
   "author": "R3BEL",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/e7003213fc65a8ef.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e7003213fc65a8ef.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -21,5 +21,6 @@
     "gba"
   ],
   "source": "deltastyles.com",
-  "id": "e7003213fc65a8ef"
+  "id": "e7003213fc65a8ef",
+  "thumbnailRendererVersion": 1
 }

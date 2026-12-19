@@ -2,7 +2,7 @@
   "author": "BelmonT",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/5ffe280e2e9f35cd.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/5ffe280e2e9f35cd.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -21,5 +21,6 @@
     "psx"
   ],
   "source": "deltastyles.com",
-  "id": "5ffe280e2e9f35cd"
+  "id": "5ffe280e2e9f35cd",
+  "thumbnailRendererVersion": 1
 }

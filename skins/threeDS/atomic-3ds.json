@@ -2,7 +2,7 @@
   "author": "Daiuno",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/a32c48c57183ce9e.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/a32c48c57183ce9e.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -18,5 +18,6 @@
     "threeDS"
   ],
   "source": "deltastyles.com",
-  "id": "a32c48c57183ce9e"
+  "id": "a32c48c57183ce9e",
+  "thumbnailRendererVersion": 1
 }

@@ -2,7 +2,7 @@
   "author": "Cappucho",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/69aed431f4dc4286.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/69aed431f4dc4286.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -18,5 +18,6 @@
     "nds"
   ],
   "source": "deltastyles.com",
-  "id": "69aed431f4dc4286"
+  "id": "69aed431f4dc4286",
+  "thumbnailRendererVersion": 1
 }

@@ -2,7 +2,7 @@
   "author": "starvingartist",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f4ec19d5c34e3f6a.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f4ec19d5c34e3f6a.png",
   "screenshotURLs": [
     "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f4ec19d5c34e3f6a-landscape.png"
   ],
@@ -23,5 +23,6 @@
     "nds"
   ],
   "source": "deltastyles.com",
-  "id": "f4ec19d5c34e3f6a"
+  "id": "f4ec19d5c34e3f6a",
+  "thumbnailRendererVersion": 1
 }

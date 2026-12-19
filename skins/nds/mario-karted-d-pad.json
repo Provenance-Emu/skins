@@ -2,9 +2,9 @@
   "author": "jellykebab",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/2a5ba6a513610b68.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/2a5ba6a513610b68.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/2a5ba6a513610b68-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/2a5ba6a513610b68-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -23,5 +23,6 @@
     "nds"
   ],
   "source": "deltastyles.com",
-  "id": "2a5ba6a513610b68"
+  "id": "2a5ba6a513610b68",
+  "thumbnailRendererVersion": 1
 }

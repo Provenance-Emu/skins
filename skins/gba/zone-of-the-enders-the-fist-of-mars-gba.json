@@ -2,7 +2,7 @@
   "author": "dub_gaming",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/ab060deae2bb3426.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/ab060deae2bb3426.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -18,5 +18,6 @@
     "gba"
   ],
   "source": "deltastyles.com",
-  "id": "ab060deae2bb3426"
+  "id": "ab060deae2bb3426",
+  "thumbnailRendererVersion": 1
 }

@@ -20,5 +20,6 @@
   "name": "Mini MAME",
   "systems": [
     "gba"
-  ]
+  ],
+  "thumbnailRendererVersion": 1
 }

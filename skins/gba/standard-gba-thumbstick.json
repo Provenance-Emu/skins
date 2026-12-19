@@ -22,5 +22,6 @@
   "name": "Standard GBA Thumbstick",
   "systems": [
     "gba"
-  ]
+  ],
+  "thumbnailRendererVersion": 1
 }

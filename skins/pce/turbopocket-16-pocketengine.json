@@ -2,9 +2,9 @@
   "author": "starvingartist",
   "gameTypeIdentifier": "public.aoshuang.game.pce",
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/3250b71a99adf340.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3250b71a99adf340.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/3250b71a99adf340-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/3250b71a99adf340-landscape.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -23,5 +23,6 @@
     "pce"
   ],
   "source": "deltastyles.com",
-  "id": "3250b71a99adf340"
+  "id": "3250b71a99adf340",
+  "thumbnailRendererVersion": 1
 }

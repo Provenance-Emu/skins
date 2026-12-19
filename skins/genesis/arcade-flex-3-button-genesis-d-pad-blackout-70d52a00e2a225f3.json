@@ -33,5 +33,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/70d52a00e2a225f3.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Genesis-FLEX/3-Button.Genesis.Flex.D-Pad.Zip.-.Part.3.zip",
-  "variantLabel": "Blackout"
+  "variantLabel": "Blackout",
+  "thumbnailRendererVersion": 1
 }

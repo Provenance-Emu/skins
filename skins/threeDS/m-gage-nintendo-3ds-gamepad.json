@@ -2,7 +2,7 @@
   "author": "JanZa",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/a845e913cad0c960.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/a845e913cad0c960.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -18,5 +18,6 @@
     "threeDS"
   ],
   "source": "deltastyles.com",
-  "id": "a845e913cad0c960"
+  "id": "a845e913cad0c960",
+  "thumbnailRendererVersion": 1
 }

@@ -22,5 +22,6 @@
   "name": "TurboGrafx-16",
   "systems": [
     "gba"
-  ]
+  ],
+  "thumbnailRendererVersion": 1
 }

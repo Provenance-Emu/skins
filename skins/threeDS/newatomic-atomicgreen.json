@@ -2,9 +2,11 @@
   "author": "matthias88",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-3/77d34cfe2e81bbaf.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/77d34cfe2e81bbaf.png",
   "screenshotURLs": [
-    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-3/77d34cfe2e81bbaf-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/77d34cfe2e81bbaf-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/77d34cfe2e81bbaf-preview-d6fd489a30ea.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/77d34cfe2e81bbaf-preview-6f6c14264ebe.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -23,5 +25,6 @@
     "threeDS"
   ],
   "source": "deltastyles.com",
-  "id": "77d34cfe2e81bbaf"
+  "id": "77d34cfe2e81bbaf",
+  "thumbnailRendererVersion": 1
 }

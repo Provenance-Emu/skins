@@ -22,5 +22,6 @@
   "name": "N64 Two Thumbsticks",
   "systems": [
     "n64"
-  ]
+  ],
+  "thumbnailRendererVersion": 1
 }
