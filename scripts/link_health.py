@@ -449,7 +449,7 @@ def update_health(health: dict, skins: list[dict], results: dict[str, dict], tod
         same = prev and prev.get("url") == url and prev.get("result") == res["result"]
         new[sid] = {
             "url": url,
-            **{k: v for k, v in res.items() if k not in ("variants", "dualScreen", "format2", "deviceSupport")},
+            **{k: v for k, v in res.items() if k not in ("variants", "dualScreen", "format2", "deviceSupport", "controlArt")},
             "failures": prev["failures"] + 1 if same else 1,
             "firstFailedAt": prev["firstFailedAt"] if same else today,
             "lastCheckedAt": today,

@@ -765,7 +765,7 @@ def process_skin(json_path: str, shards: "thumbnail_shards.ShardSet | None",
     # Re-host those images ourselves so they work on the skins site.
     needs_mirror = "deltastyles.com/images/" in thumb_url
 
-    if not force and not kwargs.get("gallery") and thumb_url and not needs_mirror and not preview_version.stale(entry):
+    if not force and not kwargs.get("gallery") and thumb_url and not needs_mirror and not preview_version.stale(entry, kwargs.get("refresh", {}).get(skin_id) == dl_url):
         return False  # Already has a self-hosted thumbnail
 
     if thumb_url and not needs_mirror and not dry_run and not kwargs.get("no_enhance"):
@@ -1112,7 +1112,7 @@ def main():
             if args.promote:
                 done = promote_skin(path, shards, args.thumbnails_dir, args.dry_run)
             else:
-                done = process_skin(path, shards, args.thumbnails_dir, args.dry_run, True,
+                done = process_skin(path, shards, args.thumbnails_dir, args.dry_run, args.force, refresh=refresh,
                                     no_enhance=args.no_enhance, gallery=args.gallery)
             if done:
                 updated += 1
