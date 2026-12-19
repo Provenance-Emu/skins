@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "lastUpdated": "2026-12-19T06:27:25Z",
+  "lastUpdated": "2026-12-19T07:05:04Z",
   "totalSkins": 9197,
   "heldDownloadURLHashes": [
     "016441375caa242e393f733b764eebbfff79bd5bed0f35f17a7773af3217bf46",
@@ -10558,14 +10558,7 @@
         "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/aec66ca414b65847-landscape.png"
       ],
       "tags": [],
-      "deviceSupport": [
-        "ipad",
-        "ipad-landscape",
-        "ipad-portrait",
-        "iphone",
-        "iphone-landscape",
-        "iphone-portrait"
-      ],
+      "deviceSupport": [],
       "downloadCount": 586,
       "rating": null,
       "lastUpdated": null,
@@ -17994,14 +17987,7 @@
         "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/46433dfb916f7ef6-landscape.png"
       ],
       "tags": [],
-      "deviceSupport": [
-        "ipad",
-        "ipad-landscape",
-        "ipad-portrait",
-        "iphone",
-        "iphone-landscape",
-        "iphone-portrait"
-      ],
+      "deviceSupport": [],
       "downloadCount": 542,
       "rating": null,
       "lastUpdated": null,
@@ -345349,14 +345335,7 @@
         "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/2ab92a23e65241d2-landscape.png"
       ],
       "tags": [],
-      "deviceSupport": [
-        "ipad",
-        "ipad-landscape",
-        "ipad-portrait",
-        "iphone",
-        "iphone-landscape",
-        "iphone-portrait"
-      ],
+      "deviceSupport": [],
       "downloadCount": 516,
       "rating": null,
       "lastUpdated": null,
