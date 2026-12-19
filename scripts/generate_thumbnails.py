@@ -430,9 +430,9 @@ def enhance_thumbnail(png_bytes: bytes, info: dict,
         print(f"    Enhanced: {len(png_bytes):,} → {len(enhanced):,} bytes")
         return enhanced
     except Exception as e:
-        print(f"    Enhancement failed ({e}), using raw PNG", file=sys.stderr)
         if load_image is not None:
             raise
+        print(f"    Enhancement failed ({e}), using raw PNG", file=sys.stderr)
         return png_bytes
 
 
@@ -842,9 +842,22 @@ def process_skin(json_path: str, shards: "thumbnail_shards.ShardSet | None",
         def load_control(name):
             return extract_thumbnail_png(dl_url, [name])
 
+        incomplete = False
+
+        def render(data, layout, mapping):
+            nonlocal incomplete
+            try:
+                return enhance_thumbnail(data, info, layout, mapping, load_control)
+            except Exception as error:
+                if thumb_url:
+                    raise  # Keep the previous published previews intact.
+                incomplete = True
+                print(f"    Using temporary raw preview: {error}", file=sys.stderr)
+                return data
+
         # Step 3b: Enhance — fill screens with correct mapping, smart-crop, bezel, square
         if not kwargs.get("no_enhance"):
-            png_bytes = enhance_thumbnail(png_bytes, info, portrait_rep, portrait_mapping, load_control)
+            png_bytes = render(png_bytes, portrait_rep, portrait_mapping)
 
         # Step 3c: Generate landscape screenshot for screenshotURLs
         landscape_png = None
@@ -856,8 +869,7 @@ def process_skin(json_path: str, shards: "thumbnail_shards.ShardSet | None",
             different_assets = [a for a in land_assets if a not in portrait_asset_set]
             landscape_png = extract_thumbnail_png(dl_url, different_assets)
             if landscape_png and not kwargs.get("no_enhance"):
-                landscape_png = enhance_thumbnail(landscape_png, info,
-                                                  landscape_rep, landscape_mapping, load_control)
+                landscape_png = render(landscape_png, landscape_rep, landscape_mapping)
 
         # Every download gets previews of its distinct device and alternate layouts.
         # The primary/landscape filenames stay stable for already published catalogs.
@@ -866,7 +878,7 @@ def process_skin(json_path: str, shards: "thumbnail_shards.ShardSet | None",
                 continue
             image = extract_thumbnail_png(dl_url, find_image_assets(info, rep))
             if image and not kwargs.get("no_enhance"):
-                image = enhance_thumbnail(image, info, rep, mapping, load_control)
+                image = render(image, rep, mapping)
             if image:
                 extra_previews.append((f"{skin_id}-preview-{key}.png", image))
 
@@ -922,8 +934,10 @@ def process_skin(json_path: str, shards: "thumbnail_shards.ShardSet | None",
         preview_urls.append(url)
 
     # Step 5: Update JSON — prefer release URLs, fallback to repo URLs
-    if needs_mirror or kwargs.get("no_enhance") or not PIL_AVAILABLE:
+    if needs_mirror:
         entry.pop("thumbnailRendererVersion", None)
+    elif incomplete or kwargs.get("no_enhance") or not PIL_AVAILABLE:
+        entry["thumbnailRendererVersion"] = 0
     else:
         entry["thumbnailRendererVersion"] = preview_version.RENDERER_VERSION
     entry["thumbnailURL"] = release_url or repo_url

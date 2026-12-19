@@ -291,3 +291,12 @@ def test_failed_control_refresh_preserves_old_preview(tmp_path, monkeypatch):
         process_skin(str(entry), None, str(tmp_path), False, False)
     assert json.loads(entry.read_text()) == original
     assert not (tmp_path / "abc.png").exists()
+
+    original.pop("thumbnailURL")
+    original.pop("thumbnailRendererVersion")
+    entry.write_text(json.dumps(original))
+    assert process_skin(str(entry), None, str(tmp_path), False, False)
+    fallback = json.loads(entry.read_text())
+    assert fallback["thumbnailRendererVersion"] == 0
+    assert process_skin(str(entry), None, str(tmp_path), False, False, no_enhance=True)
+    assert json.loads(entry.read_text())["thumbnailRendererVersion"] == 0
