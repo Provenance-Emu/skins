@@ -14305,18 +14305,6 @@
       "iphone-portrait"
     ]
   },
-  "2ab92a23e65241d2": {
-    "url": "https://deltastyles.com/files/skins/minimalredux.nes.deltaskin",
-    "variants": [],
-    "deviceSupport": [
-      "ipad",
-      "ipad-landscape",
-      "ipad-portrait",
-      "iphone",
-      "iphone-landscape",
-      "iphone-portrait"
-    ]
-  },
   "2ab9dc3e424d40d4": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/2ab9dc3e424d40d4.manicskin",
     "variants": [],
@@ -23420,18 +23408,6 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
-    ]
-  },
-  "46433dfb916f7ef6": {
-    "url": "https://deltastyles.com/files/skins/minimalredux.gbc.deltaskin",
-    "variants": [],
-    "deviceSupport": [
-      "ipad",
-      "ipad-landscape",
-      "ipad-portrait",
-      "iphone",
-      "iphone-landscape",
-      "iphone-portrait"
     ]
   },
   "46503b6b0671aa48": {
@@ -58867,18 +58843,6 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/aec61eef2a665d2a.manicskin",
     "variants": [],
     "deviceSupport": [
-      "iphone",
-      "iphone-landscape",
-      "iphone-portrait"
-    ]
-  },
-  "aec66ca414b65847": {
-    "url": "https://deltastyles.com/files/skins/minimalredux.gba.deltaskin",
-    "variants": [],
-    "deviceSupport": [
-      "ipad",
-      "ipad-landscape",
-      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
