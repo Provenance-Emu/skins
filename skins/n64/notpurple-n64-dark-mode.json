@@ -2,9 +2,14 @@
   "author": "JWiLLeh",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/c85cb3c69edad2c7.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c85cb3c69edad2c7.png",
   "screenshotURLs": [
-    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c85cb3c69edad2c7-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c85cb3c69edad2c7-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c85cb3c69edad2c7-preview-6a23b8817ab4.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c85cb3c69edad2c7-preview-aeb6de19e6d5.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c85cb3c69edad2c7-preview-8036b244b4c0.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c85cb3c69edad2c7-preview-d01241d74961.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/c85cb3c69edad2c7-preview-addde0580d64.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -20,5 +25,6 @@
     "n64"
   ],
   "source": "deltastyles.com",
-  "id": "c85cb3c69edad2c7"
+  "id": "c85cb3c69edad2c7",
+  "thumbnailRendererVersion": 1
 }

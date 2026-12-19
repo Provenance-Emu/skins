@@ -2,9 +2,11 @@
   "author": "parosilience",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/f7b5212e62a8448a.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f7b5212e62a8448a.png",
   "screenshotURLs": [
-    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f7b5212e62a8448a-landscape.png"
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f7b5212e62a8448a-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f7b5212e62a8448a-preview-3c302771fc02.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/f7b5212e62a8448a-preview-efcc62ebdf76.png"
   ],
   "tags": [],
   "deviceSupport": [],
@@ -20,5 +22,6 @@
     "n64"
   ],
   "source": "deltastyles.com",
-  "id": "f7b5212e62a8448a"
+  "id": "f7b5212e62a8448a",
+  "thumbnailRendererVersion": 1
 }

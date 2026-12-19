@@ -2,7 +2,7 @@
   "author": "HoriZon",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/16c09e97f8c1e9ff.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/16c09e97f8c1e9ff.png",
   "screenshotURLs": [
     "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/16c09e97f8c1e9ff-landscape.png"
   ],
@@ -20,5 +20,6 @@
     "n64"
   ],
   "source": "deltastyles.com",
-  "id": "16c09e97f8c1e9ff"
+  "id": "16c09e97f8c1e9ff",
+  "thumbnailRendererVersion": 1
 }

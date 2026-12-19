@@ -2,8 +2,10 @@
   "author": "darksquid18",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/e69e7b00732cb997.png",
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e69e7b00732cb997.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e69e7b00732cb997-preview-6a269a2705a1.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -21,5 +23,6 @@
     "n64"
   ],
   "source": "deltastyles.com",
-  "id": "e69e7b00732cb997"
+  "id": "e69e7b00732cb997",
+  "thumbnailRendererVersion": 1
 }

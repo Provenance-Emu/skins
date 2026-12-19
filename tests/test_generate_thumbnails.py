@@ -256,3 +256,38 @@ def test_resting_control_art_from_mixed_archive(tmp_path, monkeypatch):
     assert canvas.getpixel((11, 3)) == (255, 0, 0, 255)
     assert canvas.getpixel((16, 4)) == (0, 0, 255, 255)
     assert canvas.getpixel((0, 0)) == (0, 0, 0, 0)
+
+
+@pytest.mark.parametrize("item", [{"thumbstick": {"name": "stick.png"}},
+                                  {"asset": {"normal": "A.pdf"}},
+                                  {"states": {"normal": {"image": "A.png"}}}])
+def test_preview_migration(item):
+    import preview_version as v
+    entry = {"id": "abc", "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/abc.png"}
+    assert not v.stale(entry)
+    assert v.stale(entry, v.has_control_art({"iphone": {"standard": {"portrait": {"items": [item]}}}}))
+    assert not v.stale(dict(entry, thumbnailURL="https://example.com/custom.png"), True)
+    assert not v.stale(dict(entry, thumbnailRendererVersion=v.RENDERER_VERSION), True)
+    assert v.stale(dict(entry, thumbnailRendererVersion=v.RENDERER_VERSION - 1))
+
+
+def test_failed_control_refresh_preserves_old_preview(tmp_path, monkeypatch):
+    import generate_thumbnails as gt
+    image = pytest.importorskip("PIL.Image")
+    entry = tmp_path / "test.json"
+    original = {"id": "abc", "thumbnailURL": "old", "thumbnailRendererVersion": 0,
+                "downloadURL": "https://example.org/skin"}
+    entry.write_text(json.dumps(original))
+    rep = {"mappingSize": {"width": 10, "height": 10}, "assets": {"small": "body.png"},
+           "items": [{"frame": {"x": 0, "y": 0, "width": 10, "height": 10},
+                      "thumbstick": {"name": "missing.png", "width": 5, "height": 5}}]}
+    info = {"representations": {"iphone": {"standard": {"portrait": rep}}}}
+    buf = io.BytesIO()
+    image.new("RGBA", (10, 10), "black").save(buf, "PNG")
+    monkeypatch.setattr(gt, "stream_extract_info_json", lambda *args: info)
+    monkeypatch.setattr(gt, "extract_thumbnail_png",
+                        lambda url, names: buf.getvalue() if "body.png" in names else None)
+    with pytest.raises(ValueError, match="Missing control artwork"):
+        gt.process_skin(str(entry), None, str(tmp_path), False, False)
+    assert json.loads(entry.read_text()) == original
+    assert not (tmp_path / "abc.png").exists()

@@ -45,6 +45,7 @@ except ImportError:
 sys.path.insert(0, str(Path(__file__).parent))
 import polite_http
 import thumbnail_shards
+import preview_version
 from extract_metadata import stream_extract_info_json, _full_download_extract
 from link_health import find_asset
 
@@ -394,6 +395,9 @@ def composite_controls(image, rep, mapping, load_image):
                 image.alpha_composite(art.resize((x1 - x0, y1 - y0), Image.Resampling.LANCZOS, box),
                                       (x0, y0))
                 break
+        else:
+            if any(isinstance(n, str) and n for n in names):
+                raise ValueError(f"Missing control artwork: {names}")
 
 
 def enhance_thumbnail(png_bytes: bytes, info: dict,
@@ -427,6 +431,8 @@ def enhance_thumbnail(png_bytes: bytes, info: dict,
         return enhanced
     except Exception as e:
         print(f"    Enhancement failed ({e}), using raw PNG", file=sys.stderr)
+        if load_image is not None:
+            raise
         return png_bytes
 
 
@@ -759,8 +765,14 @@ def process_skin(json_path: str, shards: "thumbnail_shards.ShardSet | None",
     # Re-host those images ourselves so they work on the skins site.
     needs_mirror = "deltastyles.com/images/" in thumb_url
 
-    if not force and not kwargs.get("gallery") and thumb_url and not needs_mirror:
+    if not force and not kwargs.get("gallery") and thumb_url and not needs_mirror and not preview_version.stale(entry):
         return False  # Already has a self-hosted thumbnail
+
+    if thumb_url and not needs_mirror and not dry_run and not kwargs.get("no_enhance"):
+        # Keep the original release available until the rebuilt catalog points to
+        # the replacement. Avoid thousands of destructive release API writes.
+        if preview_version.stale(entry, True):
+            shards = None
 
     if not dl_url and not needs_mirror:
         print(f"  Skipping {name}: no downloadURL")
@@ -910,6 +922,10 @@ def process_skin(json_path: str, shards: "thumbnail_shards.ShardSet | None",
         preview_urls.append(url)
 
     # Step 5: Update JSON — prefer release URLs, fallback to repo URLs
+    if needs_mirror or kwargs.get("no_enhance") or not PIL_AVAILABLE:
+        entry.pop("thumbnailRendererVersion", None)
+    else:
+        entry["thumbnailRendererVersion"] = preview_version.RENDERER_VERSION
     entry["thumbnailURL"] = release_url or repo_url
     # Populate screenshotURLs: landscape view (if generated) goes here
     existing_shots = [u for u in (entry.get("screenshotURLs") or [])
@@ -1028,6 +1044,8 @@ def main():
     if args.cache_dir:
         polite_http.set_client(polite_http.PoliteClient(cache_dir=args.cache_dir))
 
+    manifest = polite_http.get_client().cache_dir / preview_version.MANIFEST
+    refresh = json.loads(manifest.read_text()) if manifest.exists() else {}
     # Find skins needing thumbnails
     to_process = []
     for root, dirs, files in os.walk(args.skins_dir):
@@ -1044,7 +1062,10 @@ def main():
             if args.promote:
                 if raw_thumbnail_names(entry):
                     to_process.append(path)
-            elif args.force or args.gallery or not thumb or needs_mirror:
+            elif (args.force or args.gallery or not thumb or needs_mirror
+                  or preview_version.stale(entry)
+                  or (entry.get("downloadURL") and refresh.get(entry.get("id")) == entry["downloadURL"]
+                      and preview_version.stale(entry, True))):
                 to_process.append(path)
 
     print(f"Skins needing thumbnails: {len(to_process)}")
@@ -1077,7 +1098,7 @@ def main():
             if args.promote:
                 done = promote_skin(path, shards, args.thumbnails_dir, args.dry_run)
             else:
-                done = process_skin(path, shards, args.thumbnails_dir, args.dry_run, args.force,
+                done = process_skin(path, shards, args.thumbnails_dir, args.dry_run, True,
                                     no_enhance=args.no_enhance, gallery=args.gallery)
             if done:
                 updated += 1

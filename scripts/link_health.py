@@ -39,6 +39,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import zipfile
+import preview_version
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
@@ -196,7 +197,7 @@ def _is_junk(name: str) -> bool:
     return name.startswith("__MACOSX/") or name.rsplit("/", 1)[-1] == ".DS_Store"
 
 
-def classify_archive(zf: zipfile.ZipFile, *, record_device_support: bool = False) -> dict:
+def classify_archive(zf: zipfile.ZipFile, *, record_device_support: bool = False, record_controls: bool = False) -> dict:
     """Classify an opened archive. Returns {"result": ..., ...}."""
     try:
         names = [n for n in zf.namelist() if not _is_junk(n)]
@@ -234,6 +235,9 @@ def classify_archive(zf: zipfile.ZipFile, *, record_device_support: bool = False
             return {"result": "invalid_format2", "error": verdict["error"][:200], **seen}
         seen["format2"] = True
 
+    if record_controls and any(preview_version.has_control_art(info.get(key))
+           for key in ("representations", "altRepresentations")):
+        seen["controlArt"] = True
     layouts = list(_layouts(info.get("representations")))
     files = [n for n in zf.namelist() if not n.endswith("/")]
     broken = []
@@ -406,7 +410,7 @@ def check_url(url: str) -> dict:
     if zf is None:
         return {"result": "not_zip", "contentType": detail.get("contentType")}
     try:
-        return classify_archive(zf, record_device_support=True)
+        return classify_archive(zf, record_device_support=True, record_controls=True)
     except Exception as e:
         return {"result": "network_error", "error": f"{type(e).__name__}: {e}"[:200]}
     finally:
@@ -589,10 +593,20 @@ def main():
     print(f"Hidden from catalog: {len(hidden)}  Repackable: {len(repackable)}  "
           f"Missing some layouts' artwork (still listed): {len(partial)}")
 
+    refresh = {}
     exported = 0
     if args.export_cache:
-        wanted = [s["downloadURL"] for s in load_skins(args.skins_dir) if needs_thumbnail(s)]
+        refresh = {s["id"]: s["downloadURL"] for s in skins
+                   if results[s["id"]].get("result") == "ok"
+                   and preview_version.stale(s, results[s["id"]].get("controlArt", False))}
+        wanted = [s["downloadURL"] for s in load_skins(args.skins_dir)
+                  if needs_thumbnail(s) or s["id"] in refresh]
         exported = client.export(wanted, args.export_cache)
+        if refresh:
+            # Range-checked hosts may have no cached file. Ship the manifest anyway.
+            Path(args.export_cache).mkdir(parents=True, exist_ok=True)
+            (Path(args.export_cache) / preview_version.MANIFEST).write_text(json.dumps(refresh))
+            print(f"Queued {len(refresh)} renderer refreshes")
         print(f"Exported {exported} cached archive(s) for the thumbnail job to {args.export_cache}")
     if os.environ.get("SKIN_CACHE_DIR") or args.cache_dir:
         pruned = client.prune(args.cache_max_mb * 1024 * 1024)
@@ -602,7 +616,7 @@ def main():
     gh_out = os.environ.get("GITHUB_OUTPUT")
     if gh_out:
         with open(gh_out, "a") as f:
-            f.write(f"exported={exported}\n")
+            f.write(f"exported={exported + int(bool(refresh))}\n")
             f.write(f"blocked_hosts={','.join(sorted(client.blocked_hosts()))}\n")
             f.write(f"repackable={','.join(repackable)}\n")
             f.write(f"tripped={'true' if tripped else 'false'}\n")

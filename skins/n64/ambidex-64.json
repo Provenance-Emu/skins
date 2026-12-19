@@ -2,7 +2,7 @@
   "author": "parosilience",
   "gameTypeIdentifier": null,
   "version": null,
-  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails/7cb30d58dca11ede.png",
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/7cb30d58dca11ede.png",
   "screenshotURLs": [
     "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/7cb30d58dca11ede-landscape.png"
   ],
@@ -20,5 +20,6 @@
     "n64"
   ],
   "source": "deltastyles.com",
-  "id": "7cb30d58dca11ede"
+  "id": "7cb30d58dca11ede",
+  "thumbnailRendererVersion": 1
 }
