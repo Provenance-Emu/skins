@@ -198,7 +198,7 @@ def test_gallery_enumerates_distinct_devices_orientations_and_alt():
 
 
 def test_gallery_backfill_uploads_extra_views_and_keeps_creator_screenshots(tmp_path, monkeypatch):
-    import generate_thumbnails as gt
+    from generate_thumbnails import process_skin
     from unittest.mock import MagicMock
     sid = '0123456789abcdef'
     entry = tmp_path / 'skin.json'
@@ -209,13 +209,13 @@ def test_gallery_backfill_uploads_extra_views_and_keeps_creator_screenshots(tmp_
     tablet = {'assets': {'resizable': 'b.png'}}
     info = {'representations': {'iphone': {'standard': {'portrait': rep}},
                                 'ipad': {'standard': {'portrait': tablet}}}}
-    monkeypatch.setattr(gt, 'stream_extract_info_json', lambda *args: info)
-    monkeypatch.setattr(gt, 'extract_thumbnail_png', lambda url, assets: b'png' if assets else None)
-    monkeypatch.setattr(gt, 'GITHUB_TOKEN', 'test')
-    monkeypatch.setattr(gt, '_release_rate_limited', False)
+    monkeypatch.setattr("generate_thumbnails.stream_extract_info_json", lambda *args: info)
+    monkeypatch.setattr("generate_thumbnails.extract_thumbnail_png", lambda url, assets: b'png' if assets else None)
+    monkeypatch.setattr("generate_thumbnails.GITHUB_TOKEN", 'test')
+    monkeypatch.setattr("generate_thumbnails._release_rate_limited", False)
     shards = MagicMock()
     shards.upload.side_effect = lambda name, *a, **k: f'https://example.com/{name}'
-    assert gt.process_skin(str(entry), shards, str(tmp_path), False, False, gallery=True, no_enhance=True)
+    assert process_skin(str(entry), shards, str(tmp_path), False, False, gallery=True, no_enhance=True)
     shots = json.loads(entry.read_text())['screenshotURLs']
     assert shots[0] == 'https://example.com/creator.jpg'
     assert len(shots) == 2
@@ -272,7 +272,7 @@ def test_preview_migration(item):
 
 
 def test_failed_control_refresh_preserves_old_preview(tmp_path, monkeypatch):
-    import generate_thumbnails as gt
+    from generate_thumbnails import process_skin
     image = pytest.importorskip("PIL.Image")
     entry = tmp_path / "test.json"
     original = {"id": "abc", "thumbnailURL": "old", "thumbnailRendererVersion": 0,
@@ -284,10 +284,10 @@ def test_failed_control_refresh_preserves_old_preview(tmp_path, monkeypatch):
     info = {"representations": {"iphone": {"standard": {"portrait": rep}}}}
     buf = io.BytesIO()
     image.new("RGBA", (10, 10), "black").save(buf, "PNG")
-    monkeypatch.setattr(gt, "stream_extract_info_json", lambda *args: info)
-    monkeypatch.setattr(gt, "extract_thumbnail_png",
+    monkeypatch.setattr("generate_thumbnails.stream_extract_info_json", lambda *args: info)
+    monkeypatch.setattr("generate_thumbnails.extract_thumbnail_png",
                         lambda url, names: buf.getvalue() if "body.png" in names else None)
     with pytest.raises(ValueError, match="Missing control artwork"):
-        gt.process_skin(str(entry), None, str(tmp_path), False, False)
+        process_skin(str(entry), None, str(tmp_path), False, False)
     assert json.loads(entry.read_text()) == original
     assert not (tmp_path / "abc.png").exists()
