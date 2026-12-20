@@ -4,7 +4,7 @@
     <title>EmuSkins</title>
     <link>https://emuskins.com/</link>
     <description>Latest community controller skins for Provenance, iCube, iFly, Delta and Manic EMU</description>
-    <lastBuildDate>Sun, 20 Dec 2026 04:44:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:05:07 +0000</lastBuildDate>
     <atom:link href="https://emuskins.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
         <title>8bitDo Flip Pad skin for iPhone 17 Pro Vertical only — All variants</title>
@@ -12,7 +12,7 @@
         <description>Author: bootyscroll | Systems: gba</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/8e38bc76fe27afb8.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8e38bc76fe27afb8.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>[ ICE ] Cyberdeck Controller — All variants</title>
@@ -20,7 +20,7 @@
         <description>Author: ICE | Systems: snes</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/2ef09be498dbb781.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2ef09be498dbb781.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>[ ICE ] Cyberdeck Controller — All variants</title>
@@ -28,7 +28,7 @@
         <description>Author: ICE | Systems: gbc</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/deb2676334626da6.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/deb2676334626da6.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>[ ICE ] Cyberdeck Controller — All variants</title>
@@ -36,7 +36,7 @@
         <description>Author: ICE | Systems: gba</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/e0a064de8b96955e.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e0a064de8b96955e.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Alami Pokédex — All variants</title>
@@ -44,7 +44,7 @@
         <description>Author: Dwichotomy | Systems: gba</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/a9c799ba8188de3d.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a9c799ba8188de3d.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>100 new layouts in Arcade Skins for Manic EMU</title>
@@ -52,7 +52,7 @@
         <description>Author: TheMameKing | Systems: mame</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="false">line:themameking-arcade:2026-12-20</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a106f0e22f548e54.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Dynamic Island Full Screen Left-Handed Pad Order — All variants</title>
@@ -60,7 +60,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/3fbfb743cd5b4bd5.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3fbfb743cd5b4bd5.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Dynamic Island Full Screen Left-Handed — All variants</title>
@@ -68,7 +68,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/c09e916ee49be59d.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c09e916ee49be59d.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Dynamic Island Full Screen — All variants</title>
@@ -76,7 +76,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/3c9122ce29b122fd.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3c9122ce29b122fd.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Dynamic Island Left-Handed Pad Order — All variants</title>
@@ -84,7 +84,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/63e0e818acafa39b.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/63e0e818acafa39b.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Dynamic Island Left-Handed — All variants</title>
@@ -92,7 +92,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/d3a3bdd08bd86879.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/d3a3bdd08bd86879.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Dynamic Island — All variants</title>
@@ -100,7 +100,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/4ff44877dabd75be.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4ff44877dabd75be.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Full Screen Left-Handed Pad Order — All variants</title>
@@ -108,7 +108,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/e37e21d82c8452e3.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e37e21d82c8452e3.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Full Screen Left-Handed — All variants</title>
@@ -116,7 +116,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/99281c91e9d3436f.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/99281c91e9d3436f.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Full Screen — All variants</title>
@@ -124,7 +124,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/1ba6c9ce1b3a8660.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1ba6c9ce1b3a8660.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Pro Left-Handed Pad Order — All variants</title>
@@ -132,7 +132,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/933820401d3b197d.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/933820401d3b197d.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Pro Left-Handed — All variants</title>
@@ -140,7 +140,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/8e1ac7c7de7568ee.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8e1ac7c7de7568ee.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 3-Button Genesis D-Pad Pro — All variants</title>
@@ -148,7 +148,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/ee005e392e456fde.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/ee005e392e456fde.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 6-Button Genesis D-Pad Dynamic Island Full Screen Left-Handed Pad Order — All variants</title>
@@ -156,7 +156,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/5ca287edfbe99b92.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5ca287edfbe99b92.png" type="image/png" length="0"/>
     </item>
     <item>
         <title>Arcade 6-Button Genesis D-Pad Dynamic Island Full Screen Left-Handed — All variants</title>
@@ -164,7 +164,7 @@
         <description>Author: TheMameKing | Systems: genesis</description>
         <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/b0cbf3fcf80f6408.html</guid>
-
+        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b0cbf3fcf80f6408.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
