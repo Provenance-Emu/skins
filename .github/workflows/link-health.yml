@@ -63,7 +63,7 @@ jobs:
         run: |
           ARGS=""
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="--force"; fi
-          python3 scripts/link_health.py --export-cache build/skin-export $ARGS
+          python3 scripts/link_health.py --merge-health "$RUNNER_TEMP/merge-health.json" --export-cache build/skin-export $ARGS
 
       # The thumbnail job reads these instead of downloading from deltastyles.com again.
       - name: Hand the downloads to the thumbnail job
@@ -95,7 +95,7 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.merge }}" = "true" ]; then
             ARGS="$ARGS --upload"
           fi
-          python3 scripts/merge_variants.py $ARGS
+          python3 scripts/merge_variants.py $ARGS --health-file "$RUNNER_TEMP/merge-health.json"
 
       - name: Commit results
         id: commit
