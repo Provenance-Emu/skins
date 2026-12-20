@@ -6,6 +6,30 @@
     <description>Latest controller skins by HoriZon</description>
     <atom:link href="https://emuskins.com/authors/horizon.xml" rel="self" type="application/rss+xml"/>
     <item>
+        <title>HZN - GAMEBOY — All variants</title>
+        <link>https://emuskins.com/s/b1aeb27547849647.html</link>
+        <description>Author: HoriZon | Systems: gbc</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b1aeb27547849647.html</guid>
+
+    </item>
+    <item>
+        <title>HZN-gba-micro-silver — All variants</title>
+        <link>https://emuskins.com/s/f17e9db96514dd7a.html</link>
+        <description>Author: HoriZon | Systems: gba</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/f17e9db96514dd7a.html</guid>
+
+    </item>
+    <item>
+        <title>HZN-saturn — All variants</title>
+        <link>https://emuskins.com/s/7c97a74acd3d792c.html</link>
+        <description>Author: HoriZon | Systems: saturn | Tags: edge-to-edge, fullscreen, big-buttons, fast-forward, quick-save-load, portrait, landscape, manic</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/7c97a74acd3d792c.html</guid>
+
+    </item>
+    <item>
         <title>HZN - GAMEBOY ADVANCE - CONSOLE MARIO EDITION</title>
         <link>https://emuskins.com/s/3db6bbd869b88aa2.html</link>
         <description>Author: HoriZon | Systems: gba</description>
@@ -140,30 +164,6 @@
         <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/7121fd17ba474cc0.html</guid>
         <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/7121fd17ba474cc0.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>HZN - NINTENDO DS — HZN-nds-snes AIR</title>
-        <link>https://emuskins.com/s/4d6beda2c24aaf13.html</link>
-        <description>Author: HoriZon | Systems: nds</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/4d6beda2c24aaf13.html</guid>
-        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4d6beda2c24aaf13.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>HZN - SNES CONSOLE STYLE (F-ZERO)</title>
-        <link>https://emuskins.com/s/4de3f80e1e0b0d1f.html</link>
-        <description>Author: HoriZon | Systems: snes</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/4de3f80e1e0b0d1f.html</guid>
-        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4de3f80e1e0b0d1f.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>HZN - SNES FIGHT PAD (STREET FIGHTER GAMES)</title>
-        <link>https://emuskins.com/s/1f6cd61f69e6f6e8.html</link>
-        <description>Author: HoriZon | Systems: snes</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/1f6cd61f69e6f6e8.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/1f6cd61f69e6f6e8.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

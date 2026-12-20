@@ -6,6 +6,38 @@
     <description>Latest controller skins by antnoz</description>
     <atom:link href="https://emuskins.com/authors/antnoz.xml" rel="self" type="application/rss+xml"/>
     <item>
+        <title>GBA Standard &amp; Widescreen (2.0) — All variants</title>
+        <link>https://emuskins.com/s/65a2a875203ea608.html</link>
+        <description>Author: antnoz | Systems: gba</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/65a2a875203ea608.html</guid>
+
+    </item>
+    <item>
+        <title>GBA Standard and Widescreen — All variants</title>
+        <link>https://emuskins.com/s/02e548994fb78b55.html</link>
+        <description>Author: antnoz | Systems: gba</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/02e548994fb78b55.html</guid>
+
+    </item>
+    <item>
+        <title>Genesis/MD  Normal and Widescreen — All variants</title>
+        <link>https://emuskins.com/s/fe0770ad6da5303c.html</link>
+        <description>Author: antnoz | Systems: genesis</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/fe0770ad6da5303c.html</guid>
+
+    </item>
+    <item>
+        <title>SEGA Forever Skins — All variants</title>
+        <link>https://emuskins.com/s/c44b8c74d57e18ce.html</link>
+        <description>Author: antnoz | Systems: genesis</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/c44b8c74d57e18ce.html</guid>
+
+    </item>
+    <item>
         <title>2009 ios Skins — 2009ios Smallscreen</title>
         <link>https://emuskins.com/s/933a7136fc8077f7.html</link>
         <description>Author: antnoz | Systems: genesis</description>
@@ -132,38 +164,6 @@
         <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/e07d570d8faed05c.html</guid>
         <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/e07d570d8faed05c.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>Old Gambattedroid GBC Skins</title>
-        <link>https://emuskins.com/s/380d4e2e32a355bb.html</link>
-        <description>Author: antnoz | Systems: gbc</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/380d4e2e32a355bb.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/380d4e2e32a355bb.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>Old GENPlusDroid Genesis Skins</title>
-        <link>https://emuskins.com/s/58d4803ebc7b4afd.html</link>
-        <description>Author: antnoz | Systems: genesis</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/58d4803ebc7b4afd.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/58d4803ebc7b4afd.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>SEGA Controller Portrait Skin</title>
-        <link>https://emuskins.com/s/368dd924a96b63ce.html</link>
-        <description>Author: antnoz | Systems: genesis</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/368dd924a96b63ce.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/368dd924a96b63ce.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>SEGA Forever Skins — SEGAforever3</title>
-        <link>https://emuskins.com/s/05ba2a56356a8212.html</link>
-        <description>Author: antnoz | Systems: genesis</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/05ba2a56356a8212.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/05ba2a56356a8212.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

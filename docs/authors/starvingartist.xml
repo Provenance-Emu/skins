@@ -6,6 +6,30 @@
     <description>Latest controller skins by starvingartist</description>
     <atom:link href="https://emuskins.com/authors/starvingartist.xml" rel="self" type="application/rss+xml"/>
     <item>
+        <title>Atari Jaguar Paw — All variants</title>
+        <link>https://emuskins.com/s/a0bb61d47a9b378d.html</link>
+        <description>Author: starvingartist | Systems: jaguar</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/a0bb61d47a9b378d.html</guid>
+
+    </item>
+    <item>
+        <title>Atomic Advance — All variants</title>
+        <link>https://emuskins.com/s/1a958e6d26b6f993.html</link>
+        <description>Author: starvingartist | Systems: gba</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/1a958e6d26b6f993.html</guid>
+
+    </item>
+    <item>
+        <title>PlayLite GBC — All variants</title>
+        <link>https://emuskins.com/s/1d5d401239cc2193.html</link>
+        <description>Author: starvingartist | Systems: gbc</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/1d5d401239cc2193.html</guid>
+
+    </item>
+    <item>
         <title>SNES Pocket — snes-pocket-famicom-delta-ver2</title>
         <link>https://emuskins.com/s/2bf177723d55357a.html</link>
         <description>Author: starvingartist | Systems: snes</description>
@@ -140,30 +164,6 @@
         <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/4e8a709ceca49b2a.html</guid>
         <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4e8a709ceca49b2a.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>Atomic NDS — atomic2-waveblue</title>
-        <link>https://emuskins.com/s/9dc9118df289e471.html</link>
-        <description>Author: starvingartist | Systems: nds</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/9dc9118df289e471.html</guid>
-        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/9dc9118df289e471.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>casebook-gumshoegray</title>
-        <link>https://emuskins.com/s/05d301c85044ec6b.html</link>
-        <description>Author: starvingartist | Systems: nds</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/05d301c85044ec6b.html</guid>
-        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/05d301c85044ec6b.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>casebook-gumshoegray</title>
-        <link>https://emuskins.com/s/497bdb4cf563d3b7.html</link>
-        <description>Author: starvingartist | Systems: nds</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/497bdb4cf563d3b7.html</guid>
-        <enclosure url="https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/497bdb4cf563d3b7.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

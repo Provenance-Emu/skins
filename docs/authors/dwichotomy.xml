@@ -6,6 +6,22 @@
     <description>Latest controller skins by Dwichotomy</description>
     <atom:link href="https://emuskins.com/authors/dwichotomy.xml" rel="self" type="application/rss+xml"/>
     <item>
+        <title>Alami Pokédex — All variants</title>
+        <link>https://emuskins.com/s/a9c799ba8188de3d.html</link>
+        <description>Author: Dwichotomy | Systems: gba</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/a9c799ba8188de3d.html</guid>
+
+    </item>
+    <item>
+        <title>Slider — All variants</title>
+        <link>https://emuskins.com/s/fc0ff14a7a709096.html</link>
+        <description>Author: Dwichotomy | Systems: nds</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/fc0ff14a7a709096.html</guid>
+
+    </item>
+    <item>
         <title>Alami Pokédex — Alami GBA Pokedex</title>
         <link>https://emuskins.com/s/8a678660c4529bcc.html</link>
         <description>Author: Dwichotomy | Systems: gba</description>
@@ -148,22 +164,6 @@
         <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/7f99cffdad15c303.html</guid>
         <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/7f99cffdad15c303.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>Candybar GBA — Candybar GBA Black</title>
-        <link>https://emuskins.com/s/564255e4b799fb8d.html</link>
-        <description>Author: Dwichotomy | Systems: gba</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/564255e4b799fb8d.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/564255e4b799fb8d.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>Candybar GBA — Candybar GBA Blue</title>
-        <link>https://emuskins.com/s/49772799f71c3045.html</link>
-        <description>Author: Dwichotomy | Systems: gba</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/49772799f71c3045.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/49772799f71c3045.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

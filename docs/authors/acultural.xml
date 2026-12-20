@@ -6,6 +6,14 @@
     <description>Latest controller skins by acultural</description>
     <atom:link href="https://emuskins.com/authors/acultural.xml" rel="self" type="application/rss+xml"/>
     <item>
+        <title>lilPad - Little Sound Dj (LSDj) Skin — All variants</title>
+        <link>https://emuskins.com/s/97da68dd39e55d4e.html</link>
+        <description>Author: acultural | Systems: gbc</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/97da68dd39e55d4e.html</guid>
+
+    </item>
+    <item>
         <title>lilPad - Little Sound Dj (LSDj) Skin — lilpad gbc</title>
         <link>https://emuskins.com/s/6122a15b5db73584.html</link>
         <description>Author: acultural | Systems: gbc</description>
@@ -156,14 +164,6 @@
         <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/c8d562832a34665a.html</guid>
         <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/c8d562832a34665a.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>lilRad - Risa Tracker Skin — lilrad solid lite cd fitted nes</title>
-        <link>https://emuskins.com/s/b6af0b7fd503e8ff.html</link>
-        <description>Author: acultural | Systems: genesis</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/b6af0b7fd503e8ff.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/b6af0b7fd503e8ff.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

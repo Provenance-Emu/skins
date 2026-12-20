@@ -6,6 +6,14 @@
     <description>Latest controller skins by JWiLLeh</description>
     <atom:link href="https://emuskins.com/authors/jwilleh.xml" rel="self" type="application/rss+xml"/>
     <item>
+        <title>Legacy GBA4iOS (All Colors) — All variants</title>
+        <link>https://emuskins.com/s/b9653f9406d19c01.html</link>
+        <description>Author: JWiLLeh | Systems: gba</description>
+        <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/b9653f9406d19c01.html</guid>
+
+    </item>
+    <item>
         <title>Dark Mode NES</title>
         <link>https://emuskins.com/s/356c53dc6dc5f5f2.html</link>
         <description>Author: JWiLLeh | Systems: nes</description>
@@ -156,14 +164,6 @@
         <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/8d42a8954514e3a3.html</guid>
         <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/8d42a8954514e3a3.png" type="image/png" length="0"/>
-    </item>
-    <item>
-        <title>Ignited NES</title>
-        <link>https://emuskins.com/s/536e09319d7e2180.html</link>
-        <description>Author: JWiLLeh | Systems: nes</description>
-        <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/536e09319d7e2180.html</guid>
-        <enclosure url="https://github.com/Provenance-Emu/skins/releases/download/thumbnails/536e09319d7e2180.png" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
