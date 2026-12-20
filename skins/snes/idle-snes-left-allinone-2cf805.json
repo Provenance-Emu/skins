@@ -1,0 +1,20 @@
+{
+  "id": "2cf8053ddb1a3cac",
+  "name": "Idle SNES Left — All variants",
+  "author": "parosilience",
+  "systems": [
+    "snes"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/2cf8053ddb1a3cac.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:195",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "86cb3c154df294fc",
+    "f3e59b01ad8233fa"
+  ],
+  "mergedHash": "3d545c2921f3329216cbd428edff9e2dccc45cb39d617bc21d2dda704e30ff55"
+}

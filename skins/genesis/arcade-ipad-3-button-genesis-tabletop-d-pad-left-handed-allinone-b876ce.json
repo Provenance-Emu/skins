@@ -1,0 +1,40 @@
+{
+  "id": "b876cede0c4aa1cd",
+  "name": "Arcade iPad 3-Button Genesis Tabletop D-Pad Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/b876cede0c4aa1cd.manicskin",
+  "tags": [],
+  "groupId": "31c5b7cf52c2dfee",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "0c67eb9b13eafeab",
+    "ec9e039fe63fc4d0",
+    "47abddfc1e3abefd",
+    "e86a6aeef3252e14",
+    "ce539ec686a270b5",
+    "ab9157c5f1167c57",
+    "5f032d1ca318e2f9",
+    "d65c78cde44ee29e",
+    "d28aab8732aa61f6",
+    "7d607594969cba98",
+    "4ac217523df875fe",
+    "bffa31779bb48d91",
+    "590d423c6646f73f",
+    "99568fb10e84d89a",
+    "a5944be7ce7c31ad",
+    "f04cc537b1fbc4a2",
+    "cd1522a537d371dc",
+    "455dd7cbab5d2a5b",
+    "1e530348cefba67d",
+    "b18b391e35df4a3b",
+    "d47089b473e41067",
+    "7fcfbff6597f91e8"
+  ],
+  "mergedHash": "fbdd786fc1d4f545c3e24feaaac23abc32ad2ce49bfc3132e5a1771111e811e0"
+}

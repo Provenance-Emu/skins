@@ -1,0 +1,20 @@
+{
+  "id": "3c5616554da5e76c",
+  "name": "NDS BLACK of Pocket Taco — All variants",
+  "author": "houdiban",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/3c5616554da5e76c.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:645",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "5f0e69c3cdf215bf",
+    "c056f508aafbbd33"
+  ],
+  "mergedHash": "e42a32e75facf613e0c810ca0faf29efd0e1052f21ab74ffc87dde27b9a655f2"
+}

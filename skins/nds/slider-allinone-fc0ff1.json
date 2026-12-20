@@ -1,0 +1,28 @@
+{
+  "id": "fc0ff14a7a709096",
+  "name": "Slider — All variants",
+  "author": "Dwichotomy",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/fc0ff14a7a709096.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:738",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "b6d39470ef58c955",
+    "60b691f582adc395",
+    "116b2a5e73a77f99",
+    "b87e0834c3c40fb6",
+    "14a1289be1e9e684",
+    "ca0fdc21c633ce8a",
+    "bff5ec0798e5768f",
+    "6210e237739df6db",
+    "3027769ef7e6a0e2",
+    "37f434dfc66d41c0"
+  ],
+  "mergedHash": "9c369bead79082a008307ac578a944f2888b3331b37125ceceb78827ba99562e"
+}

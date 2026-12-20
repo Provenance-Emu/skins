@@ -1,0 +1,20 @@
+{
+  "id": "98d6745ecf192145",
+  "name": "GBC Solo Template — All variants",
+  "author": "aphaits",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/98d6745ecf192145.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:222",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "56c841269ebf7565",
+    "7db3eeaf94ea7dc7"
+  ],
+  "mergedHash": "30fd3b41966487816a9321d91aab27476b2023a861132d26dbbb7e8eab10d423"
+}

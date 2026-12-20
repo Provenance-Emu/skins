@@ -1,0 +1,23 @@
+{
+  "id": "4545a5acfdcfcf62",
+  "name": "Retro 2DS Pack — All variants",
+  "author": "keoni.dev",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/4545a5acfdcfcf62.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:132",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "b019f420eb4f4dd2",
+    "fcfd6bd447281c95",
+    "96dabd7d36515b17",
+    "0c42688edcbbf61b",
+    "f5f0ab6caa42e40a"
+  ],
+  "mergedHash": "24aee307e7371b36d85499251189d1b47cfbe847671de637d1d212608d417d88"
+}

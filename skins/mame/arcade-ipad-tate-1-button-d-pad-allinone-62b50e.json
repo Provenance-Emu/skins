@@ -1,0 +1,40 @@
+{
+  "id": "62b50eecb3acd44e",
+  "name": "Arcade iPad Tate 1-Button D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/62b50eecb3acd44e.manicskin",
+  "tags": [],
+  "groupId": "afc9b9afbf2595d1",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "aa4475cd3c3ec9d7",
+    "f5b50a55779aafe0",
+    "84862b3f5e1bc8c2",
+    "a88098bc05c0e417",
+    "0e0628c4351fa370",
+    "f2ca8db2c09c48ac",
+    "97be1cbad199d487",
+    "d4820872245a9da9",
+    "1b15d798e74ba3e1",
+    "ab5ccea79d8978bc",
+    "3f1b43a012a4e978",
+    "dc3b925625569467",
+    "8251c7c1dda54c61",
+    "98acb49ad685b515",
+    "7ce27eb472d74b49",
+    "326e69b8171bd6ad",
+    "e9b25e0e3f9e782a",
+    "4bafefaebf65f620",
+    "f60f1be98db8539b",
+    "66ce6d1132acdfe0",
+    "d5eec06b9838c34a",
+    "298965fbd4c5643e"
+  ],
+  "mergedHash": "fa8320d3f4854d1dce1226b5835925f08899a0f62a9422d5c53aecc72aac4ef4"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "5e14550b2eb7ec7e",
+  "name": "MARIO KARTED DS — All variants",
+  "author": "jellykebab",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/5e14550b2eb7ec7e.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:465",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "2a5ba6a513610b68",
+    "20930908287ca9dd"
+  ],
+  "mergedHash": "d3631ff166317aa05e95d504deb1fe10f5e6b15c5a94defa1129ffa69d001a49"
+}

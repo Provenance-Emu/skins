@@ -1,0 +1,20 @@
+{
+  "id": "9d87f7e48ebbb72c",
+  "name": "Atomic NDS2.0 for Delta — All variants",
+  "author": "avid emulator",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/9d87f7e48ebbb72c.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:727",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "0f1bade29c0f867c",
+    "67e2a8a0d65d4f00"
+  ],
+  "mergedHash": "e458a0dce431619f3e8423676f26408f065e26b9c5c9d8247b7dcadf5886808b"
+}

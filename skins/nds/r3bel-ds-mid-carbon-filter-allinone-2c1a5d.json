@@ -1,0 +1,20 @@
+{
+  "id": "2c1a5d3df199e619",
+  "name": "R3BEL- [DS MID] [CARBON] [FILTER] — All variants",
+  "author": "R3BEL",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/2c1a5d3df199e619.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:287",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "c7092c7ac333fd07",
+    "e2df73aedf8f4213"
+  ],
+  "mergedHash": "4921a104545c1cc3d6663aa2b98858ee693c8fb35cbd58f409ddf7d34acb8fe2"
+}

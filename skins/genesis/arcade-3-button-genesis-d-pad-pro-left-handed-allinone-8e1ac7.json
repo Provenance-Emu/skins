@@ -1,0 +1,40 @@
+{
+  "id": "8e1ac7c7de7568ee",
+  "name": "Arcade 3-Button Genesis D-Pad Pro Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/8e1ac7c7de7568ee.manicskin",
+  "tags": [],
+  "groupId": "bb3eac98400efeca",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "273d9e35b7993dd9",
+    "c96d140d5a40c92f",
+    "c0e8753aafb9d40d",
+    "1dd7b9066f84dcd2",
+    "2250243efd5a162e",
+    "9279d4b0bcfb46d1",
+    "e750560728ef2cde",
+    "5f9c8e40f06b9dbf",
+    "96e7689d7152ef2e",
+    "ac03aa224a20f989",
+    "298b93495f75cb97",
+    "4a8333526d09e4de",
+    "8bfe9addca51e011",
+    "0f9d9d2dd3fc7cb4",
+    "41415e9383b0b668",
+    "88d2300e9780946a",
+    "d6519b618c94a3cc",
+    "70e31f15365b346f",
+    "c36b9a071bb1cf38",
+    "2445a970e446bfde",
+    "79475613fc25c4b7",
+    "ce0c4780ca9dfd9c"
+  ],
+  "mergedHash": "752e910fe280f9d88416b9692cd5086f3629f71b042d931fb633c68d47b18e76"
+}

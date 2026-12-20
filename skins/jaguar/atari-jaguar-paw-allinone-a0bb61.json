@@ -1,0 +1,25 @@
+{
+  "id": "a0bb61d47a9b378d",
+  "name": "Atari Jaguar Paw — All variants",
+  "author": "starvingartist",
+  "systems": [
+    "jaguar"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/a0bb61d47a9b378d.manicskin",
+  "tags": [],
+  "groupId": "deltastyles:648",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "7ab078ec5707e65e",
+    "f72a707705ce60c9",
+    "3d28959a55ed8adb",
+    "6ac6ea9f1af8ca52",
+    "b92826d4439c213f",
+    "c325ee1d6a7d391a",
+    "c9d8e812e121cbd6"
+  ],
+  "mergedHash": "8e46f975ab44a5a7d6a9c9739abd19516c21cfe1f756499425e449275fbb5964"
+}

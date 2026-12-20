@@ -1,0 +1,20 @@
+{
+  "id": "ff21b4b1e44759ee",
+  "name": "Delta 360 — All variants",
+  "author": "darksquid18",
+  "systems": [
+    "n64"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/ff21b4b1e44759ee.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:494",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "3006005e2572254d",
+    "e69e7b00732cb997"
+  ],
+  "mergedHash": "ebef25cfe0b4400134eaad50f3a5487945460dee3ba0ef131054e59a8312d306"
+}

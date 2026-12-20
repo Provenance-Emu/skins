@@ -1,0 +1,40 @@
+{
+  "id": "11a2696ac11f4062",
+  "name": "Arcade 6-Button Genesis D-Pad Full Screen Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/11a2696ac11f4062.manicskin",
+  "tags": [],
+  "groupId": "e8004a73721dbd41",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "07fa624b5ebc32f4",
+    "bd50773b9205a3a9",
+    "a1fbe4efd4311edd",
+    "48f093857f93da94",
+    "59d28ea22b1400fe",
+    "4f50f16e48f171ca",
+    "eca1d3e4c226ff7c",
+    "0a079bffc5f2a65a",
+    "8e4b28c1872effc1",
+    "62a7eba51ba8ca62",
+    "ee8f389c15a23620",
+    "3ac98b9942bb1c4e",
+    "232fdd6d6940052b",
+    "438031605e2e2406",
+    "2c361135dea242d9",
+    "0279eabc07a08e80",
+    "40fc973f863f16e8",
+    "9317b6f932652d33",
+    "506245adf925ed35",
+    "c70b11fc73637d8c",
+    "9ef81efe19998a31",
+    "18d6646eff6fc87e"
+  ],
+  "mergedHash": "b3abde0d83839d5d6820c5905c17f41862a9eaf260773eb973967151a5fe1803"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "5f957733d98edfbc",
+  "name": "Fightstick GBA Skin for iPhone — All variants",
+  "author": "UchihaObito",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/5f957733d98edfbc.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:396",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "5c1c448e8d428796",
+    "f28e9bd9aa6f8a52"
+  ],
+  "mergedHash": "7f0f69ca227f00a37aac3ab13993259c2a1c4365769bf0dd5747986d60e3de22"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "7c97a74acd3d792c",
+  "name": "HZN-saturn — All variants",
+  "author": "HoriZon",
+  "systems": [
+    "saturn"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/7c97a74acd3d792c.manicskin",
+  "tags": [
+    "edge-to-edge",
+    "fullscreen",
+    "big-buttons",
+    "fast-forward",
+    "quick-save-load",
+    "portrait",
+    "landscape",
+    "manic"
+  ],
+  "groupId": "deltastyles:523",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "4ac93f2f33996634",
+    "3385e0e7a2307cd0"
+  ],
+  "mergedHash": "9e1d7756784a36e06bffb3353d861a0490e93c7962f77de73489ff1e1d2020fe"
+}

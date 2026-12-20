@@ -1,0 +1,20 @@
+{
+  "id": "57f7e2ce099c4538",
+  "name": "Delta Pocket Color(Black-DMG) — All variants",
+  "author": "seanfletchr",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/57f7e2ce099c4538.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:553",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "403d1722fbf230fa",
+    "dbf7ba3638693915"
+  ],
+  "mergedHash": "e89bbf59c1e3431422fea932d7d513533a57fa1721598119c85b6edb0c0f7bc3"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "1ba6c9ce1b3a8660",
+  "name": "Arcade 3-Button Genesis D-Pad Full Screen — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/1ba6c9ce1b3a8660.manicskin",
+  "tags": [],
+  "groupId": "b17c9e6e59358aa2",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "62bc1a6581319d29",
+    "00c497b095c5a6a3",
+    "dcd2e73bdbfe1c4b",
+    "01aea7d739f30f65",
+    "1629f677463abeed",
+    "2d517e3a6fb5e0da",
+    "fe6d5df0f92db31c",
+    "5cb5ed03bd6dd642",
+    "0e13fe482daa2822",
+    "025cffe91786bf06",
+    "c1045300adbf283b",
+    "78fbe5dedec3fc0f",
+    "e377d266ecf1fd41",
+    "55affb811f102690",
+    "a399ac1f4b887ae0",
+    "e5967bafb77a8097",
+    "60d9223e5f2ce01e",
+    "0304f5e571d71c63",
+    "3a53b36801e8a5d2",
+    "f9b9d5f2142c7d35",
+    "5cd18d2aa4dcf96a",
+    "07a4e37e17ee490b"
+  ],
+  "mergedHash": "c47a10447a314c6c8cee95e2aec461bda9f2cbc274ac3f6901f99674b884dd22"
+}

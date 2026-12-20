@@ -1,0 +1,20 @@
+{
+  "id": "97da68dd39e55d4e",
+  "name": "lilPad - Little Sound Dj (LSDj) Skin — All variants",
+  "author": "acultural",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/97da68dd39e55d4e.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:740",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "6122a15b5db73584",
+    "3d395e5f76649432"
+  ],
+  "mergedHash": "0d0d938250d2a1bb1eb9a2c9094da2f7c6e9cb2ea86ba4489c1c477285c3b4d9"
+}

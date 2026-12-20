@@ -1,0 +1,20 @@
+{
+  "id": "2ef09be498dbb781",
+  "name": "[ ICE ] Cyberdeck Controller — All variants",
+  "author": "ICE",
+  "systems": [
+    "snes"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/2ef09be498dbb781.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:624",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "97a288d67481685b",
+    "f20381daea4fd1d6"
+  ],
+  "mergedHash": "c88f596bde221952f9ffd01027f1eb3631c26e620f6585542cb759f50929bf94"
+}

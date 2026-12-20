@@ -1,0 +1,22 @@
+{
+  "id": "8fe7290d710ffb9c",
+  "name": "Cherry DS iPad by Baguwix — All variants",
+  "author": "Baguwix",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/8fe7290d710ffb9c.deltaskin",
+  "tags": [],
+  "groupId": "0c12a273621af918",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "742df24bfcd8708c",
+    "4428c93240dea8ca",
+    "edfac7b428b26d0b",
+    "b6405e141833e4e9"
+  ],
+  "mergedHash": "07c68774e9e94a5c82bd0cba59f1ff7937ed4fffa43754f5be209613b42a69df"
+}

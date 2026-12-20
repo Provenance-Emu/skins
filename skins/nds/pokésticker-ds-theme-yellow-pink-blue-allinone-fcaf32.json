@@ -1,0 +1,21 @@
+{
+  "id": "fcaf327647b5945e",
+  "name": "Pokésticker DS Theme (Yellow, Pink, Blue) — All variants",
+  "author": "Kearnerr",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/fcaf327647b5945e.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:141",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "8282bb991240c8a3",
+    "0ba57d18577834a4",
+    "913191afaf5390d6"
+  ],
+  "mergedHash": "67bd0341c76a7b44d0cda8191350eac0b10572b0d7531431bfdae394d2075e94"
+}

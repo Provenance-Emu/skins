@@ -1,0 +1,40 @@
+{
+  "id": "e8bbc3bac25dbf9b",
+  "name": "Arcade iPad Tate 2-Button D-Pad Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/e8bbc3bac25dbf9b.manicskin",
+  "tags": [],
+  "groupId": "c8b4185c32f8c619",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "5188c4a036c4e041",
+    "e0f1ba459bf3ef3b",
+    "2acd941894a3e4d8",
+    "cf9d448dc5c843ea",
+    "4ccfa86ea8078690",
+    "97e391a74fdffaf7",
+    "4ec6e6f5f1cfd4e8",
+    "b59de451111b5c2d",
+    "b05bc2e46e469d3b",
+    "0be47e8aa74032b4",
+    "64d8e77d696dd18e",
+    "d0aca3a87fa88e8b",
+    "1891025dbb58d078",
+    "de1e80662366154f",
+    "c713c86e71bb4215",
+    "9fde9107320a12ce",
+    "989496994315c066",
+    "44f90cd07f1fd8ab",
+    "16c160e7d0ba3338",
+    "60d96d03d098b48d",
+    "35b6950932750dad",
+    "81fda38e444714db"
+  ],
+  "mergedHash": "045b093e0cac5f31e6ac828a9542df0a24b13446e23bd6f53e34fc256e52da81"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "73469daf3b14e22d",
+  "name": "R3BEL NEUMORPHIUS [SNES] — All variants",
+  "author": "R3BEL",
+  "systems": [
+    "snes"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/73469daf3b14e22d.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:310",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "cfdc7090516e8dbb",
+    "81de4b12b976c9ee",
+    "928c2eb54c67d745",
+    "6e932d28c90012a6",
+    "93ea12ef20d8d0c9",
+    "a8658f843d4d6161"
+  ],
+  "mergedHash": "ae2b6e11c7be800d38847208df3fcc17513089279f41fda4ddaaee09726e7a2d"
+}

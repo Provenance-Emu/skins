@@ -1,0 +1,20 @@
+{
+  "id": "e18bd95755108ddf",
+  "name": "Simple DS — All variants",
+  "author": "Gheel",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/e18bd95755108ddf.deltaskin",
+  "tags": [],
+  "groupId": "19bbe521caa8ab5c",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "0744c63259b1153e",
+    "c13c399ae296ce9a"
+  ],
+  "mergedHash": "0e8e98c2c6b3f914d317613efc78dc797f157f5474c443e98d1adbc13555a769"
+}

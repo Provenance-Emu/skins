@@ -1,0 +1,20 @@
+{
+  "id": "4653659fc3c47da5",
+  "name": "BasicSkin NDS, Standard only — All variants",
+  "author": "Anomalous Cabbage",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/4653659fc3c47da5.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:105",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "32306c745c86de52",
+    "4a11f67ce1356b84"
+  ],
+  "mergedHash": "2dec2a9f4800352b8ed25e8806b80326de48d06e750b17a83dcfe8a1c9a65f24"
+}

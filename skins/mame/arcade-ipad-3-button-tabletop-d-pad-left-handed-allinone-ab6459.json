@@ -1,0 +1,40 @@
+{
+  "id": "ab6459ce53582baf",
+  "name": "Arcade iPad 3-Button Tabletop D-Pad Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/ab6459ce53582baf.manicskin",
+  "tags": [],
+  "groupId": "7652d1ba62ab7ac6",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "c2644e33f09fbf5a",
+    "30d0487df536f0fc",
+    "54c51c39adc3961b",
+    "6b94b9e06a633143",
+    "b5439f1223350ddc",
+    "a5ffc555729f8359",
+    "1244f71d2dda8daf",
+    "87c1d9efa44fd312",
+    "b5852651046131e9",
+    "e489955323323496",
+    "b7b67a1ca64f4877",
+    "275421d1b49b439f",
+    "39b33861a093c9e9",
+    "97fb858a30017d09",
+    "c137e27f2231e311",
+    "f2ea69e033d41408",
+    "fb742da498b42cb3",
+    "2e4931c0c11574e5",
+    "7693e66daa75470a",
+    "52836be8a4eb0570",
+    "fac2b86335175185",
+    "cd0379460da8da9b"
+  ],
+  "mergedHash": "b434bd99f47d16a568add6550ef36ec890c25ff746fc4c641fe5e2d801c2a45e"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "b21405e6aa33356f",
+  "name": "Cyberdeck — All variants",
+  "author": "ICE",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/b21405e6aa33356f.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:577",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "a489f14507b9fba2",
+    "28be2c95df1dddf8"
+  ],
+  "mergedHash": "116c89d80c97f3ad2c05020fe052fcedfbcefb1f1fc0955fea508dfc2ae1af0f"
+}

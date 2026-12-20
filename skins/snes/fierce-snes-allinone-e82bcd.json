@@ -1,0 +1,21 @@
+{
+  "id": "e82bcdcb4f175abd",
+  "name": "Fierce SNES — All variants",
+  "author": "parosilience",
+  "systems": [
+    "snes"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/e82bcdcb4f175abd.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:260",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "253e99b950cc8b66",
+    "580062a13e5183d3",
+    "332d9161acd25596"
+  ],
+  "mergedHash": "892ceb68c926c21cb971a72ed967e87ff78c77b6e0a6d84f319a6f4ba4e1ae54"
+}

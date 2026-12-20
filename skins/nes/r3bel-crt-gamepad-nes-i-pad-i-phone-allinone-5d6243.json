@@ -1,0 +1,20 @@
+{
+  "id": "5d62432bb1a64749",
+  "name": "R3BEL [CRT GAMEPAD] [NES] [i Pad + i Phone] — All variants",
+  "author": "R3BEL",
+  "systems": [
+    "nes"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/5d62432bb1a64749.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:483",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "16a22caf4e1d77ff",
+    "524a57b31a12be9c"
+  ],
+  "mergedHash": "511a2a81dbcaff693f0b8ae6326c4af953a92b48b07171dabfcca1c562626117"
+}

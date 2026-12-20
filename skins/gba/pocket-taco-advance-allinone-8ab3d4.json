@@ -1,0 +1,20 @@
+{
+  "id": "8ab3d4a8a27da889",
+  "name": "Pocket Taco Advance — All variants",
+  "author": "Tatoling",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/8ab3d4a8a27da889.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:655",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "721dcf5594604726",
+    "0073fa8d32916672"
+  ],
+  "mergedHash": "9b2fea78b6d9748fb15892b5484f3486b17e0902aa56c6a31a7ca32d25fb31f8"
+}

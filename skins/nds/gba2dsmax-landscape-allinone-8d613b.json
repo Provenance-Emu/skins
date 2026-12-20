@@ -1,0 +1,20 @@
+{
+  "id": "8d613b821fe855e4",
+  "name": "GBA2DSmax Landscape — All variants",
+  "author": "Azalen",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/8d613b821fe855e4.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:378",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "d39da20ef9513d98",
+    "6a25e5c85f93ccb6"
+  ],
+  "mergedHash": "c3987805f60c76bebcaea255e5ed1a590153ffe308f30b23a3c36455bf1b4a2b"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dcbede5be4f22450",
+  "name": "Retro DSi XL — All variants",
+  "author": "keoni.dev",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/dcbede5be4f22450.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:128",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "81b7d9245c822834",
+    "608bd673679aa8c4",
+    "ed57b59512e58168",
+    "0b30bd0a0c1a1274"
+  ],
+  "mergedHash": "09cb483f2ee100dfcda813bf663d11901cb38578218cda0d9aff8bb128eb92ec"
+}

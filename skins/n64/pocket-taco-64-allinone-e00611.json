@@ -1,0 +1,20 @@
+{
+  "id": "e00611495bbfd917",
+  "name": "Pocket Taco 64 — All variants",
+  "author": "Tatoling",
+  "systems": [
+    "n64"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/e00611495bbfd917.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:658",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "254d3f731d80cc74",
+    "8639cc6e2b6dfeed"
+  ],
+  "mergedHash": "77f76a2b9b1fd269da45f3691fcea2f785eb181bbb88aa46bcb633a67799908b"
+}

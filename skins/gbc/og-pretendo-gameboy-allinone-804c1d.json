@@ -1,0 +1,22 @@
+{
+  "id": "804c1d9a04e9f215",
+  "name": "OG PRETENDO GAMEBOY — All variants",
+  "author": "R3BEL",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/804c1d9a04e9f215.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:308",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "eb7981446ec2dc4c",
+    "b25ae932af887429",
+    "4e22fa0bf72f04de",
+    "2ccf07c0247fe4c5"
+  ],
+  "mergedHash": "a7ef2445c2b02764a60ac007016f5547a369d404b1e4e4d2603bcf7dcab49f42"
+}

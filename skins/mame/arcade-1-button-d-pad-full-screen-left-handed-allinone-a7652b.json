@@ -1,0 +1,40 @@
+{
+  "id": "a7652b5d5ea07ab7",
+  "name": "Arcade 1-Button D-Pad Full Screen Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/a7652b5d5ea07ab7.manicskin",
+  "tags": [],
+  "groupId": "61d124adfdb61781",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "08efb0521ea30751",
+    "cf7418334d4db29b",
+    "9192cc221fb93303",
+    "ab50555dd55f251c",
+    "6666081fffeada7b",
+    "7e7962795ffea4fc",
+    "5ee3cdc0b098e8b1",
+    "4d747642da43572c",
+    "dbaf465e223f50ed",
+    "1a22e3f0f5a763a7",
+    "b0036ff416b4c13d",
+    "b88cb1653b1af1ce",
+    "7c80b21496c61c0a",
+    "ae8e2b02f33bbefe",
+    "4c156d03935cc2e9",
+    "c6aff5b3f9df8b3c",
+    "1d85977a84f7edf7",
+    "326719bcfdf68d37",
+    "a36c91789de60864",
+    "776be123f3396f49",
+    "8debb5efd67bc40f",
+    "3634cd949cc57932"
+  ],
+  "mergedHash": "99f8f7564288ca594dbb5490d8fc25bc89afe856b95c09a464f3e5d61dbd6cbd"
+}

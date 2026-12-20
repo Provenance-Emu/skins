@@ -1,0 +1,24 @@
+{
+  "id": "9f7e3dfccc3dc1e8",
+  "name": "Retro DSi Pack — All variants",
+  "author": "keoni.dev",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/9f7e3dfccc3dc1e8.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:127",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "329dcb3492beed74",
+    "62e8bb3092890ed0",
+    "9ee4b2ff9ab7697e",
+    "51286e32041d72f4",
+    "10affbe5aba99ea4",
+    "abbf44c10fec48e7"
+  ],
+  "mergedHash": "c9c623ea6131ebea01400e99e68e62466cf756a2439212bcf3ca4d45256e767e"
+}

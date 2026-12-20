@@ -1,0 +1,20 @@
+{
+  "id": "02e548994fb78b55",
+  "name": "GBA Standard and Widescreen — All variants",
+  "author": "antnoz",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/02e548994fb78b55.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:639",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "66d4e699809895cc",
+    "a995316c5e8b22f9"
+  ],
+  "mergedHash": "c74db92c05d206cd92ffe1b5d0eda9a6087df1956b55c16cd6681858f1ad961c"
+}

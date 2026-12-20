@@ -1,0 +1,30 @@
+{
+  "id": "96da0b0f1bd272ee",
+  "name": "Arcade iPad 3-Button Genesis Full Screen D-Pad Left-Handed Pad Order — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/96da0b0f1bd272ee.manicskin",
+  "tags": [],
+  "groupId": "32ed151c81ec26df",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "4fabd991130f44ae",
+    "2df817ea2b04d515",
+    "dabd9a61974b275c",
+    "56a9c71cf574273b",
+    "5046015ef67c01a6",
+    "97751791e5fa30fb",
+    "0b7f53ddc5978ff5",
+    "56cda07d16ec0ffc",
+    "6b0318f5fff5ffa0",
+    "93908f732acd7c09",
+    "e3577234ef85b97c",
+    "6993d73f64f3c45d"
+  ],
+  "mergedHash": "b14d704ca65e0ee852b956d03c3af2a51de56f24d4a7b39efbd05d4076ced58e"
+}

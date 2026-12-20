@@ -1,0 +1,40 @@
+{
+  "id": "43de90cbf56ec2d6",
+  "name": "Arcade 2-Button D-Pad Pro — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/43de90cbf56ec2d6.manicskin",
+  "tags": [],
+  "groupId": "47125daa9ff7b505",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "ddd50bfeb678e533",
+    "3a557240f7692578",
+    "28c52b7b8694b1da",
+    "e2a5130b12af004d",
+    "777beddd848ed8a8",
+    "71c4205e080e4919",
+    "aa383d4985e988e0",
+    "f3d957f22259e35d",
+    "59bbc5c5fe425497",
+    "48b5467876a4cda4",
+    "0bf8909f87cecb4c",
+    "ed85e0b87444b745",
+    "d3367b518f30469a",
+    "9050b96d990b6c81",
+    "e24dc17e30b50aca",
+    "1f222e194903f5c6",
+    "77184bd45e5f66e0",
+    "256372b7660fa33d",
+    "ecf6b88d9054a74f",
+    "99197537479e9a23",
+    "bec52fac0ecda0a8",
+    "8db8e6fb1e8b08f3"
+  ],
+  "mergedHash": "fbee3dfde8764bcabbfe2e430325b339a7a53a3c75c6df8b74ea7957fab98b9e"
+}

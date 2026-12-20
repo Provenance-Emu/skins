@@ -1,0 +1,20 @@
+{
+  "id": "aa21a010d5351758",
+  "name": "GBA Solo Template — All variants",
+  "author": "aphaits",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/aa21a010d5351758.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:220",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "4cc8ccd4f438a342",
+    "f50e7a450c24fa0d"
+  ],
+  "mergedHash": "5c81d186687a4c7d1c58fbeb617f5442c0519f48794a2c24164e5141a0ee628f"
+}

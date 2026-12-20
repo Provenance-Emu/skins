@@ -1,0 +1,20 @@
+{
+  "id": "2ffd8965822e006d",
+  "name": "Pocket Taco NES — All variants",
+  "author": "Tatoling",
+  "systems": [
+    "nes"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/2ffd8965822e006d.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:656",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "15022c0275ebfb19",
+    "0340c7165bf9e792"
+  ],
+  "mergedHash": "fc40bed0ea5a56aecc8a8f2867fe3c4fba82c86497cfe2f51850f45cd1d860fa"
+}

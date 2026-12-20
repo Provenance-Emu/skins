@@ -1,0 +1,40 @@
+{
+  "id": "501097b63c0a4c9f",
+  "name": "Arcade 4-Button Classic D-Pad Pro Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/501097b63c0a4c9f.manicskin",
+  "tags": [],
+  "groupId": "bfdaaf287e4129b6",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "f861560da774dd4d",
+    "f02380c4abfe80d1",
+    "ceb21953489c8db6",
+    "baea30ab60e38f89",
+    "09b8f8b14b918e13",
+    "7116d486aa1a4051",
+    "fb5abe86001f0de3",
+    "f2f55131c05a88fd",
+    "526d35c876f5f202",
+    "dac8da522f2e4fd5",
+    "b4653c28e7ac2b4d",
+    "4de83981a1e76559",
+    "9ccf0415aeda3605",
+    "df186699f385c729",
+    "c4dc2c24f7bcf06b",
+    "8588e681a8050a26",
+    "9e227f46a2f1f155",
+    "831d2992344f5370",
+    "c060e0e22da81b97",
+    "cea272d56b1d1e05",
+    "8db7e889c998519c",
+    "4db48da93306c6e4"
+  ],
+  "mergedHash": "3fe2bf5df8eb0ba8c262b70f568e196f21435c1933bf7a8e341fcc218866ff4e"
+}

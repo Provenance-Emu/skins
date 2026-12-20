@@ -1,0 +1,26 @@
+{
+  "id": "5b4efa32dcd6c8c8",
+  "name": "Retro NDS Pack — All variants",
+  "author": "keoni.dev",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/5b4efa32dcd6c8c8.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:125",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "26c75ab8eea5037b",
+    "91d74a136c7f694c",
+    "cae9bf90dca3edf4",
+    "7eade0fd53cbc4f6",
+    "32eac20fc149e75b",
+    "a7a0d9e3174889cb",
+    "f0b14ae98565430f",
+    "8e71cfa21a2affb0"
+  ],
+  "mergedHash": "1e345da834db306eea60c30cf34fc4cafc0abb4af4be09f125613d6d2058561b"
+}

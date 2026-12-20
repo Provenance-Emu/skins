@@ -1,0 +1,20 @@
+{
+  "id": "17e01c5b2e1b426a",
+  "name": "Retro 3DS XL Pack — All variants",
+  "author": "keoni.dev",
+  "systems": [
+    "threeDS"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/17e01c5b2e1b426a.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:130",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "b3469c21960333cf",
+    "7affcaec47b8eabf"
+  ],
+  "mergedHash": "fbfc214af213f6a27dece9b69c8303a20afac35175da5f61e3a9d859df0b22b3"
+}

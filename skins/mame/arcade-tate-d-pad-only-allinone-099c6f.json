@@ -1,0 +1,40 @@
+{
+  "id": "099c6f5639b88756",
+  "name": "Arcade Tate D-Pad Only — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/099c6f5639b88756.manicskin",
+  "tags": [],
+  "groupId": "ef0fa864bb0dda32",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "035c91e858c2c810",
+    "0fd640106fdcb677",
+    "32a29b39df98f1dc",
+    "2cbcb32e50d279a7",
+    "bd3920ebe5454297",
+    "6c4d6beb39a32a6d",
+    "987fa1ecca364d6f",
+    "65c54a2f0dff54a8",
+    "07772d2faa8792c6",
+    "2d81149b312c3b27",
+    "ff24d88ac91e1aee",
+    "6ffddb377f4bbe43",
+    "3a9e864ee899633d",
+    "507c96c4f176cfae",
+    "67775f42f2d21e3c",
+    "577ee96df097234b",
+    "8be58b4de75c1282",
+    "d0c8c2477b0baa13",
+    "5b68fad430f760f8",
+    "29e04cec91fb9b38",
+    "cb631339295ccd71",
+    "e41bdc0aafdfe98a"
+  ],
+  "mergedHash": "168e230264446828cde1c3924ce0ffb98aec09a2fa5e72d483f3df2b2eae6c66"
+}

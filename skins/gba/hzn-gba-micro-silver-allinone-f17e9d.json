@@ -1,0 +1,20 @@
+{
+  "id": "f17e9db96514dd7a",
+  "name": "HZN-gba-micro-silver — All variants",
+  "author": "HoriZon",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/f17e9db96514dd7a.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:146",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "6123c267489f8227",
+    "9dfc3b10abaecc7d"
+  ],
+  "mergedHash": "9b4492d051a693787efc1b5a252c6de25ce5bdbaf84058cb8dedfd3b56647b4d"
+}

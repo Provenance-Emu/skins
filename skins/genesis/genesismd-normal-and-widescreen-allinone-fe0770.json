@@ -1,0 +1,20 @@
+{
+  "id": "fe0770ad6da5303c",
+  "name": "Genesis/MD  Normal and Widescreen — All variants",
+  "author": "antnoz",
+  "systems": [
+    "genesis"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/fe0770ad6da5303c.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:700",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "20e779f25b9a7e9b",
+    "621ea88e95679992"
+  ],
+  "mergedHash": "6e7dec8cdd69ac9a2cf84b96f36feb8da51af03b898c06c492857ace5b0d706a"
+}

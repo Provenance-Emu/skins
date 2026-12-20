@@ -1,0 +1,40 @@
+{
+  "id": "b354b4f8380f1020",
+  "name": "Arcade iPad 2-Button Tabletop D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/b354b4f8380f1020.manicskin",
+  "tags": [],
+  "groupId": "ac21978b9db8a052",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "38112a141fa47a79",
+    "ba0e45ad91b391ec",
+    "ad01d60f7f6845d3",
+    "44983cd88eee4381",
+    "624c13960bc3cad0",
+    "d92e04393aa3b68e",
+    "9b8b753ede3b0d91",
+    "333d680e15a90d50",
+    "49d225574a57444c",
+    "f70a93b321e91acd",
+    "ebb12591bcab530e",
+    "409e4cf5c28dcd6d",
+    "ff99206f63ddedc0",
+    "e364da32fe29b34b",
+    "3bdb5a399dc3f7ab",
+    "d552637528ef9b28",
+    "070dec94bfb6e4b4",
+    "ba95925fa7e8a392",
+    "8bd3b7d02cec3db5",
+    "36e804e4304a2a47",
+    "61a9ca7aa700b168",
+    "8e84a6723771b37b"
+  ],
+  "mergedHash": "eb315248cb68d4e428bd90c1e7f1e4effcd47eac76ec512cada05946c1300e78"
+}

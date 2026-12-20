@@ -1,0 +1,40 @@
+{
+  "id": "77d83e5a19652692",
+  "name": "Arcade 4-Button Classic D-Pad Pro — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/77d83e5a19652692.manicskin",
+  "tags": [],
+  "groupId": "083df05d2cbc61d3",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "2684c37911830601",
+    "a9d4b6bee5133336",
+    "628a0b7cb4ab96e4",
+    "5640ddc35ab9c21a",
+    "98c3ee2628c63953",
+    "8ce9d918f3607b9c",
+    "e8a116e993501fa6",
+    "c4c26a5356604f47",
+    "0f491881c1e58b7d",
+    "01fc9a850bfc4adf",
+    "1d44a4d333deb3a3",
+    "c09ece0a3fc49477",
+    "d2f2fa670a527767",
+    "a1e1a9fb5ab69f52",
+    "3ccd473d1b3bd867",
+    "e992e4ddd3f2a1d8",
+    "619194d5ab59f2a0",
+    "8fd4326dc5db7d60",
+    "fb49fa0df2f810c5",
+    "8b34e014f2b56952",
+    "a86dee4fea69ce0b",
+    "8c5c0a5b4c21ff0e"
+  ],
+  "mergedHash": "c2121c6a04a1371267240a0f7c3ef79ab801dfe2e6aea47780cd3a0fd6bc8cf3"
+}

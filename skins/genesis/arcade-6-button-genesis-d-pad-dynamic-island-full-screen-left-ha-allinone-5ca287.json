@@ -1,0 +1,40 @@
+{
+  "id": "5ca287edfbe99b92",
+  "name": "Arcade 6-Button Genesis D-Pad Dynamic Island Full Screen Left-Handed Pad Order — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/5ca287edfbe99b92.manicskin",
+  "tags": [],
+  "groupId": "b2773f3f73336799",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "9272fcf59c48b797",
+    "6e027138d8934432",
+    "a2e10a1a037f623f",
+    "39e55de7f07ee80b",
+    "41f8fc7a45624e2f",
+    "6786376102043ce1",
+    "d2d8063c623bc66e",
+    "5303886149fd09cd",
+    "54b8f3622e9f3fa6",
+    "eb489542aa7f6e3b",
+    "2ea10d13da8a7368",
+    "75b240870603269e",
+    "f2fdaf9261476ba0",
+    "490cf59974f6f01f",
+    "152575aaa84392bf",
+    "2d75fe0854a22746",
+    "5d4cb996e4c24bc7",
+    "57c18aae6e9cd2d9",
+    "daec072c6714c2aa",
+    "e9aa689bf6d7bbce",
+    "7f291874b55d2ad5",
+    "e5423d55d3b9aabe"
+  ],
+  "mergedHash": "cc9110ca460ed6ed140aeacd53be2ec56eb6de7f11c3f3476b3655ca1c792212"
+}

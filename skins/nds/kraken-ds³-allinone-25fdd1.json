@@ -1,0 +1,20 @@
+{
+  "id": "25fdd15d421f733c",
+  "name": "Kraken DS³ — All variants",
+  "author": "KallmeKraken",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/25fdd15d421f733c.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:793",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "583fb58fa1d6c765",
+    "1e9045617acfe261"
+  ],
+  "mergedHash": "624422be741a24944ee0bd56050261ebde1f738f815a23e79c4941328745b845"
+}

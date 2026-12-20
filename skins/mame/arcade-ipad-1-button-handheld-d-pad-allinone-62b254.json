@@ -1,0 +1,40 @@
+{
+  "id": "62b2546c8a116ade",
+  "name": "Arcade iPad 1-Button Handheld D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/62b2546c8a116ade.manicskin",
+  "tags": [],
+  "groupId": "a12a99084ac02751",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "8b5b343f15c26cc6",
+    "41d83020329f69aa",
+    "631fdc23b10f3f7e",
+    "ee41aafa944c06df",
+    "b55c7aa25a176398",
+    "8eeadbb58e4cc6c4",
+    "eb3971bc17cc9f09",
+    "b475e8585f93fbfd",
+    "84136ed7bc5c74c0",
+    "c1534ccf40fb44d3",
+    "70fbc677dca8ca14",
+    "a4b333de2146f159",
+    "10ecc9698569185e",
+    "7ac900b5eeb8f88b",
+    "1ec374abc7020003",
+    "d79110fee7e3e91c",
+    "b92cd1f3f69953ed",
+    "9ce0fc51af11ef79",
+    "caf94f540636ae14",
+    "020306376181f94e",
+    "b3e1551dccbfe706",
+    "dc48262de33f540b"
+  ],
+  "mergedHash": "734551df892dfde9cb76db0d957d68d076aa29d204de22bab25d8e08283a067d"
+}

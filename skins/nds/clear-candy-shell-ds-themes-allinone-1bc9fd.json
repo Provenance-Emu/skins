@@ -1,0 +1,27 @@
+{
+  "id": "1bc9fd01f808d9de",
+  "name": "Clear Candy Shell DS Themes — All variants",
+  "author": "Kearnerr",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/1bc9fd01f808d9de.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:142",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "97a52ac3e259976d",
+    "48ebc3386f7ef118",
+    "6831595674ee5102",
+    "7b94ebbbbaa50636",
+    "1ea94b9b1756b073",
+    "2ab7a90931ee452b",
+    "c699fd1406f16b2b",
+    "f6977740e4e17f30",
+    "d3b9604635c8885c"
+  ],
+  "mergedHash": "a7bfb90e76b9a3d94a3a443d9803e3ba94c03aad2cab279c9cd5b20e85ba8c51"
+}

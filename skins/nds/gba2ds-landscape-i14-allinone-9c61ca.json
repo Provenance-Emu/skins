@@ -1,0 +1,20 @@
+{
+  "id": "9c61cac4c27b55bc",
+  "name": "GBA2DS Landscape i14 — All variants",
+  "author": "Azalen",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/9c61cac4c27b55bc.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:375",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "cad4b5852c4cc26b",
+    "012e05cfa293d183"
+  ],
+  "mergedHash": "20ecebd8ea8755265c8eb992ece5e578fd11d8c636dac2c63f1226c18d1d085a"
+}

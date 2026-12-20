@@ -1,0 +1,24 @@
+{
+  "id": "bceede364c2d679c",
+  "name": "Retro 3DS Pack — All variants",
+  "author": "keoni.dev",
+  "systems": [
+    "threeDS"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/bceede364c2d679c.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:129",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "01e6f8cbcc855cae",
+    "4ee6805408c2f630",
+    "843c738e24bebd8b",
+    "ac967de52b038f2f",
+    "5dc6f72308bebe32",
+    "e40af452ddaa23aa"
+  ],
+  "mergedHash": "6173387db3c934632b66f5c4c3d4306aedcff3559f97a0688e18b08e405f11e3"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "7d81d3252d43b001",
+  "name": "Super Pocket Taco — All variants",
+  "author": "Tatoling",
+  "systems": [
+    "snes"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/7d81d3252d43b001.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:657",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "9d83320b43578ca9",
+    "321bb05970ac65e0"
+  ],
+  "mergedHash": "5325edf64afe30c307316b7445f8b2952be1e2184dae4acac5e81c8a9f332114"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "b9653f9406d19c01",
+  "name": "Legacy GBA4iOS (All Colors) — All variants",
+  "author": "JWiLLeh",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/b9653f9406d19c01.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:91",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "44144afe0518adf1",
+    "6d45f919484a76eb",
+    "589f8f6ee78a633a",
+    "22ac04637c1dae12",
+    "c6f32f3c307ff92e",
+    "569f981c29fe031c",
+    "affed5c3a43be0ee",
+    "11d4c1bc9f551dbb"
+  ],
+  "mergedHash": "80925866484710e29b6c342d89a0dfb0defbc2f09f6a9a59f3151389f01db1cc"
+}

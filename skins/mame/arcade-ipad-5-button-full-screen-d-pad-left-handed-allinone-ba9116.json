@@ -1,0 +1,40 @@
+{
+  "id": "ba911637f97b67b0",
+  "name": "Arcade iPad 5-Button Full Screen D-Pad Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/ba911637f97b67b0.manicskin",
+  "tags": [],
+  "groupId": "c7f4e619bc6a3b11",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "97cf83aae35ce42d",
+    "cf1ad2dcabb66370",
+    "62635b6eed5a6355",
+    "4a702ad9eeee6145",
+    "0cf1e8f3c27a41bc",
+    "2b8a23c24604636d",
+    "60d31719425fc169",
+    "bfbda76ce83eebfc",
+    "49c8ef2b6d9934b7",
+    "dd19b7df8c5be101",
+    "16be2ba08163a0dc",
+    "05b94ccadf03b98f",
+    "266c1d97b51a197f",
+    "5fb67f676b6fff37",
+    "5e6f07a46f310abd",
+    "06f574f4a95068ff",
+    "95efaeaf91f1539d",
+    "b151ddab75952990",
+    "fac4d3f1186399ad",
+    "c995a8c1f2e0a8b8",
+    "1c2a69b92b2e6c20",
+    "e1f1c48b0d9697c8"
+  ],
+  "mergedHash": "e16d2e9a911bf9e0d042e3b6974fb6002f9cfdd55773de56f378811de5a00381"
+}

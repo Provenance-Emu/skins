@@ -1,0 +1,22 @@
+{
+  "id": "e232ce576ca16665",
+  "name": "R3BEL — All variants",
+  "author": "R3BEL",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/e232ce576ca16665.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:284",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "49d16045f1da5367",
+    "6df8282d9b006dbe",
+    "96a985e19d2b42c6",
+    "c11ba0aca80590d2"
+  ],
+  "mergedHash": "e1b5d43534b8cb755f1f9c1d6b1410385745f21eca25b5c6ff3c009c70fb1f82"
+}

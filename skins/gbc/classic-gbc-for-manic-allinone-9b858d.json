@@ -1,0 +1,23 @@
+{
+  "id": "9b858dd2f758f374",
+  "name": "Classic GBC for Manic — All variants",
+  "author": "pinedant",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/9b858dd2f758f374.manicskin",
+  "tags": [],
+  "groupId": "deltastyles:633",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "473c5d43bc6ed814",
+    "1e9ee9b71c24eb6e",
+    "202c9b6c6390cddf",
+    "44ab85e1b6f2875a",
+    "87a9eaa005786cfe"
+  ],
+  "mergedHash": "4465b66320f2237c960ef3f7fe7238f3b5e5b5a038f0f3a9c5dff13729fc6d88"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "8da3613c43b69301",
+  "name": "Arcade iPad 3-Button Genesis Handheld D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/8da3613c43b69301.manicskin",
+  "tags": [],
+  "groupId": "014b62ff20ac8d9f",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "8a6b98f98e9bb6b6",
+    "91bb882abdefccd3",
+    "ca3ddc79761df182",
+    "9cb34e1015b4828d",
+    "187f34bd17480767",
+    "9ece5e81adf53c2d",
+    "e35dcab6b60651e1",
+    "96127fdaaa48b387",
+    "f12314b08adf6063",
+    "9fc053694cfb52b8",
+    "a687d169aeee5853",
+    "7523fb5818c0a96b",
+    "b43c9ab92c17ad1b",
+    "c69564e36f664835",
+    "3ae73a775f5e650f",
+    "b046c2e69b8e32d9",
+    "e2a73c8d7f5df319",
+    "731d88c7de6d725e",
+    "2e7961a38bb17ab0",
+    "63d22381579a8efd",
+    "79e3d2801e1ec295",
+    "80ee2ce304b85f35"
+  ],
+  "mergedHash": "efacef1265bce64642a427eda966045eed0f8b8cbdb3d599b5b106a59b19d356"
+}

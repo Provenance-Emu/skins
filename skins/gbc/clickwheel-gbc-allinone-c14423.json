@@ -1,0 +1,27 @@
+{
+  "id": "c1442300cdac4b2a",
+  "name": "Clickwheel Gbc — All variants",
+  "author": "Stokerman",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/c1442300cdac4b2a.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:233",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "a7d9417dca8b7f21",
+    "57784884026d8d73",
+    "adcd01985ea04acb",
+    "68457dba874b9aef",
+    "93b7a3da8ae4498d",
+    "3111c742694b39ad",
+    "0b7a57407ec81a81",
+    "df17940be4d1888a",
+    "c227623435162354"
+  ],
+  "mergedHash": "2122e03a53815d8872fb9993f078dd2e35b42a9857353044560ba18a47580952"
+}

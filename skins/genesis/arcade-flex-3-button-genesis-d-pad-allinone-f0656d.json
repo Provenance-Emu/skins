@@ -1,0 +1,39 @@
+{
+  "id": "f0656d11db0a8231",
+  "name": "Arcade Flex 3-Button Genesis D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/f0656d11db0a8231.manicskin",
+  "tags": [],
+  "groupId": "412995638a5a1cc5",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "2d958843d90665d3",
+    "f99431dd8234f9ff",
+    "617401ffd685ce96",
+    "316ee4487e96aa84",
+    "f392c5a25ffbaf65",
+    "72f7fa2f08f91427",
+    "466fb2e02f1fc960",
+    "b182569dec2682f3",
+    "5071b06f13db7483",
+    "c79081b2970702bd",
+    "1fdbc331660bb5aa",
+    "c4781fb8b39360dd",
+    "6374a7cd8b0f5641",
+    "359e7c1dfc0201c3",
+    "6b3d3bef53764cd8",
+    "2b742b26778ac42a",
+    "76663f13ba40bcc4",
+    "64703d9464782e3d",
+    "0855af36af1f5b5f",
+    "177bfd3eaba2891b",
+    "70d52a00e2a225f3"
+  ],
+  "mergedHash": "4b61d18fc7b59b6ac274434b709e5232e526f025cec261d53094a95893c06942"
+}

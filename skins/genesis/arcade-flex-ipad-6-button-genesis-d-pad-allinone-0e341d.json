@@ -1,0 +1,40 @@
+{
+  "id": "0e341dcc16e47406",
+  "name": "Arcade Flex iPad 6-Button Genesis D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/0e341dcc16e47406.manicskin",
+  "tags": [],
+  "groupId": "a2f77f33412bf803",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "35096e881ad6d414",
+    "e8272a51e1171d22",
+    "f77830a7560a6be9",
+    "ec1920dc96fd2ebd",
+    "f749d3fa4957d944",
+    "373f97f2a10b4611",
+    "6d9e3668e024c04d",
+    "f15a46ce89d56a55",
+    "7e3958bb199c008d",
+    "b2fa1b5d903570e7",
+    "e6b807e2cf335080",
+    "6a6b67b46d881c9e",
+    "0147238493dd8d93",
+    "5db68f2f6460fbbe",
+    "c3b0fe4092fa5247",
+    "4a4d96e2034a62a4",
+    "b5bfa8c772f929b5",
+    "c787d93ac1f874a9",
+    "38a06db770c12fbc",
+    "626edbb0f5242355",
+    "fd6eacc1e1ecac53",
+    "91cef406b00fd7dc"
+  ],
+  "mergedHash": "22c76c36fbfb664e1220e4907264d7233c796b4662561795650fd2762c877302"
+}

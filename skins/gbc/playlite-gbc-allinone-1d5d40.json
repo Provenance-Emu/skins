@@ -1,0 +1,24 @@
+{
+  "id": "1d5d401239cc2193",
+  "name": "PlayLite GBC — All variants",
+  "author": "starvingartist",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/1d5d401239cc2193.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:165",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "c808ecdd4020467c",
+    "01386d51b71a8788",
+    "db07c9f6cdbbdc0e",
+    "36fb1a0e9d88c730",
+    "ba1a4b0a447b5058",
+    "4132c1ce3471aa07"
+  ],
+  "mergedHash": "9c045965014fc193684c25b6d902f76084e3e01319c840da9087a4d010e889bc"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "5d113dbd68789dd9",
+  "name": "Minimalist GBA Skins for iPhone — All variants",
+  "author": "UchihaObito",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/5d113dbd68789dd9.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:395",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "f18dc85dbab05f0d",
+    "a825ff6297db7063",
+    "e47aa7873291d9db",
+    "57eaac71fe15b34c",
+    "57d1b60907931d4d",
+    "b276ebd23bba726f",
+    "39e850851d03bae6"
+  ],
+  "mergedHash": "7651732ee68a8b1c864686e2c3a838321f1b45fb72431fdf8263e6cd64f96baf"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "f60504b362c71f09",
+  "name": "Retro NDS Lite Pack — All variants",
+  "author": "keoni.dev",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/f60504b362c71f09.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:126",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "488f291625667a92",
+    "4b576684e646ef08",
+    "c6077713001ef8cd",
+    "8a71cecf0ec5d416",
+    "3bc34a352118696d"
+  ],
+  "mergedHash": "39669b581747a16bc7010eaae641e562ae17f8042b2dd88b011a9195cd6b8b42"
+}

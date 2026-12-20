@@ -1,0 +1,40 @@
+{
+  "id": "05f270a76e4480f7",
+  "name": "Arcade Flex Invisible 6-Button Saturn D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "saturn"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.ss",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/05f270a76e4480f7.manicskin",
+  "tags": [],
+  "groupId": "c1872432e7137a74",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "ddcbc3dc44eaf25f",
+    "4180a46d25ac8bfc",
+    "2471ccaa695db172",
+    "aba97f5310cdbde1",
+    "b4ab986c5041ca74",
+    "ae52760290da1a5b",
+    "99f5d027f2694a41",
+    "8829350e77b1bc74",
+    "82a950ef4f9162b6",
+    "a7342b190427a22c",
+    "7a0ab2c0d9d5be46",
+    "b33d4927e908a7a6",
+    "a746230b01907680",
+    "d030a7990a3db5ba",
+    "ca9490d0523473d0",
+    "914ebdaee6cb6754",
+    "5965761af0fd0e1e",
+    "b13b73c0fef12ebf",
+    "9a4044f129481517",
+    "79d71390f0f2c17f",
+    "f892a920ff79a231",
+    "4408ba6c4ed74824"
+  ],
+  "mergedHash": "e0688de8302c1b163ebe2d972d40d26f3eac6bbe41e0ba673263dbcfbadaaba1"
+}

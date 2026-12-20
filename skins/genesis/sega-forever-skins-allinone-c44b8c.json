@@ -1,0 +1,20 @@
+{
+  "id": "c44b8c74d57e18ce",
+  "name": "SEGA Forever Skins — All variants",
+  "author": "antnoz",
+  "systems": [
+    "genesis"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/c44b8c74d57e18ce.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:621",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "05ba2a56356a8212",
+    "22e66b020db32905"
+  ],
+  "mergedHash": "4d080316d683002257e2fbcc85e7960de8ad9f8fde8453c7e067e512efe9e645"
+}

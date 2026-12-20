@@ -1,0 +1,22 @@
+{
+  "id": "2729129c1ed04a2a",
+  "name": "Ultimate DS lite Skins (Manic) — All variants",
+  "author": "pinedant",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/2729129c1ed04a2a.manicskin",
+  "tags": [],
+  "groupId": "deltastyles:598",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "12f6b7c89163888a",
+    "49ec1b62bc15b8d4",
+    "ad3d44462cc35376",
+    "7dfea28b77422814"
+  ],
+  "mergedHash": "30424f8f7c85db0b0b6159237cc2aa101b0c8cb0c7fbc558d97bcc2dbbaf078f"
+}

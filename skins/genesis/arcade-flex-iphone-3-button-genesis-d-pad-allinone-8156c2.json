@@ -1,0 +1,40 @@
+{
+  "id": "8156c29f1fb0f2c7",
+  "name": "Arcade Flex iPhone 3-Button Genesis D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/8156c29f1fb0f2c7.manicskin",
+  "tags": [],
+  "groupId": "21e1f19504c05b4b",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "d9b46b451bd7ff1d",
+    "4e9e851c999b7a3f",
+    "9881240dc2753e29",
+    "af03d1a470567712",
+    "2d088b76a91e5ce8",
+    "a744ce0a0bd1efff",
+    "e1b3d3a9bd5907eb",
+    "7b5623e2ccc30ea2",
+    "14a88c415450e833",
+    "2344c36bf60ca931",
+    "7ecfff4b9b0b181f",
+    "f32bbcac18030a5f",
+    "7ad470ec62c91835",
+    "fb4cca463ed8b8ac",
+    "a0aa28d24a5f29c9",
+    "61a6b03aaec4ff23",
+    "9a8347e6f14cbce4",
+    "6d8d4beeb6a4a790",
+    "72d2628f41e3b5df",
+    "8ea0a979d54194f7",
+    "a8594f550b5d9f3a",
+    "f7bd54f8c869be8b"
+  ],
+  "mergedHash": "0143488d61f3fcaa4a36e56307632d232249910e51b5fbb2b5074df4538560ee"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "f632cf6c11bcf79c",
+  "name": "Delta Duo (Pink) — All variants",
+  "author": "seanfletchr",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/f632cf6c11bcf79c.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:435",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "b75d7a50220bf81f",
+    "1db9846ba396108f"
+  ],
+  "mergedHash": "34a657f715f2c190b1fa833d32c610c4ac153a639a4dbdd899cf8c3407443696"
+}

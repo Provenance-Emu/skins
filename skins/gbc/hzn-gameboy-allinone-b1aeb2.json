@@ -1,0 +1,20 @@
+{
+  "id": "b1aeb27547849647",
+  "name": "HZN - GAMEBOY — All variants",
+  "author": "HoriZon",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/b1aeb27547849647.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:157",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "0696c2dcf1049df0",
+    "24d370a9612b03a4"
+  ],
+  "mergedHash": "21ceeb8ca30780005b4efc2096c283887bfa6dc06c403141326fa90e1fd5ecf4"
+}

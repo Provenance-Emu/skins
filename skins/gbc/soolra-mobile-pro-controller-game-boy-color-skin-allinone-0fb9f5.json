@@ -1,0 +1,22 @@
+{
+  "id": "0fb9f58f8e2c16b1",
+  "name": "Soolra Mobile Pro Controller – Game Boy Color Skin — All variants",
+  "author": "Soolra",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/0fb9f58f8e2c16b1.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:452",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "d875eff32acdd2b8",
+    "cca07dc937c288db",
+    "184b1ba4be374913",
+    "c8f309c402aafcaf"
+  ],
+  "mergedHash": "94766e5bf80214a0c5031e2b2dd16adaecbf891fba743df256aade5da8d7cd26"
+}

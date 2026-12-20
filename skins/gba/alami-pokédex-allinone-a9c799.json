@@ -1,0 +1,20 @@
+{
+  "id": "a9c799ba8188de3d",
+  "name": "Alami Pokédex — All variants",
+  "author": "Dwichotomy",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/a9c799ba8188de3d.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:716",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "8a678660c4529bcc",
+    "878df9f446579072"
+  ],
+  "mergedHash": "ef53ec21b805da6a8fa9a26e863c8589b32e98286de52c2beb86999a7bf4dd93"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "1a958e6d26b6f993",
+  "name": "Atomic Advance — All variants",
+  "author": "starvingartist",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/1a958e6d26b6f993.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:236",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "7d0d2f9fdebf3530",
+    "4f696a55a0577d7e",
+    "5f37df2aeb356c09",
+    "34c49bed2e7607ee",
+    "28de9e502289c7b9"
+  ],
+  "mergedHash": "16ae5fa3a5d54d9a6264bdebb68bd8c9c855e24915008cd535ec721b4da2a797"
+}

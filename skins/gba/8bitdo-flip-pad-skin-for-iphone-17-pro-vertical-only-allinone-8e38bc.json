@@ -1,0 +1,20 @@
+{
+  "id": "8e38bc76fe27afb8",
+  "name": "8bitDo Flip Pad skin for iPhone 17 Pro Vertical only — All variants",
+  "author": "bootyscroll",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/8e38bc76fe27afb8.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:756",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "18f44a513c6bd3df",
+    "fcbf7be0bffb7872"
+  ],
+  "mergedHash": "307150a0352f173141e99fbcd6c6d334992ecfe92155e1a97662a981051de6d0"
+}

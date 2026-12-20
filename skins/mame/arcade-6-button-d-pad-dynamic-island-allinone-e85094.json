@@ -1,0 +1,40 @@
+{
+  "id": "e850943c2b8a648d",
+  "name": "Arcade 6-Button D-Pad Dynamic Island — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/e850943c2b8a648d.manicskin",
+  "tags": [],
+  "groupId": "d05f98b3bc3f5403",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "9c5e78aba0c504d2",
+    "975735ef2b176c17",
+    "86d8c4d506d31893",
+    "0041d839e5ee6956",
+    "36f3cc9fe0341d8a",
+    "9600ad26f727e6bd",
+    "ed35e3a049b0f1a4",
+    "26bcd97a0bf52a1d",
+    "27d45c21c1f818e0",
+    "3a156e3e2b67c91f",
+    "5e0c3ddd84a29f4d",
+    "20d8014e46af4ac2",
+    "66876e5bd2a388f7",
+    "1ed8eea37df2b0fb",
+    "1c61e72396eb9b39",
+    "a0451c98fef4c922",
+    "6cda7d89cc30fa1a",
+    "bffd985550912667",
+    "e38f258e533e113d",
+    "bcc337b3302659f7",
+    "594de6580f4cbd6e",
+    "4bbc67e5134dd5e9"
+  ],
+  "mergedHash": "7034d3fcc159d1d9f70766016d5bf3f48a589aac0388dcd30bbe8a096703551f"
+}

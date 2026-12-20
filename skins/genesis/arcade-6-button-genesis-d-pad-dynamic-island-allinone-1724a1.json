@@ -1,0 +1,40 @@
+{
+  "id": "1724a164c53580c7",
+  "name": "Arcade 6-Button Genesis D-Pad Dynamic Island — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/1724a164c53580c7.manicskin",
+  "tags": [],
+  "groupId": "cabdd1aeeab865bc",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "597f0d15a7980ce8",
+    "7e68042680e034b0",
+    "7989ef243c83b8bc",
+    "9be16fb2383a2003",
+    "3a2dbb12e0edb805",
+    "27b1d48366988904",
+    "ec00da177d4c13b9",
+    "0b249acc3969974a",
+    "6c72e7dab4ef925a",
+    "e8476533018dd7c3",
+    "6267449171d194c0",
+    "6ce4832c99d54a79",
+    "c53a34874458b27e",
+    "e9bd7033ffd58b41",
+    "f09470930ee8a605",
+    "6f84cf8b52a4bb20",
+    "eb7d507f8b6c909f",
+    "fcad968aaef03de5",
+    "6e44cf61bf8b5d6a",
+    "244e9af370ae8010",
+    "edad8b62077c571d",
+    "9f5bd7e68430e241"
+  ],
+  "mergedHash": "56cfb1b437738ad7ae9b9d1f287045fbe6db31381d97b18063a06f8f8b008fce"
+}

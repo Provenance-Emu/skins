@@ -1,0 +1,21 @@
+{
+  "id": "629ff0f14bf79f87",
+  "name": "Duo NDS — All variants",
+  "author": "IIZinQII",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/629ff0f14bf79f87.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:809",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "cba5d8c3f594fd90",
+    "f391f1f2e144100a",
+    "3a2b537fa6d85b85"
+  ],
+  "mergedHash": "359563b4919c8f9ebb87f5d55615e58eba43fa51efdd1fb946ad8e132e5cc1ec"
+}

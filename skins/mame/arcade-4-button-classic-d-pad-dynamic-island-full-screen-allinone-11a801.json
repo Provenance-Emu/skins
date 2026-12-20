@@ -1,0 +1,40 @@
+{
+  "id": "11a80185c9946d58",
+  "name": "Arcade 4-Button Classic D-Pad Dynamic Island Full Screen — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/11a80185c9946d58.manicskin",
+  "tags": [],
+  "groupId": "cc83879006147d6c",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "79117e9565fd56b5",
+    "e35cbad34e3e3e96",
+    "c442b17fba28c42f",
+    "9e19960f8977cf35",
+    "1a32d98f550ef894",
+    "a684805893774c13",
+    "365d904261fff0b9",
+    "2338f134330adbd1",
+    "d6709f055b7edc2f",
+    "3b9e00995252b6f6",
+    "9ca85cdcbaf1a77f",
+    "183b331edee0c516",
+    "1a0e591f7b9ae4d8",
+    "213dc66a6e1937ed",
+    "5f31affd296459ce",
+    "5e790cb9794e10c2",
+    "97761ce03267a512",
+    "f6568eca5ebd92ad",
+    "fdc4ba84a916b9ca",
+    "1a2ec7dc343a79a5",
+    "02f1e8d4bb44b110",
+    "fbed8902c9dbdc96"
+  ],
+  "mergedHash": "223b9da4dde67ffac2f2bee38f229c728d9e4b856317de8388eef6450915d646"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "b0eb42fed18e83d4",
+  "name": "Arcade iPad 5-Button Handheld D-Pad Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/b0eb42fed18e83d4.manicskin",
+  "tags": [],
+  "groupId": "b8380a057adb80a1",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "e835e858882861f7",
+    "60f83aa5c79d6281",
+    "760398d69a363184",
+    "5ebf401a656dc234",
+    "882cc3a33d342618",
+    "813861d386bbee03",
+    "8056c7a0d85f7758",
+    "1299d69b7f8df94b",
+    "e86f0ad71dadcc16",
+    "d013ab2e33378c47",
+    "8700f3c816886668",
+    "aa68237c18f41ad2",
+    "6129891103db2183",
+    "a40ab1cc2a03b2a5",
+    "aba4486a3951809f",
+    "d14c3451f528fc06",
+    "1b2fd3ba719a21f3",
+    "53b7b2d58fc18d72",
+    "2f1ffb89eb9078c3",
+    "5881f3856e7df124",
+    "9f4ef148ea220053",
+    "d280e0adff991c9b"
+  ],
+  "mergedHash": "4fc78e62cffe492ba9aabcaa24d85724a83818561cbc1b44483b903cc1b4010a"
+}

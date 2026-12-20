@@ -1,0 +1,40 @@
+{
+  "id": "629d040e7c17c444",
+  "name": "Arcade 3-Button D-Pad Dynamic Island Left-Handed — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/629d040e7c17c444.manicskin",
+  "tags": [],
+  "groupId": "0ee25ba95ca862a6",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "df4bbbd86f6ef08f",
+    "46aac07e59c15f67",
+    "7563abc0df6dd049",
+    "71334bf1e9aba9cc",
+    "496bbf25a4455066",
+    "5ef6865324d00910",
+    "133be82243e008e3",
+    "769fd2dc4d8a35c8",
+    "5dee6be2ee009801",
+    "a095e6c0c3419198",
+    "8e8b5fa7ea19d1e0",
+    "0fa37a56f98811a9",
+    "b3faf2475ba315a3",
+    "88d6368b54a91a84",
+    "b87ae9abe407ffd9",
+    "cd1c0f639d4cdb06",
+    "4eb40fc0f650d190",
+    "0cb1fdfc59a963e0",
+    "8a08747375fed780",
+    "5e3fe0c0dfe3085c",
+    "8172e0d4e9c51981",
+    "89762c4fdf99e6d3"
+  ],
+  "mergedHash": "9850cfda48d598427d89f8bc2b72225171af7fa78e27fb5b096425f8fb467096"
+}

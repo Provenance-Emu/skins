@@ -1,0 +1,20 @@
+{
+  "id": "1bce232ec7560689",
+  "name": "Pocket Taco Color — All variants",
+  "author": "Tatoling",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/1bce232ec7560689.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:654",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "303659024e2e5a39",
+    "8eca02f31416e5b6"
+  ],
+  "mergedHash": "cc7eed854c43cdb907402e0db96aadf4e3dbdc8e751d83861aeb6c846f9a907c"
+}

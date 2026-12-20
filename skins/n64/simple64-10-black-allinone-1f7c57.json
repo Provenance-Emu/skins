@@ -1,0 +1,20 @@
+{
+  "id": "1f7c57eb892ef066",
+  "name": "Simple64 1.0 Black — All variants",
+  "author": "iconsalty",
+  "systems": [
+    "n64"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/1f7c57eb892ef066.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:280",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "6403b8491a403de4",
+    "149d952a9d5b477a"
+  ],
+  "mergedHash": "4babc5476ffff7f6ce41dd445b6c543afd2db063b4588c9444eb19911b570aec"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "09678d70510b59fd",
+  "name": "Arcade 4-Button Tekken-Rival Combo D-Pad Dynamic Island Full Screen — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/09678d70510b59fd.manicskin",
+  "tags": [],
+  "groupId": "67210889a525745f",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "0d52684cd575df6c",
+    "2cf62edbdaf3d90c",
+    "bcbabe28217ef6a9"
+  ],
+  "mergedHash": "1a35e9f9c5e8389719c0a6be78cc00b4eeeaf6cc05d89e731de1f274774a1254"
+}

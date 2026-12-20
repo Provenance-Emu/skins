@@ -1,0 +1,20 @@
+{
+  "id": "827a8c7c74ac0df3",
+  "name": "NES Solo Template — All variants",
+  "author": "aphaits",
+  "systems": [
+    "nes"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/827a8c7c74ac0df3.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:224",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "149ffac306480bac",
+    "2a345a0827d7694e"
+  ],
+  "mergedHash": "b4607fad47cdbecab9c2d6b4cd9b77a8c8a63a321defc909d11d5baf5c9b7188"
+}

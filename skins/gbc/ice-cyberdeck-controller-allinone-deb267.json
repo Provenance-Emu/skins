@@ -1,0 +1,20 @@
+{
+  "id": "deb2676334626da6",
+  "name": "[ ICE ] Cyberdeck Controller — All variants",
+  "author": "ICE",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/deb2676334626da6.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:581",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "a3bc9c7dcee5b72f",
+    "088c5ef2938d7f91"
+  ],
+  "mergedHash": "902b2bc139ce4d60183ca99dc72b84973dbf85cd4ed1788bc8824f13a7ed3a04"
+}

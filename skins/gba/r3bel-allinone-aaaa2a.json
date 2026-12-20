@@ -1,0 +1,22 @@
+{
+  "id": "aaaa2a6fcb887342",
+  "name": "R3BEL — All variants",
+  "author": "R3BEL",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/aaaa2a6fcb887342.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:282",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "d87997a606188847",
+    "58df159e8c10826e",
+    "4691ecf0695a4cfa",
+    "4e309c6b300ac694"
+  ],
+  "mergedHash": "917dc09235e706137888b33e97cd24e0cf942bdda200fe893a14db57aecf7e4f"
+}

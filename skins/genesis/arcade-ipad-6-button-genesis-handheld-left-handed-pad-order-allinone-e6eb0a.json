@@ -1,0 +1,20 @@
+{
+  "id": "e6eb0a7fed3f98ea",
+  "name": "Arcade iPad 6-Button Genesis Handheld Left-Handed Pad Order — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/e6eb0a7fed3f98ea.manicskin",
+  "tags": [],
+  "groupId": "12ffd76904a854f3",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "f5b2c6deccebd780",
+    "e8db09e4eb09f07c"
+  ],
+  "mergedHash": "adc878ee89f846597f860d9eb4a9256ac0b2a15f3198cbed3e92dad589f2c320"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "9d56b960584798d2",
+  "name": "Arcade Tate 4-Button D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/9d56b960584798d2.manicskin",
+  "tags": [],
+  "groupId": "e27727b8a54a597c",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "8c79f041e25300b2",
+    "083db4a85d3cc3b3",
+    "bcc17f60f9bf08f6",
+    "3ac571d5062c9dcd",
+    "e0e157765b14d44d",
+    "3b4a61aa36e5318e",
+    "497b6e29f8242e8b",
+    "f97fef8e74e46c00",
+    "97971914ee08d3d4",
+    "f4b6bb85482a9777",
+    "a2d78e5d8c50e35d",
+    "ec89c6374fa0a7d2",
+    "6cf28c6c9a82dc79",
+    "0b0018c380752f0b",
+    "847eb3ff3078a5c0",
+    "ca5f04d2b14a044a",
+    "88040abfc9225782",
+    "c75fbe7de1dbb961",
+    "b0961c8d2c7d9630",
+    "08de6867bd26ed60",
+    "0e624006b371e1bb",
+    "d7fda90eabafd3cb"
+  ],
+  "mergedHash": "07d6a2c91a3b3552b406b99acb67c1f063ffb5f697818c3af575717889e72847"
+}

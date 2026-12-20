@@ -1,0 +1,40 @@
+{
+  "id": "3ecfc240a8cd8a25",
+  "name": "Arcade iPad 6-Button Genesis Full Screen D-Pad — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "genesis"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.md",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/3ecfc240a8cd8a25.manicskin",
+  "tags": [],
+  "groupId": "302a1705c23b5bef",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "7cd6d1a31328ef14",
+    "d4c5f1225ece32ed",
+    "63edbbde05cf3148",
+    "bfbc5f79b593dbda",
+    "787e4aaddd31fd9e",
+    "06972b63c2b43a74",
+    "fe541466ff0a0979",
+    "79d6a80e024e0af7",
+    "aa177c7b27994a55",
+    "c271331df81cce6c",
+    "813ca9582d5c5b44",
+    "ce04c754de1896ea",
+    "98282c48ce131a5e",
+    "c3c59ad06a4ee51d",
+    "c19a11dcee90568d",
+    "f46dbf6c2d689a98",
+    "46fef6b4b326551d",
+    "edbd627b1267fad3",
+    "fa707ab299e60c61",
+    "b05fb56b78cc8f1b",
+    "f12cdda4315b3b01",
+    "a5ca907d4d86a640"
+  ],
+  "mergedHash": "a6fb6021853710fecfcfa8a5687ca54c01479ca744bf745836a97e01752c097e"
+}

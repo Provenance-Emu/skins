@@ -1,0 +1,20 @@
+{
+  "id": "a0645b9612eb4dce",
+  "name": "Transparent — All variants",
+  "author": "pkosat",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/a0645b9612eb4dce.deltaskin",
+  "tags": [],
+  "groupId": "205b78cdf7212ab9",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "e6ecddd32605a879",
+    "8d59c4185faa5034"
+  ],
+  "mergedHash": "ed7cd03078dbb441a3ee73c24063677fdf7daafd8dacc59e73221a830b6bea03"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "c7a48be5e1c5231e",
+  "name": "Soolra Mobile Pro Controller – Super Nintendo Entertainment System Skin — All variants",
+  "author": "Soolra",
+  "systems": [
+    "snes"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/c7a48be5e1c5231e.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:455",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "85d237e5fed8e5eb",
+    "953bad95225cdefd",
+    "0f13caa2b91d9c0a",
+    "f59a3d2f324f6228"
+  ],
+  "mergedHash": "8b4ccd4f4af6ce4057ebb46993769eb5920646978188efdfcb75844c06bc581b"
+}

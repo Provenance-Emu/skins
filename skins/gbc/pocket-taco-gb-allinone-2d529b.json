@@ -1,0 +1,20 @@
+{
+  "id": "2d529bf223989bbc",
+  "name": "Pocket Taco GB — All variants",
+  "author": "Tatoling",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/2d529bf223989bbc.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:653",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "041cad3c1f369b12",
+    "d585fb094d5325ca"
+  ],
+  "mergedHash": "965254bf9cb7d979175aa7997cc5ec6dfbd6b59960d8b06dbddedcadb8238615"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "003ae3e145dcd38d",
+  "name": "R3BEL [OG PRETENDO] [GAME BOY] — All variants",
+  "author": "R3BEL",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "gameTypeIdentifier": null,
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/003ae3e145dcd38d.deltaskin",
+  "tags": [],
+  "groupId": "deltastyles:336",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "bc4c1a8b46b40135",
+    "c401f693b640c913"
+  ],
+  "mergedHash": "eb5a35ba6c2d3d16c34a8931a38fee5f3562b531634741a7765ec4bf497ec1de"
+}
