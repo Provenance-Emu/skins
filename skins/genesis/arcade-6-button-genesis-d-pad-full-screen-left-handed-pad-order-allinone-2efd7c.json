@@ -36,5 +36,10 @@
     "ad4834f51ae212b2",
     "f304d3ed01545ff7"
   ],
-  "mergedHash": "60f5938f350d9fce3c270f9ada90ca92e1a8e4702f5f2d1f306d5d8476610a6f"
+  "mergedHash": "60f5938f350d9fce3c270f9ada90ca92e1a8e4702f5f2d1f306d5d8476610a6f",
+  "thumbnailRendererVersion": 1,
+  "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2efd7c584dbe1792.png",
+  "screenshotURLs": [
+    "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2efd7c584dbe1792-landscape.png"
+  ]
 }

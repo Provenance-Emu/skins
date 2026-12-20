@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "lastUpdated": "2026-12-20T04:41:48Z",
+  "lastUpdated": "2026-12-20T05:03:17Z",
   "totalSkins": 9430,
   "heldDownloadURLHashes": [
     "016441375caa242e393f733b764eebbfff79bd5bed0f35f17a7773af3217bf46",
@@ -3933,6 +3933,9 @@
         "fcbf7be0bffb7872"
       ],
       "mergedHash": "307150a0352f173141e99fbcd6c6d334992ecfe92155e1a97662a981051de6d0",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8e38bc76fe27afb8.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "bootyscroll"
     },
@@ -4042,6 +4045,12 @@
         "a995f4a8af76bcf6"
       ],
       "mergedHash": "a37bfd62ed4e900af107aba4d265cdc39b5d281db4a5e7a9e512f63b4cf5d948",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e0a064de8b96955e.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e0a064de8b96955e-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e0a064de8b96955e-preview-b4ebb8b4e77a.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "ice"
     },
@@ -4277,6 +4286,9 @@
         "878df9f446579072"
       ],
       "mergedHash": "ef53ec21b805da6a8fa9a26e863c8589b32e98286de52c2beb86999a7bf4dd93",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a9c799ba8188de3d.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "dwichotomy"
     },
@@ -4614,6 +4626,13 @@
         "28de9e502289c7b9"
       ],
       "mergedHash": "16ae5fa3a5d54d9a6264bdebb68bd8c9c855e24915008cd535ec721b4da2a797",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1a958e6d26b6f993.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1a958e6d26b6f993-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1a958e6d26b6f993-preview-92f281887e67.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1a958e6d26b6f993-preview-6c5ce1085d88.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "starvingartist"
     },
@@ -5821,6 +5840,9 @@
         "2c4647a2cac0a821"
       ],
       "mergedHash": "7eba92fe552990a0a4b567147205017eda638c0ae09284f7c4e45a61992d5bc8",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/89e2afb2c0b779b5.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "theziggy"
     },
@@ -6029,6 +6051,11 @@
         "f28e9bd9aa6f8a52"
       ],
       "mergedHash": "7f0f69ca227f00a37aac3ab13993259c2a1c4365769bf0dd5747986d60e3de22",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5f957733d98edfbc.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5f957733d98edfbc-preview-f1e002ef431d.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "uchihaobito"
     },
@@ -7888,6 +7915,13 @@
         "f50e7a450c24fa0d"
       ],
       "mergedHash": "5c81d186687a4c7d1c58fbeb617f5442c0519f48794a2c24164e5141a0ee628f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/aa21a010d5351758.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/aa21a010d5351758-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/aa21a010d5351758-preview-0e676ddcafea.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/aa21a010d5351758-preview-e3ffc4842e9f.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "aphaits"
     },
@@ -9041,6 +9075,11 @@
         "d7f2be63c19cc523"
       ],
       "mergedHash": "53e2fcb185270de53a0b5e5bca0adb0809197dd7e839006e82937d5b1473a09f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/65a2a875203ea608.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/65a2a875203ea608-preview-62c00e9d7839.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "antnoz"
     },
@@ -9123,6 +9162,11 @@
         "a995316c5e8b22f9"
       ],
       "mergedHash": "c74db92c05d206cd92ffe1b5d0eda9a6087df1956b55c16cd6681858f1ad961c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/02e548994fb78b55.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/02e548994fb78b55-preview-89c59c090a31.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "antnoz"
     },
@@ -9754,6 +9798,11 @@
         "9dfc3b10abaecc7d"
       ],
       "mergedHash": "9b4492d051a693787efc1b5a252c6de25ce5bdbaf84058cb8dedfd3b56647b4d",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f17e9db96514dd7a.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f17e9db96514dd7a-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "horizon"
     },
@@ -10062,6 +10111,15 @@
         "11d4c1bc9f551dbb"
       ],
       "mergedHash": "80925866484710e29b6c342d89a0dfb0defbc2f09f6a9a59f3151389f01db1cc",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b9653f9406d19c01.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b9653f9406d19c01-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b9653f9406d19c01-preview-b44268b3945a.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b9653f9406d19c01-preview-1ec18b218cd0.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b9653f9406d19c01-preview-afbabedb4f4e.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b9653f9406d19c01-preview-ccaf89e27bd4.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "jwilleh"
     },
@@ -10904,6 +10962,11 @@
         "39e850851d03bae6"
       ],
       "mergedHash": "7651732ee68a8b1c864686e2c3a838321f1b45fb72431fdf8263e6cd64f96baf",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5d113dbd68789dd9.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5d113dbd68789dd9-preview-304ed1dfc288.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "uchihaobito"
     },
@@ -11761,6 +11824,11 @@
         "0073fa8d32916672"
       ],
       "mergedHash": "9b2fea78b6d9748fb15892b5484f3486b17e0902aa56c6a31a7ca32d25fb31f8",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8ab3d4a8a27da889.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8ab3d4a8a27da889-preview-fee9a38bc3d2.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "tatoling"
     },
@@ -12743,6 +12811,9 @@
         "4e309c6b300ac694"
       ],
       "mergedHash": "917dc09235e706137888b33e97cd24e0cf942bdda200fe893a14db57aecf7e4f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/aaaa2a6fcb887342.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -12822,6 +12893,15 @@
         "825fc77314cd2768"
       ],
       "mergedHash": "74be425185e2b34190fe7be7bc7887794100917476e185dc714d6d8636eb693b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f7fe507c764ca858.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f7fe507c764ca858-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f7fe507c764ca858-preview-e15b9a374f8e.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f7fe507c764ca858-preview-a63efa1f1e39.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f7fe507c764ca858-preview-7f6336c2b672.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f7fe507c764ca858-preview-0d1b86ed0494.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "provenance-emu"
     },
@@ -14678,6 +14758,12 @@
         "088c5ef2938d7f91"
       ],
       "mergedHash": "902b2bc139ce4d60183ca99dc72b84973dbf85cd4ed1788bc8824f13a7ed3a04",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/deb2676334626da6.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/deb2676334626da6-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/deb2676334626da6-preview-0d897954d3a1.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "ice"
     },
@@ -15453,6 +15539,15 @@
         "87a9eaa005786cfe"
       ],
       "mergedHash": "4465b66320f2237c960ef3f7fe7238f3b5e5b5a038f0f3a9c5dff13729fc6d88",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/9b858dd2f758f374.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/9b858dd2f758f374-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/9b858dd2f758f374-preview-b538a964edba.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/9b858dd2f758f374-preview-8c96d81ef8fb.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/9b858dd2f758f374-preview-9c3b754523bc.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/9b858dd2f758f374-preview-e6ba3298dc3f.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "pinedant"
     },
@@ -15717,6 +15812,9 @@
         "c227623435162354"
       ],
       "mergedHash": "2122e03a53815d8872fb9993f078dd2e35b42a9857353044560ba18a47580952",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c1442300cdac4b2a.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "stokerman"
     },
@@ -16188,6 +16286,13 @@
         "dbf7ba3638693915"
       ],
       "mergedHash": "e89bbf59c1e3431422fea932d7d513533a57fa1721598119c85b6edb0c0f7bc3",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/57f7e2ce099c4538.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/57f7e2ce099c4538-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/57f7e2ce099c4538-preview-9f8073fdc625.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/57f7e2ce099c4538-preview-9558fe570e0b.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "seanfletchr"
     },
@@ -17557,6 +17662,13 @@
         "7db3eeaf94ea7dc7"
       ],
       "mergedHash": "30fd3b41966487816a9321d91aab27476b2023a861132d26dbbb7e8eab10d423",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/98d6745ecf192145.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/98d6745ecf192145-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/98d6745ecf192145-preview-edd84189115f.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/98d6745ecf192145-preview-06d2aebb7986.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "aphaits"
     },
@@ -17696,6 +17808,13 @@
         "24d370a9612b03a4"
       ],
       "mergedHash": "21ceeb8ca30780005b4efc2096c283887bfa6dc06c403141326fa90e1fd5ecf4",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b1aeb27547849647.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b1aeb27547849647-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b1aeb27547849647-preview-d5f959ebe4f2.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b1aeb27547849647-preview-f2294c2e1296.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "horizon"
     },
@@ -18437,6 +18556,11 @@
         "3d395e5f76649432"
       ],
       "mergedHash": "0d0d938250d2a1bb1eb9a2c9094da2f7c6e9cb2ea86ba4489c1c477285c3b4d9",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/97da68dd39e55d4e.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/97da68dd39e55d4e-preview-daeaea68ba1f.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "acultural"
     },
@@ -18851,6 +18975,9 @@
         "2ccf07c0247fe4c5"
       ],
       "mergedHash": "a7ef2445c2b02764a60ac007016f5547a369d404b1e4e4d2603bcf7dcab49f42",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/804c1d9a04e9f215.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -19103,6 +19230,12 @@
         "4132c1ce3471aa07"
       ],
       "mergedHash": "9c045965014fc193684c25b6d902f76084e3e01319c840da9087a4d010e889bc",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1d5d401239cc2193.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1d5d401239cc2193-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1d5d401239cc2193-preview-8cf62c03c24b.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "starvingartist"
     },
@@ -19382,6 +19515,11 @@
         "8eca02f31416e5b6"
       ],
       "mergedHash": "cc7eed854c43cdb907402e0db96aadf4e3dbdc8e751d83861aeb6c846f9a907c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1bce232ec7560689.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1bce232ec7560689-preview-62e1fb1583f8.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "tatoling"
     },
@@ -19463,6 +19601,11 @@
         "d585fb094d5325ca"
       ],
       "mergedHash": "965254bf9cb7d979175aa7997cc5ec6dfbd6b59960d8b06dbddedcadb8238615",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2d529bf223989bbc.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2d529bf223989bbc-preview-df995b9bb9fd.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "tatoling"
     },
@@ -19545,6 +19688,11 @@
         "c401f693b640c913"
       ],
       "mergedHash": "eb5a35ba6c2d3d16c34a8931a38fee5f3562b531634741a7765ec4bf497ec1de",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/003ae3e145dcd38d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/003ae3e145dcd38d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -20106,6 +20254,9 @@
         "ea0f89924b5fec05"
       ],
       "mergedHash": "6cf07a6ad8653a3c61c6cc376e6b63c08d815c5ad3baf49d2ef27da1c1eee5e3",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/459f9ee60720ce5f.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -20130,6 +20281,9 @@
         "c11ba0aca80590d2"
       ],
       "mergedHash": "e1b5d43534b8cb755f1f9c1d6b1410385745f21eca25b5c6ff3c009c70fb1f82",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e232ce576ca16665.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -20544,6 +20698,13 @@
         "c8f309c402aafcaf"
       ],
       "mergedHash": "94766e5bf80214a0c5031e2b2dd16adaecbf891fba743df256aade5da8d7cd26",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0fb9f58f8e2c16b1.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0fb9f58f8e2c16b1-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0fb9f58f8e2c16b1-preview-be3e331e36de.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0fb9f58f8e2c16b1-preview-165f8c5020bb.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "soolra"
     },
@@ -24462,6 +24623,11 @@
         "60b9c893e6dbbd78"
       ],
       "mergedHash": "fb047ce85fe59c543bbb2f0000ad32418039cf7b42732dc02354bef81ee97613",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3fbfb743cd5b4bd5.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3fbfb743cd5b4bd5-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -24504,6 +24670,11 @@
         "e179d6470a32bc20"
       ],
       "mergedHash": "4e8baa6c0f93ecd57b42f4921bd0bdc4aaeada90b48cde87d558a5eaa68b7b0f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c09e916ee49be59d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c09e916ee49be59d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -24546,6 +24717,11 @@
         "2faf78b77aef66c1"
       ],
       "mergedHash": "130683587752688db762156f14313a691de962161a2f7e8106cf4e5ed7bc2780",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3c9122ce29b122fd.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3c9122ce29b122fd-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -26128,6 +26304,11 @@
         "620c5fa6727389bb"
       ],
       "mergedHash": "c1217270ffcd686035a0381bb90b3b54cc76774618803b45d78bbfb84af49d05",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/63e0e818acafa39b.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/63e0e818acafa39b-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -26170,6 +26351,11 @@
         "c37ad394f763c493"
       ],
       "mergedHash": "2d67f7626df150f54efd7366fefc92f8d235919f00b58e81dada9d819eb225b7",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/d3a3bdd08bd86879.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/d3a3bdd08bd86879-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -26212,6 +26398,11 @@
         "24f187bfdf58071c"
       ],
       "mergedHash": "aaabcce2a65eb21c34939032495df35b73070816163f957529d4f6194b1b1830",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4ff44877dabd75be.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4ff44877dabd75be-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -28564,6 +28755,11 @@
         "2aa6cddaf2b0652c"
       ],
       "mergedHash": "75d0dca66782be35a9c6eddc4cae2ab6a7ab26f5febe3c0fbf7ffe2f681b908b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e37e21d82c8452e3.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e37e21d82c8452e3-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -28606,6 +28802,11 @@
         "a78d1a44ccfcf3b0"
       ],
       "mergedHash": "31a35a47124258d52143b32b9e22156ab592c83404b7cda4a64063e0640e380f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/99281c91e9d3436f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/99281c91e9d3436f-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -28648,6 +28849,11 @@
         "07a4e37e17ee490b"
       ],
       "mergedHash": "c47a10447a314c6c8cee95e2aec461bda9f2cbc274ac3f6901f99674b884dd22",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1ba6c9ce1b3a8660.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1ba6c9ce1b3a8660-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -31000,6 +31206,11 @@
         "7d36a9b0929277fc"
       ],
       "mergedHash": "006b238f245c7ad95a87248f626f3464d261af5af46025541d32e2fea082866f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/933820401d3b197d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/933820401d3b197d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -31042,6 +31253,11 @@
         "ce0c4780ca9dfd9c"
       ],
       "mergedHash": "752e910fe280f9d88416b9692cd5086f3629f71b042d931fb633c68d47b18e76",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8e1ac7c7de7568ee.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8e1ac7c7de7568ee-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -31084,6 +31300,11 @@
         "0ef78b566c059a7f"
       ],
       "mergedHash": "9b989fd744f00fae75c6462d7a8dca7c3633258128896c8f123699af52b266fc",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/ee005e392e456fde.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/ee005e392e456fde-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -43446,6 +43667,11 @@
         "e5423d55d3b9aabe"
       ],
       "mergedHash": "cc9110ca460ed6ed140aeacd53be2ec56eb6de7f11c3f3476b3655ca1c792212",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5ca287edfbe99b92.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5ca287edfbe99b92-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -43488,6 +43714,11 @@
         "2b49c78105a68cfa"
       ],
       "mergedHash": "807491aee10236f6d880ec4b37f239c5480cfe3339576136dc5ba981c59f365f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b0cbf3fcf80f6408.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b0cbf3fcf80f6408-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -43530,6 +43761,11 @@
         "d794bdbeeb291c13"
       ],
       "mergedHash": "f9689744f37c5d9ae7090c775615e0f047c1c7bdfe1b4a3e47dd324fc9999d78",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0342635722564d86.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0342635722564d86-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -45112,6 +45348,11 @@
         "ff9e1cb0cca86d55"
       ],
       "mergedHash": "83d7c5eefef9e019533fd124f110e3ce6e82b3e09a6172ae67c74e2729e9a864",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2e7339d9cc31cda2.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2e7339d9cc31cda2-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -45154,6 +45395,11 @@
         "233dc892319baad6"
       ],
       "mergedHash": "ca5e7173a74896e45ddb4581152c22ee34961ab94fb8be900e007fe5da84fdd4",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0766006a895d2c8f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0766006a895d2c8f-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -45196,6 +45442,11 @@
         "9f5bd7e68430e241"
       ],
       "mergedHash": "56cfb1b437738ad7ae9b9d1f287045fbe6db31381d97b18063a06f8f8b008fce",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1724a164c53580c7.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1724a164c53580c7-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -47548,6 +47799,11 @@
         "f304d3ed01545ff7"
       ],
       "mergedHash": "60f5938f350d9fce3c270f9ada90ca92e1a8e4702f5f2d1f306d5d8476610a6f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2efd7c584dbe1792.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2efd7c584dbe1792-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -47590,6 +47846,11 @@
         "18d6646eff6fc87e"
       ],
       "mergedHash": "b3abde0d83839d5d6820c5905c17f41862a9eaf260773eb973967151a5fe1803",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/11a2696ac11f4062.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/11a2696ac11f4062-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -47632,6 +47893,11 @@
         "efba66ee5257d921"
       ],
       "mergedHash": "aa17c54370f0abb39e062fd75b426b54c89bca3c5974ed3a7825ba21f51f3128",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5cc1723b1bbbac96.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5cc1723b1bbbac96-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -49984,6 +50250,11 @@
         "73315c278949f0fa"
       ],
       "mergedHash": "5ce0b4e300f54cf789308bc9b4f3077d2eafb5b53c7cd27b5ed7f3aa1a1e8e4d",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/d82fa71ab5f669c3.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/d82fa71ab5f669c3-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -50026,6 +50297,11 @@
         "6f699e0a6edb015f"
       ],
       "mergedHash": "04f84a83a72fe2f28ac3b081df5c8412ef38ab40f93d026dad6ec2c2e9240c8c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0669381615ec170d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0669381615ec170d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -50068,6 +50344,11 @@
         "4e6305c4f7d8a11d"
       ],
       "mergedHash": "9f226caab2f8b7c66129955d35f4b2b0e3f3e5295df89bdaba0682c96e5b1a8b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/513418668fbe1825.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/513418668fbe1825-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -61109,6 +61390,13 @@
         "70d52a00e2a225f3"
       ],
       "mergedHash": "4b61d18fc7b59b6ac274434b709e5232e526f025cec261d53094a95893c06942",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f0656d11db0a8231.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f0656d11db0a8231-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f0656d11db0a8231-preview-e5d59f24fef3.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f0656d11db0a8231-preview-a4f43c65469e.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -62910,6 +63198,13 @@
         "fedf07060ddbce43"
       ],
       "mergedHash": "bbe2bc90483739c40c17887a70df4474104165f676020bc2a704e1dbb249c4f3",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/51375a756a59c960.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/51375a756a59c960-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/51375a756a59c960-preview-3b4eadeac1d7.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/51375a756a59c960-preview-2300ad2217e5.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -64711,6 +65006,13 @@
         "15198183ec397e53"
       ],
       "mergedHash": "a5ffce534384d670a482b08d32c021c8c5716e4e96cf9337387b204331bb308d",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8c88e17ad9674416.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8c88e17ad9674416-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8c88e17ad9674416-preview-e5d59f24fef3.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8c88e17ad9674416-preview-a4f43c65469e.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -66512,6 +66814,13 @@
         "b7f9cb04458de115"
       ],
       "mergedHash": "b5bf3b4709903a59f4b640737ddf59ed7d4171f4422dd9925351232c9f50f4d3",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/7be71a59f866aa64.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/7be71a59f866aa64-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/7be71a59f866aa64-preview-3b4eadeac1d7.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/7be71a59f866aa64-preview-2300ad2217e5.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -68094,6 +68403,11 @@
         "4a20d0f8a6344221"
       ],
       "mergedHash": "73497d1876a76d2861ec99d964ad99bbd1c2cebe4e33d8f4019174c451ca5b54",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/08fc1be4a59981e2.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/08fc1be4a59981e2-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -69676,6 +69990,11 @@
         "91cef406b00fd7dc"
       ],
       "mergedHash": "22c76c36fbfb664e1220e4907264d7233c796b4662561795650fd2762c877302",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0e341dcc16e47406.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0e341dcc16e47406-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -71258,6 +71577,11 @@
         "f7bd54f8c869be8b"
       ],
       "mergedHash": "0143488d61f3fcaa4a36e56307632d232249910e51b5fbb2b5074df4538560ee",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8156c29f1fb0f2c7.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8156c29f1fb0f2c7-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -72840,6 +73164,11 @@
         "974611c2d680aae1"
       ],
       "mergedHash": "c6618a3daa0f9a716e3f07e674a7b67dacbd83a7e445d5f4c0927a05bba2bb24",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2a2cf401590b8a20.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2a2cf401590b8a20-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -74641,6 +74970,13 @@
         "25f8bd3e465563f2"
       ],
       "mergedHash": "e3980764080dbe75d61193c73cda790966d96294c7881005fabbb6237c379dc9",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e4bcae43d81bb62a.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e4bcae43d81bb62a-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e4bcae43d81bb62a-preview-e5d59f24fef3.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e4bcae43d81bb62a-preview-a4f43c65469e.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -76442,6 +76778,13 @@
         "4e2aa2e58859d0a2"
       ],
       "mergedHash": "b20021ee696563cefd25bb3ff4589949cd4c43b4dbf336126390b102f07a12ba",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8cac065eb1f7358a.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8cac065eb1f7358a-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8cac065eb1f7358a-preview-3b4eadeac1d7.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8cac065eb1f7358a-preview-2300ad2217e5.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -79554,6 +79897,11 @@
         "6993d73f64f3c45d"
       ],
       "mergedHash": "b14d704ca65e0ee852b956d03c3af2a51de56f24d4a7b39efbd05d4076ced58e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/96da0b0f1bd272ee.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/96da0b0f1bd272ee-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -79584,6 +79932,11 @@
         "d6bb01d7d9eb8f4c"
       ],
       "mergedHash": "de0a9c73501c8cf82e92ae9203ab9b479f50b2ad1ffa63766af492a91180867f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c5227e314f960e21.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c5227e314f960e21-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -79626,6 +79979,11 @@
         "6fc926d0fea67d71"
       ],
       "mergedHash": "f67af4b9f11ffd10afe4e455803fd2cd552ef18677757f30ef30932318467332",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/530682d81cbd18be.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/530682d81cbd18be-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -79668,6 +80026,11 @@
         "0bb866bb2d5b1b25"
       ],
       "mergedHash": "118702bde4ba71821ac11d4afa329f6c536abfe64aee7dfc8c9108959d89792b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2793e1d60ff1c2a2.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2793e1d60ff1c2a2-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -84318,6 +84681,11 @@
         "4409596853c4206b"
       ],
       "mergedHash": "d11c670c0c0bbda1be4cfc08893a50600a0469244f20d86616b8b6d8b76b63b5",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/632c915c5e090019.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/632c915c5e090019-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -84350,6 +84718,11 @@
         "c08974111f7f135d"
       ],
       "mergedHash": "40f1f8551c1d4445e147618ece9fdaabd0ce477a9c8571175da0d19b449e9227",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/83221a0256631328.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/83221a0256631328-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -84392,6 +84765,11 @@
         "9295cdae503b6ff7"
       ],
       "mergedHash": "5be0e3a3f473ae70ec082d98e3381cb39febb560c207aab7e16df67eed506c65",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/21f98a0c17a79c17.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/21f98a0c17a79c17-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -84434,6 +84812,11 @@
         "80ee2ce304b85f35"
       ],
       "mergedHash": "efacef1265bce64642a427eda966045eed0f8b8cbdb3d599b5b106a59b19d356",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8da3613c43b69301.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8da3613c43b69301-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -89096,6 +89479,11 @@
         "65817e8cc8aa4d18"
       ],
       "mergedHash": "9b7bebe2064eaf594cc2c9f1e6b2e652f5f85bdf730452fb4c655fc37d879a7e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8bd0b24bd5fd81fa.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8bd0b24bd5fd81fa-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -89138,6 +89526,11 @@
         "7fcfbff6597f91e8"
       ],
       "mergedHash": "fbdd786fc1d4f545c3e24feaaac23abc32ad2ce49bfc3132e5a1771111e811e0",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b876cede0c4aa1cd.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b876cede0c4aa1cd-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -89180,6 +89573,11 @@
         "3ea994de637a8588"
       ],
       "mergedHash": "800aee8ffdee2487f45861a2ceea6b2c4e28c83dc8e8f18e1ed426f8802916e4",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/46498216ad45a36b.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/46498216ad45a36b-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -93842,6 +94240,11 @@
         "562972b8b9dc1d00"
       ],
       "mergedHash": "c6be7da873a0eea53bd61e6b720f9747ded0c51ca747816c00fd03394d10493b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/676eae031f326e7f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/676eae031f326e7f-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -93884,6 +94287,11 @@
         "3a09f8fc2eff70d4"
       ],
       "mergedHash": "c8d47fd3519f59c7adb93819e1889233d2595ae35c93b2293f4b6182d609f34c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5661aa9fb7152687.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5661aa9fb7152687-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -93926,6 +94334,11 @@
         "a5ca907d4d86a640"
       ],
       "mergedHash": "a6fb6021853710fecfcfa8a5687ca54c01479ca744bf745836a97e01752c097e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3ecfc240a8cd8a25.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3ecfc240a8cd8a25-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -98588,6 +99001,11 @@
         "cbbdc5f9ce166ef4"
       ],
       "mergedHash": "eac19f96d450fd8944dcc39c7f557ee0ad29822cf8478987d86aa5b57deb8fb8",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2cb293e1b6691b9b.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2cb293e1b6691b9b-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -98630,6 +99048,11 @@
         "7acace5dbfc82a79"
       ],
       "mergedHash": "08f7d15d53b223a995e5f473d0994212742405792ddde6b30a097441f5ee951d",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/82db4a6aa06f5df8.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/82db4a6aa06f5df8-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -98672,6 +99095,11 @@
         "fea6900c3c11c798"
       ],
       "mergedHash": "f4ea81b8c0419b896d669929f84bad283f009755712c9a0f7dddbf0e4fede077",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/24f0872ad1037b4c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/24f0872ad1037b4c-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -100234,6 +100662,13 @@
         "e8db09e4eb09f07c"
       ],
       "mergedHash": "adc878ee89f846597f860d9eb4a9256ac0b2a15f3198cbed3e92dad589f2c320",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e6eb0a7fed3f98ea.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e6eb0a7fed3f98ea-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e6eb0a7fed3f98ea-preview-38d324267ae0.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e6eb0a7fed3f98ea-preview-c747c82eae29.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -103344,6 +103779,11 @@
         "cb4ac273cef5ca6f"
       ],
       "mergedHash": "52c88da0d2765e7e63eb17767bd9112db2c869191c9daffcbf7ff78f40dfb70e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8a698e70d4f6afaf.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8a698e70d4f6afaf-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -103376,6 +103816,11 @@
         "360d84f46ef88e63"
       ],
       "mergedHash": "462726c1665ccf86f4dc387beef08de2a44549b18a1d45c2bce7526cde92d735",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8be0f7ecad93d55d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8be0f7ecad93d55d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -105008,6 +105453,11 @@
         "621ea88e95679992"
       ],
       "mergedHash": "6e7dec8cdd69ac9a2cf84b96f36feb8da51af03b898c06c492857ace5b0d706a",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/fe0770ad6da5303c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/fe0770ad6da5303c-preview-25810c21164b.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "antnoz"
     },
@@ -105691,6 +106141,11 @@
         "22e66b020db32905"
       ],
       "mergedHash": "4d080316d683002257e2fbcc85e7960de8ad9f8fde8453c7e067e512efe9e645",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c44b8c74d57e18ce.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c44b8c74d57e18ce-preview-24ce64822e14.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "antnoz"
     },
@@ -105805,6 +106260,9 @@
         "c9d8e812e121cbd6"
       ],
       "mergedHash": "8e46f975ab44a5a7d6a9c9739abd19516c21cfe1f756499425e449275fbb5964",
+      "thumbnailRendererVersion": 0,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a0bb61d47a9b378d.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "starvingartist"
     },
@@ -109196,6 +109654,11 @@
         "658e3f3a1a564fa3"
       ],
       "mergedHash": "075e4066f6acc299a2fb50b1f0cbb5d9f7e9018fd427dbbfa771b5954af7d3dc",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a106f0e22f548e54.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a106f0e22f548e54-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -109248,6 +109711,11 @@
         "27751879af18eca9"
       ],
       "mergedHash": "5c64b1c76d52fed9faac8326c75df7c273e30d95b2aca4a1200c4b4b65d8d3fc",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/41255086cc4e3473.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/41255086cc4e3473-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -110290,6 +110758,11 @@
         "2039cdc8f62ae87e"
       ],
       "mergedHash": "13b741f0448dc8182de9daa7e7b481396eeae23689403514cad50f76c635a776",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1c1c4948631efe9c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1c1c4948631efe9c-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -110342,6 +110815,11 @@
         "ea015253626a41f5"
       ],
       "mergedHash": "78fc02e5358f222ae7ad1113b25b250e0432f0bb1d5646f8104fbb08309d5ed7",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/71943a10e4d32b7f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/71943a10e4d32b7f-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -112374,6 +112852,11 @@
         "3634cd949cc57932"
       ],
       "mergedHash": "99f8f7564288ca594dbb5490d8fc25bc89afe856b95c09a464f3e5d61dbd6cbd",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a7652b5d5ea07ab7.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a7652b5d5ea07ab7-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -112426,6 +112909,11 @@
         "c6a5d83825d03ea0"
       ],
       "mergedHash": "8f28ee464b9af8b673d17c645f7057c681e09705cc91b368656e2adf229bb9fe",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f3bf36706d26cb49.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f3bf36706d26cb49-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -114458,6 +114946,11 @@
         "502aeaea96315462"
       ],
       "mergedHash": "babff7b04906bed22ffca7f87646d65379e18e6b697018ed6a9589d98ee2a4b0",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0397a4fe866d37dc.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0397a4fe866d37dc-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -114510,6 +115003,11 @@
         "351113fef6313661"
       ],
       "mergedHash": "589032f78c6a4ae49890bd280692e4af915596f58e3ccebd2378eff7a8edeaa5",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/09b601b73066e144.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/09b601b73066e144-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -125452,6 +125950,11 @@
         "b7d827143ddca094"
       ],
       "mergedHash": "c2335af39d4785cab26e0c9600bcb4ba9a4b90d813d901bf22a648b26139e3d0",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/d36548f538998a01.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/d36548f538998a01-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -126494,6 +126997,11 @@
         "11a93d8d999e6784"
       ],
       "mergedHash": "981accdbb5aa67c8a086091d122f08f656604a7a11bf05dfa7594edf48bed4e2",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/abaa00e9ec3efafc.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/abaa00e9ec3efafc-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -128526,6 +129034,11 @@
         "c58b5d0407cd180a"
       ],
       "mergedHash": "5b67c29f853a3fc59d86d8dc55fce2b206b3b873030110823830a1713625433c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/40d1177d27bdd093.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/40d1177d27bdd093-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -128578,6 +129091,11 @@
         "633f5358142ac9ab"
       ],
       "mergedHash": "6c0f0a87aae0723d6f0d713847cca87c2ac355e6283fba434454dce867fa5634",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/dedc3b91985c4b96.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/dedc3b91985c4b96-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -130610,6 +131128,11 @@
         "205b1617fb262010"
       ],
       "mergedHash": "dacaea7f522c8dc94d77bd600c950dabed1cf5362965b2ce766818ddfcf8abf0",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b50d01fee05916b4.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b50d01fee05916b4-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -130662,6 +131185,11 @@
         "8db8e6fb1e8b08f3"
       ],
       "mergedHash": "fbee3dfde8764bcabbfe2e430325b339a7a53a3c75c6df8b74ea7957fab98b9e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/43de90cbf56ec2d6.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/43de90cbf56ec2d6-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -141604,6 +142132,11 @@
         "df08a67040e34b58"
       ],
       "mergedHash": "f30c92c2857b7c5354370a22dcf69c6374694d98545aba6545eb7e72fc636095",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/fd4cbafba1eb8c0a.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/fd4cbafba1eb8c0a-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -141656,6 +142189,11 @@
         "16548701036c830e"
       ],
       "mergedHash": "27d507535ff959685781c01db1c717314d0ab555421bae9ef1435eb6fa4895d9",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4e918823b36ab423.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4e918823b36ab423-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -142698,6 +143236,11 @@
         "89762c4fdf99e6d3"
       ],
       "mergedHash": "9850cfda48d598427d89f8bc2b72225171af7fa78e27fb5b096425f8fb467096",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/629d040e7c17c444.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/629d040e7c17c444-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -142750,6 +143293,11 @@
         "837a511c770b1ad9"
       ],
       "mergedHash": "ae3432a0e689e1c9a7df0657804ddddfbc5841945852d3f48f55df08554d887c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a1b133ab12304896.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a1b133ab12304896-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -144782,6 +145330,11 @@
         "037ab2ae8040e8d7"
       ],
       "mergedHash": "318d7dab25fca4967a20bc015cba3e719fa2dc3539737d4e960959aba8757997",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/7c97438bc4aa205d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/7c97438bc4aa205d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -144834,6 +145387,11 @@
         "fab786f12a74ec63"
       ],
       "mergedHash": "54e1e7bd6a2613ea16e474ccf8101435246429d62437febbb2da2346b1d22997",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e48d86d4fb25ac43.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e48d86d4fb25ac43-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -146866,6 +147424,11 @@
         "0a13699d67d4e75f"
       ],
       "mergedHash": "730b8562acac8cb8c4af94aada633e4cbad9b38b262616e5ecc791a6df5d9314",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a1b942506a83e957.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a1b942506a83e957-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -146918,6 +147481,11 @@
         "cdd7da28ca28125c"
       ],
       "mergedHash": "8935bebe9582efe2bb748f7ba15000b497822bfd051dd018e653a7286e8c76cb",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/02c01ca6b53d881b.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/02c01ca6b53d881b-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -157860,6 +158428,11 @@
         "56ed5768540c8bb4"
       ],
       "mergedHash": "3afa4d3591e31970326db454cc6a31c4f0e970e2b58c46bcf54deac8ab542591",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3cdb35b6d2b40a55.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3cdb35b6d2b40a55-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -157912,6 +158485,11 @@
         "fbed8902c9dbdc96"
       ],
       "mergedHash": "223b9da4dde67ffac2f2bee38f229c728d9e4b856317de8388eef6450915d646",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/11a80185c9946d58.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/11a80185c9946d58-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -158954,6 +159532,11 @@
         "49b97681b2a0e811"
       ],
       "mergedHash": "fb896cbdce1d457dcdc352caca0d5980fb99b26a8f7e2fd38367d29698afa4da",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/36a1f6f7fd547740.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/36a1f6f7fd547740-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -159006,6 +159589,11 @@
         "30b5e3f5617ea158"
       ],
       "mergedHash": "b8bce64b0885ce3e975ea09f96072df170394d1127697eea39bedfbc786f91eb",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5774438f0bcc324a.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5774438f0bcc324a-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -161038,6 +161626,11 @@
         "ab1d3fa675c54f39"
       ],
       "mergedHash": "058b7e726cc0033b8ed432540f6e4316015cd4f92483b8ae45a0bbd6c2a5ccb8",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3f98039bd21043be.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3f98039bd21043be-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -161090,6 +161683,11 @@
         "72510f07e1194481"
       ],
       "mergedHash": "0bfce519bf723472c9be6da4d7eafbce9117fc955144efbbf1ea661ece9a69a3",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4ab965bce9ba46ff.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4ab965bce9ba46ff-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -163122,6 +163720,11 @@
         "4db48da93306c6e4"
       ],
       "mergedHash": "3fe2bf5df8eb0ba8c262b70f568e196f21435c1933bf7a8e341fcc218866ff4e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/501097b63c0a4c9f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/501097b63c0a4c9f-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -163174,6 +163777,11 @@
         "8c5c0a5b4c21ff0e"
       ],
       "mergedHash": "c2121c6a04a1371267240a0f7c3ef79ab801dfe2e6aea47780cd3a0fd6bc8cf3",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/77d83e5a19652692.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/77d83e5a19652692-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -171397,6 +172005,11 @@
         "bcbabe28217ef6a9"
       ],
       "mergedHash": "1a35e9f9c5e8389719c0a6be78cc00b4eeeaf6cc05d89e731de1f274774a1254",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/09678d70510b59fd.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/09678d70510b59fd-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -171430,6 +172043,11 @@
         "caf4317d162fecc4"
       ],
       "mergedHash": "a041e14eb3a8c2dc1e65911b0e31bfdb732a63f6994ba1600660b127ceafc7c7",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2d929a010bf41ca8.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2d929a010bf41ca8-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -174722,6 +175340,11 @@
         "ce43176f78d7542d"
       ],
       "mergedHash": "e6b7d11e9e9c9fc84844ba37fd07dbdc6def0ad2f6f75de3ce65acaee731089c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/cf1087ef66d895f6.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/cf1087ef66d895f6-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -174774,6 +175397,11 @@
         "0a62459d6da4fb9a"
       ],
       "mergedHash": "3d9feb70c9c5eaedf0640bf940fa541e63586e9effa6d2f2a378e0ebe741e0e2",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e053967c85b1b787.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e053967c85b1b787-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -175816,6 +176444,11 @@
         "a99f0ff5b72d9b8f"
       ],
       "mergedHash": "83be98fc1bc80a5ccc5c9b1db0f2a8a06cea11c68cf0dfe772a4628888584683",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/82a96ea4fd5873a6.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/82a96ea4fd5873a6-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -175868,6 +176501,11 @@
         "b2774dfde5cefaaa"
       ],
       "mergedHash": "0a6ec50594a54511a2400590155a13e7a50b606defa197548439a3888f1d7360",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/6a13e9bfd873afc2.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/6a13e9bfd873afc2-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -177900,6 +178538,11 @@
         "8821d48ae145463e"
       ],
       "mergedHash": "a42657976e3ae004f90b80c3f007ca84a510aad073b9cfdc3246d3737e2c5ff8",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4699cad0906106d3.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4699cad0906106d3-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -177952,6 +178595,11 @@
         "62cf4043d7a9fa87"
       ],
       "mergedHash": "b0462e00faf0dbef21cac2d52fe9b433d5a6ad42d217ca28c9effe6ba80e71ea",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8efdd938204880dc.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8efdd938204880dc-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -179984,6 +180632,11 @@
         "23afba7733e321ca"
       ],
       "mergedHash": "102ba19f1704d1e86ab772dca7b527184ebb958882704b80543355f0662e6d39",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3b5dfbe8fc7d34ae.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3b5dfbe8fc7d34ae-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -180036,6 +180689,11 @@
         "aaa4ead8e886b9c1"
       ],
       "mergedHash": "4fb61231838b8d92684f4ebdee348a0014ce91d17050c0d0611041bd16ff9fcf",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1a08eb60ce38570b.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1a08eb60ce38570b-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -191968,6 +192626,11 @@
         "68f8edd18ada8067"
       ],
       "mergedHash": "c846ca54137e3edaf913c70593eaf338ca51c74cfbd4ebc901d82efe34031afb",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f7589bd94bf6dab2.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f7589bd94bf6dab2-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -192020,6 +192683,11 @@
         "ef9711817fe9ab35"
       ],
       "mergedHash": "3233a9d8b79543cdd15194ddf5a64352fe6dadb5564831ce2b6d751d76a613ef",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/27f8e4f3ede57ff3.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/27f8e4f3ede57ff3-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -193062,6 +193730,11 @@
         "268b0aa0cb362968"
       ],
       "mergedHash": "2ac2854eaa8f28919bc5d9cfaf2cd0f8cb6f36c0618fed7bc21f47f179fbd9cb",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/6814bbf7cf88179f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/6814bbf7cf88179f-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -193114,6 +193787,11 @@
         "4bbc67e5134dd5e9"
       ],
       "mergedHash": "7034d3fcc159d1d9f70766016d5bf3f48a589aac0388dcd30bbe8a096703551f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e850943c2b8a648d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e850943c2b8a648d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -195146,6 +195824,11 @@
         "7e8878c0c19ee97f"
       ],
       "mergedHash": "02cfaae1e78be7a96d7f7403ca7bb581cc024a94c89e4cf42b4b8f2aed127f8a",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/134f5c8d9002fa7d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/134f5c8d9002fa7d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -195198,6 +195881,11 @@
         "9312842529553728"
       ],
       "mergedHash": "dad0680754f06bb9dbdf8a94fb31430fc92e93465fdb4ed6064480cb3cbd3a5c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/484b1078035bf53f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/484b1078035bf53f-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -197230,6 +197918,11 @@
         "e8a48a561a423757"
       ],
       "mergedHash": "aebac95909e0a410d2f7153d3a80994c509f1ee78f297cbb2a1db17326eacab9",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f5ef691b0db2e00d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f5ef691b0db2e00d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -197282,6 +197975,11 @@
         "01f494c7d4e0c516"
       ],
       "mergedHash": "98bce815c8b2c5d940391599b3bbfdf1e87daf03541c401842be4491a10e0fb4",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f18c92065fa9b810.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f18c92065fa9b810-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -209154,6 +209852,11 @@
         "7735792c3efa3d7b"
       ],
       "mergedHash": "75a00275d1413cad5b5953e3e4c34697dadf40e7ce4790d96f3539e3e8063fb4",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b6d068778dd602c1.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b6d068778dd602c1-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -209206,6 +209909,11 @@
         "35a2ba033c6dd956"
       ],
       "mergedHash": "aa8314b6cac9db59761b8f4aca4f6d1f5fac5c0d930083bfda51539f91fb62c6",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/91e0b7faef910de5.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/91e0b7faef910de5-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -213218,6 +213926,11 @@
         "e05de859f03ae0df"
       ],
       "mergedHash": "930af060992a297078534d98748a294d6896d85038ebd035cbe6a60b0170d60f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/39d0cb9dfbffb7a6.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/39d0cb9dfbffb7a6-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -213270,6 +213983,11 @@
         "dc48262de33f540b"
       ],
       "mergedHash": "734551df892dfde9cb76db0d957d68d076aa29d204de22bab25d8e08283a067d",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/62b2546c8a116ade.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/62b2546c8a116ade-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -217282,6 +218000,11 @@
         "099ee35045e19133"
       ],
       "mergedHash": "79f927a0bb4e51556b11ca2e97ec260d332f2c1d1f940557d653b69a856590e8",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f46dcd52b2d5c6d7.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f46dcd52b2d5c6d7-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -217334,6 +218057,11 @@
         "36057bc535eb6fd6"
       ],
       "mergedHash": "8a0ed29a250961a383e580abbc2996a727a00cfe955c87a7430621e8c6db22f8",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5c3a2700c6c82ab8.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5c3a2700c6c82ab8-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -221346,6 +222074,11 @@
         "de8e4bc5669d2974"
       ],
       "mergedHash": "0a3c149e03fe67e5ca2b017a21a6830b35bf23ef04dd1fa791a4b964b708814d",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/721957b0d93c59c0.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/721957b0d93c59c0-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -221398,6 +222131,11 @@
         "c8f3bc6b0f709d81"
       ],
       "mergedHash": "2d49520e0e1b911811f8a07e8153540a2cfe836587bba2f1d7bdf1d2d25a3d97",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/d59eeb0e1d28c081.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/d59eeb0e1d28c081-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -225410,6 +226148,11 @@
         "ab746c85011dc290"
       ],
       "mergedHash": "ab01b0263599f77a148ac0ef486c535c9a260db31e7317f50f7ee395689f5d43",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/49c1d11eaea02dfa.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/49c1d11eaea02dfa-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -225462,6 +226205,11 @@
         "56810c01f961904c"
       ],
       "mergedHash": "e107dcdf93944a7b22805920b05726c93f5538a83036bbf3d57a16d9801f73bf",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/11113225d8ff7628.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/11113225d8ff7628-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -229474,6 +230222,11 @@
         "3f91a13e43e12013"
       ],
       "mergedHash": "03649991cc3fed8447ae9a6f0a65c047da4cf3747e173a2778a01fdb249239d4",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/da4613e0d290cf66.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/da4613e0d290cf66-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -229526,6 +230279,11 @@
         "8e84a6723771b37b"
       ],
       "mergedHash": "eb315248cb68d4e428bd90c1e7f1e4effcd47eac76ec512cada05946c1300e78",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b354b4f8380f1020.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b354b4f8380f1020-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -233538,6 +234296,11 @@
         "7de75cb1ea3c8f8d"
       ],
       "mergedHash": "5ea4001d56fbda8732d34272bf821671fe75f45dfc735ab6e0231eb5ced42994",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/894e707ffeef1b11.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/894e707ffeef1b11-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -233590,6 +234353,11 @@
         "06412832029b182b"
       ],
       "mergedHash": "bc7a05e59480bffaf22ed60e5cae77bc6749912bc409effbc561409918569e75",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/3a0e70b541813761.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/3a0e70b541813761-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -237602,6 +238370,11 @@
         "18bbb49119b87a3b"
       ],
       "mergedHash": "4c9c370be9d3f5199ab9fb3a634cd6c2bff48c626a5972ed98041cc8dee59e05",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/626d8ff5f08619a3.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/626d8ff5f08619a3-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -237654,6 +238427,11 @@
         "e3fc29e444a04c98"
       ],
       "mergedHash": "d8e7d88aba626f4ed2dfbe7b15bef70b8f8a30a0da3be7d958af483c5f9cca3e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/6c3c77be3bdf1ac2.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/6c3c77be3bdf1ac2-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -241666,6 +242444,11 @@
         "cd0379460da8da9b"
       ],
       "mergedHash": "b434bd99f47d16a568add6550ef36ec890c25ff746fc4c641fe5e2d801c2a45e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/ab6459ce53582baf.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/ab6459ce53582baf-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -241718,6 +242501,11 @@
         "2e3f6dc637b2efc9"
       ],
       "mergedHash": "c9303a2b2db3935e82450f7f9eecdfad2318b6c19bcf97b3b3115ae83a115af0",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/3ad6c417a87d560c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/3ad6c417a87d560c-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -245730,6 +246518,11 @@
         "8b47637411bde979"
       ],
       "mergedHash": "feda7381eb0460ec807ec2889aecba79eb3d6596d717f1be3ac5b60b81825d36",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8e896017a1795bce.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8e896017a1795bce-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -245782,6 +246575,11 @@
         "bd0822641e2242da"
       ],
       "mergedHash": "08b512690f4bccaa378bb3dd3b36a0af7bed4d8c2cc7ff29fb0ba8e8bf9f550d",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/99b1b03bf56a0944.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/99b1b03bf56a0944-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -249794,6 +250592,11 @@
         "c2d454f735cb7044"
       ],
       "mergedHash": "7a68115a54cba02ae7db05cb379a1042ba4661dd90558071ac115f278754f6b7",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/173ff4bdbe98b618.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/173ff4bdbe98b618-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -249846,6 +250649,11 @@
         "65cbe46993ed917f"
       ],
       "mergedHash": "ae53d6d0f31a6a766656d9b761cb55c6a1e6bc594228f46146b72dc07766dee7",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/fce25ea304f7cb2f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/fce25ea304f7cb2f-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -253858,6 +254666,11 @@
         "9ccac28affca9604"
       ],
       "mergedHash": "757a363c83d13bfc149d04cbb38a8bd70d3d840a1c28899eb247f054c271f967",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/6e8c6429b92df4a8.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/6e8c6429b92df4a8-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -253910,6 +254723,11 @@
         "284041e69f0a3e54"
       ],
       "mergedHash": "574b39e65c9a04b98fb25665d48ddaf20217eed0e1d2ae155e20b51ba2c319c9",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/d67073f8d44e923d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/d67073f8d44e923d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -257922,6 +258740,11 @@
         "e1f1c48b0d9697c8"
       ],
       "mergedHash": "e16d2e9a911bf9e0d042e3b6974fb6002f9cfdd55773de56f378811de5a00381",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/ba911637f97b67b0.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/ba911637f97b67b0-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -257974,6 +258797,11 @@
         "52b3061105af89af"
       ],
       "mergedHash": "070348d50a5814b3dfbff5a19758db47690342b9287ea364e7c1f6842fbf908a",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/d623c66a12bbcf78.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/d623c66a12bbcf78-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -261986,6 +262814,11 @@
         "d280e0adff991c9b"
       ],
       "mergedHash": "4fc78e62cffe492ba9aabcaa24d85724a83818561cbc1b44483b903cc1b4010a",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b0eb42fed18e83d4.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b0eb42fed18e83d4-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -262038,6 +262871,11 @@
         "47d097dddea1a71b"
       ],
       "mergedHash": "d49ab6386b8ccc3ff1fb7e30c701487c057ac8fd6552550f32cca77fcba42ae2",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7babe0b07dac904f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7babe0b07dac904f-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -266050,6 +266888,11 @@
         "8ce63b6a722adc91"
       ],
       "mergedHash": "9c2c1e2fa3e7d3512a99fc464a4e30ec7cf9a879b072f7bfd590f9ae79fef4d7",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/c494590aa0bc7b54.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/c494590aa0bc7b54-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -266102,6 +266945,11 @@
         "4bdb392f40518def"
       ],
       "mergedHash": "7c16a7e5d8ba001965113bd2d610b088cc957dcaadf13f834c8749d15c8a3ce1",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/1ed2097f6546412b.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/1ed2097f6546412b-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -270114,6 +270962,11 @@
         "27406ad2aa516033"
       ],
       "mergedHash": "e361e8f53c1d4229345c328ca1611d18be686ad000c5f1d21d6d46f783e1841e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/a2f353850b068865.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/a2f353850b068865-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -270166,6 +271019,11 @@
         "4327fa164ecffcb9"
       ],
       "mergedHash": "306cf02fe1a8b7f9a43126b0568afba98e32a1299e784a42ff7e49569c078fc5",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/6734b721665ad4f4.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/6734b721665ad4f4-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -274178,6 +275036,11 @@
         "5c114ee826cc87f3"
       ],
       "mergedHash": "6c2fd37d3534d709aeae842c3044deee4663549f58ec4f92998734f81916177a",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e71a9a9a29974fe8.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e71a9a9a29974fe8-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -274230,6 +275093,11 @@
         "d3a0386486a45b27"
       ],
       "mergedHash": "4c1c601b09178d19c063952e0de7327b5fed348d5b9a8c8a6727a59fe51e4be8",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/d9092b1dc3e92903.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/d9092b1dc3e92903-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -282202,6 +283070,11 @@
         "dc61519059f770ba"
       ],
       "mergedHash": "5abfc9b1ac72ba3bb1070149f677ec2cc17d7def99be8c2d287bf9fa5cd95920",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/6c491a27ae9573e1.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/6c491a27ae9573e1-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -282254,6 +283127,11 @@
         "298965fbd4c5643e"
       ],
       "mergedHash": "fa8320d3f4854d1dce1226b5835925f08899a0f62a9422d5c53aecc72aac4ef4",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/62b50eecb3acd44e.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/62b50eecb3acd44e-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -286266,6 +287144,11 @@
         "81fda38e444714db"
       ],
       "mergedHash": "045b093e0cac5f31e6ac828a9542df0a24b13446e23bd6f53e34fc256e52da81",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e8bbc3bac25dbf9b.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e8bbc3bac25dbf9b-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -286318,6 +287201,11 @@
         "b8e65b6cdcbfa35b"
       ],
       "mergedHash": "541f1a024d05f0a7e5af8014e2df7b67d2ed9b517fa26d4199bcb2818b513b73",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/dacc559d9335ac6b.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/dacc559d9335ac6b-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -290330,6 +291218,11 @@
         "00b68a30b05ca44e"
       ],
       "mergedHash": "b5e66903b0a28ff2032f195a21839bdf981499c02ca2125fff94f20d902a9c5b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8da0a5a6472e3b08.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8da0a5a6472e3b08-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -290382,6 +291275,11 @@
         "24cbe1bb95c51f02"
       ],
       "mergedHash": "decac2b817b2a21056c54d15e41e4139b7ea27df9ca60a50a821766e1cfead79",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7cbf2572370e141a.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7cbf2572370e141a-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -294394,6 +295292,11 @@
         "0abb1a799e13adbc"
       ],
       "mergedHash": "642550f948d667e12818623e5a88c9faddb969a7ed0db3d876f3ea8d3c852b45",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/29983a1e275086fa.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/29983a1e275086fa-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -294446,6 +295349,11 @@
         "209dcfbf998d7c25"
       ],
       "mergedHash": "9034869644758996f20edda4571afc82ef3d57561f3f0b00067171f1776ca98a",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/128ece1d50baab54.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/128ece1d50baab54-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -303606,6 +304514,11 @@
         "0da03cb111497956"
       ],
       "mergedHash": "f0a6bdf697c56a39c87d8915fe4a435b3d616813ef1535ca6abfc5fa4edd2fcf",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8b15270f161e0730.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8b15270f161e0730-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -303661,6 +304574,11 @@
         "ac971e09852a2ed2"
       ],
       "mergedHash": "1fa8d58ece2615dc0c14f81caa230c6f55654361665d9f17d2d93eb613ae4015",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/23d539a2130f6f79.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/23d539a2130f6f79-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -307940,6 +308858,11 @@
         "7edde0f27d3e7345"
       ],
       "mergedHash": "f22e59a89ec95d31001c12302ebe1f3e432c9806c3108d72dbf75286beb6c691",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/818ba6422dc8dd37.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/818ba6422dc8dd37-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -307995,6 +308918,11 @@
         "c0669f81e913d65e"
       ],
       "mergedHash": "756ad92b9df18b28b646130be475ef075024cda0551cd764f71e39f65ce655e6",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/af08c45d1e18ab47.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/af08c45d1e18ab47-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -312274,6 +313202,11 @@
         "68bdd09740ea1b26"
       ],
       "mergedHash": "9e100d252b1f54d84c92624b8e2368b6e764610e222d645b9a4ebf6c6075f29a",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/0042cbc9ed2b3425.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/0042cbc9ed2b3425-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -312329,6 +313262,11 @@
         "6643e4c852d5993e"
       ],
       "mergedHash": "3f20fc875c1266d839fd95ffcfef712c6ef18637e468dd50524c7592f32a231f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f1b20a6ffd52e8ec.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f1b20a6ffd52e8ec-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -318720,6 +319658,11 @@
         "754839958bab43fd"
       ],
       "mergedHash": "a2d5891130c41c990701349dfc6200ebf55c619cdcdf86af01e54459ea8b5e68",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/c27453dfea01353e.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/c27453dfea01353e-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -318775,6 +319718,11 @@
         "d7fda90eabafd3cb"
       ],
       "mergedHash": "07d6a2c91a3b3552b406b99acb67c1f063ffb5f697818c3af575717889e72847",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9d56b960584798d2.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9d56b960584798d2-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -321998,6 +322946,11 @@
         "080623353147e6ad"
       ],
       "mergedHash": "27660ed6119abeb6788fc51fae637921ebbed838dee93854aac31b8246b63655",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/37e6cbc4682d1a88.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/37e6cbc4682d1a88-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -322053,6 +323006,11 @@
         "e41bdc0aafdfe98a"
       ],
       "mergedHash": "168e230264446828cde1c3924ce0ffb98aec09a2fa5e72d483f3df2b2eae6c66",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/099c6f5639b88756.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/099c6f5639b88756-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "lineId": "themameking-arcade",
       "options": {
@@ -345657,6 +346615,13 @@
         "e69e7b00732cb997"
       ],
       "mergedHash": "ebef25cfe0b4400134eaad50f3a5487945460dee3ba0ef131054e59a8312d306",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/ff21b4b1e44759ee.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/ff21b4b1e44759ee-preview-6a269a2705a1.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/ff21b4b1e44759ee-preview-b13f9c794011.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/ff21b4b1e44759ee-preview-9b01c616f193.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "darksquid18"
     },
@@ -346443,6 +347408,11 @@
         "8639cc6e2b6dfeed"
       ],
       "mergedHash": "77f76a2b9b1fd269da45f3691fcea2f785eb181bbb88aa46bcb633a67799908b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e00611495bbfd917.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e00611495bbfd917-preview-d667599bdd21.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "tatoling"
     },
@@ -346648,6 +347618,9 @@
         "0560b03c3d3e71a3"
       ],
       "mergedHash": "5a1f7b423c8f2c6cf4b44f1f42369ddeaaad372070121104b265a649e6359b0c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/426a59f9275d6594.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -346730,6 +347703,9 @@
         "149d952a9d5b477a"
       ],
       "mergedHash": "4babc5476ffff7f6ce41dd445b6c543afd2db063b4588c9444eb19911b570aec",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/1f7c57eb892ef066.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "iconsalty"
     },
@@ -347990,6 +348966,13 @@
         "67e2a8a0d65d4f00"
       ],
       "mergedHash": "e458a0dce431619f3e8423676f26408f065e26b9c5c9d8247b7dcadf5886808b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9d87f7e48ebbb72c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9d87f7e48ebbb72c-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9d87f7e48ebbb72c-preview-b1d023f54464.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9d87f7e48ebbb72c-preview-955ee7bbf4e8.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "avid-emulator"
     },
@@ -348111,6 +349094,9 @@
         "4a11f67ce1356b84"
       ],
       "mergedHash": "2dec2a9f4800352b8ed25e8806b80326de48d06e750b17a83dcfe8a1c9a65f24",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4653659fc3c47da5.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "anomalous-cabbage"
     },
@@ -348830,6 +349816,9 @@
         "b6405e141833e4e9"
       ],
       "mergedHash": "07c68774e9e94a5c82bd0cba59f1ff7937ed4fffa43754f5be209613b42a69df",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8fe7290d710ffb9c.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "baguwix"
     },
@@ -348986,6 +349975,13 @@
         "d3b9604635c8885c"
       ],
       "mergedHash": "a7bfb90e76b9a3d94a3a443d9803e3ba94c03aad2cab279c9cd5b20e85ba8c51",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/1bc9fd01f808d9de.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/1bc9fd01f808d9de-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/1bc9fd01f808d9de-preview-e1c5c439f525.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/1bc9fd01f808d9de-preview-5a3982566765.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "kearnerr"
     },
@@ -349437,6 +350433,12 @@
         "28be2c95df1dddf8"
       ],
       "mergedHash": "116c89d80c97f3ad2c05020fe052fcedfbcefb1f1fc0955fea508dfc2ae1af0f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b21405e6aa33356f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b21405e6aa33356f-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b21405e6aa33356f-preview-34c6841dfd40.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "ice"
     },
@@ -349552,6 +350554,11 @@
         "1db9846ba396108f"
       ],
       "mergedHash": "34a657f715f2c190b1fa833d32c610c4ac153a639a4dbdd899cf8c3407443696",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f632cf6c11bcf79c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f632cf6c11bcf79c-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "seanfletchr"
     },
@@ -350742,6 +351749,13 @@
         "c498f9a316ac4474"
       ],
       "mergedHash": "df6c5a40ed0c3affc6a8d871efb578a75e73835948523cee7acc86a7e12c6eac",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/cea7bb93f03b9211.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/cea7bb93f03b9211-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/cea7bb93f03b9211-preview-237ee244f68e.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/cea7bb93f03b9211-preview-4f22073dc0b5.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "aphaits"
     },
@@ -351065,6 +352079,11 @@
         "3a2b537fa6d85b85"
       ],
       "mergedHash": "359563b4919c8f9ebb87f5d55615e58eba43fa51efdd1fb946ad8e132e5cc1ec",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/629ff0f14bf79f87.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/629ff0f14bf79f87-preview-7bacf76d9abe.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "iizinqii"
     },
@@ -353850,6 +354869,9 @@
         "012e05cfa293d183"
       ],
       "mergedHash": "20ecebd8ea8755265c8eb992ece5e578fd11d8c636dac2c63f1226c18d1d085a",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9c61cac4c27b55bc.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "azalen"
     },
@@ -353872,6 +354894,9 @@
         "6a25e5c85f93ccb6"
       ],
       "mergedHash": "c3987805f60c76bebcaea255e5ed1a590153ffe308f30b23a3c36455bf1b4a2b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8d613b821fe855e4.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "azalen"
     },
@@ -354450,6 +355475,13 @@
         "1e9045617acfe261"
       ],
       "mergedHash": "624422be741a24944ee0bd56050261ebde1f738f815a23e79c4941328745b845",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/25fdd15d421f733c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/25fdd15d421f733c-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/25fdd15d421f733c-preview-5ae3fce0a0dc.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/25fdd15d421f733c-preview-1d4705e1a2ce.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "kallmekraken"
     },
@@ -354744,6 +355776,13 @@
         "20930908287ca9dd"
       ],
       "mergedHash": "d3631ff166317aa05e95d504deb1fe10f5e6b15c5a94defa1129ffa69d001a49",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5e14550b2eb7ec7e.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5e14550b2eb7ec7e-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5e14550b2eb7ec7e-preview-bd355b009102.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5e14550b2eb7ec7e-preview-d87f08919f3a.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "jellykebab"
     },
@@ -354950,6 +355989,11 @@
         "c056f508aafbbd33"
       ],
       "mergedHash": "e42a32e75facf613e0c810ca0faf29efd0e1052f21ab74ffc87dde27b9a655f2",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/3c5616554da5e76c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/3c5616554da5e76c-preview-c2f4f1714f8d.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "houdiban"
     },
@@ -356308,6 +357352,13 @@
         "913191afaf5390d6"
       ],
       "mergedHash": "67bd0341c76a7b44d0cda8191350eac0b10572b0d7531431bfdae394d2075e94",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/fcaf327647b5945e.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/fcaf327647b5945e-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/fcaf327647b5945e-preview-e1c5c439f525.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/fcaf327647b5945e-preview-5a3982566765.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "kearnerr"
     },
@@ -357003,6 +358054,9 @@
         "e2df73aedf8f4213"
       ],
       "mergedHash": "4921a104545c1cc3d6663aa2b98858ee693c8fb35cbd58f409ddf7d34acb8fe2",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2c1a5d3df199e619.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -357085,6 +358139,9 @@
         "f5f0ab6caa42e40a"
       ],
       "mergedHash": "24aee307e7371b36d85499251189d1b47cfbe847671de637d1d212608d417d88",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4545a5acfdcfcf62.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "keoni-dev"
     },
@@ -357294,6 +358351,9 @@
         "abbf44c10fec48e7"
       ],
       "mergedHash": "c9c623ea6131ebea01400e99e68e62466cf756a2439212bcf3ca4d45256e767e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9f7e3dfccc3dc1e8.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "keoni-dev"
     },
@@ -357504,6 +358564,9 @@
         "0b30bd0a0c1a1274"
       ],
       "mergedHash": "09cb483f2ee100dfcda813bf663d11901cb38578218cda0d9aff8bb128eb92ec",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/dcbede5be4f22450.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "keoni-dev"
     },
@@ -357653,6 +358716,9 @@
         "3bc34a352118696d"
       ],
       "mergedHash": "39669b581747a16bc7010eaae641e562ae17f8042b2dd88b011a9195cd6b8b42",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f60504b362c71f09.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "keoni-dev"
     },
@@ -357836,6 +358902,9 @@
         "8e71cfa21a2affb0"
       ],
       "mergedHash": "1e345da834db306eea60c30cf34fc4cafc0abb4af4be09f125613d6d2058561b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5b4efa32dcd6c8c8.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "keoni-dev"
     },
@@ -358381,6 +359450,13 @@
         "c13c399ae296ce9a"
       ],
       "mergedHash": "0e8e98c2c6b3f914d317613efc78dc797f157f5474c443e98d1adbc13555a769",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e18bd95755108ddf.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e18bd95755108ddf-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e18bd95755108ddf-preview-9a7f51b3c013.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e18bd95755108ddf-preview-67f0261504b8.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "gheel"
     },
@@ -358648,6 +359724,9 @@
         "37f434dfc66d41c0"
       ],
       "mergedHash": "9c369bead79082a008307ac578a944f2888b3331b37125ceceb78827ba99562e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/fc0ff14a7a709096.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "dwichotomy"
     },
@@ -359606,6 +360685,11 @@
         "542463ede32479a9"
       ],
       "mergedHash": "2124fb35995935ee12ddaa08bc38212505b56060d1d1c4babf64b0073e5bfcad",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/59e2d0b523e2035f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/59e2d0b523e2035f-preview-627604c7c3cc.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "pkosat"
     },
@@ -359628,6 +360712,11 @@
         "8d59c4185faa5034"
       ],
       "mergedHash": "ed7cd03078dbb441a3ee73c24063677fdf7daafd8dacc59e73221a830b6bea03",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/a0645b9612eb4dce.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/a0645b9612eb4dce-preview-627604c7c3cc.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "pkosat"
     },
@@ -359683,6 +360772,15 @@
         "7dfea28b77422814"
       ],
       "mergedHash": "30424f8f7c85db0b0b6159237cc2aa101b0c8cb0c7fbc558d97bcc2dbbaf078f",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2729129c1ed04a2a.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2729129c1ed04a2a-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2729129c1ed04a2a-preview-021813254fdd.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2729129c1ed04a2a-preview-b56378735d1c.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2729129c1ed04a2a-preview-73e4fca6483b.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2729129c1ed04a2a-preview-cb3dfed72ce1.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "pinedant"
     },
@@ -362534,6 +363632,13 @@
         "2a345a0827d7694e"
       ],
       "mergedHash": "b4607fad47cdbecab9c2d6b4cd9b77a8c8a63a321defc909d11d5baf5c9b7188",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/827a8c7c74ac0df3.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/827a8c7c74ac0df3-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/827a8c7c74ac0df3-preview-f83ee1f2c853.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/827a8c7c74ac0df3-preview-c7e308f54497.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "aphaits"
     },
@@ -362643,6 +363748,11 @@
         "9f1b1140b291e4fa"
       ],
       "mergedHash": "2b9720ea280b78e20ff84a8be31a0b96c700612a8ff93f4207ab3df8259c5164",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/3fc6276f002044b3.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/3fc6276f002044b3-preview-8b50f21c719c.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -362784,6 +363894,11 @@
         "0340c7165bf9e792"
       ],
       "mergedHash": "fc40bed0ea5a56aecc8a8f2867fe3c4fba82c86497cfe2f51850f45cd1d860fa",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2ffd8965822e006d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2ffd8965822e006d-preview-f4810546cd7c.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "tatoling"
     },
@@ -362868,6 +363983,13 @@
         "524a57b31a12be9c"
       ],
       "mergedHash": "511a2a81dbcaff693f0b8ae6326c4af953a92b48b07171dabfcca1c562626117",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5d62432bb1a64749.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5d62432bb1a64749-preview-215157da9fab.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5d62432bb1a64749-preview-977b8b3d4940.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5d62432bb1a64749-preview-c463203eea8b.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -363041,6 +364163,9 @@
         "75a1c187dfc7990b"
       ],
       "mergedHash": "1a0652e8e446b7b7143db881bd1449d2dfd761000059af8e6c3c967c8ccba35e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4b187e08a73965f0.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -363264,6 +364389,13 @@
         "f3dfadd820a47e8d"
       ],
       "mergedHash": "283a3c00d9763e0e0041a6809439ab6f2c42bf159b7f8841095a0280589cf25e",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9628fc13b67b2d89.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9628fc13b67b2d89-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9628fc13b67b2d89-preview-a8c8e14f3147.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9628fc13b67b2d89-preview-9ff46c7a63f2.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "soolra"
     },
@@ -371805,6 +372937,15 @@
         "20f51d67291ff3be"
       ],
       "mergedHash": "5f83b6a6ca9a648bc00a54082a789fb0b65b5d7f44ecb6dbed7dbae11820d4bb",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e4223b8f7b0cd51f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e4223b8f7b0cd51f-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e4223b8f7b0cd51f-preview-6951d284191a.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e4223b8f7b0cd51f-preview-dda190e13b22.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e4223b8f7b0cd51f-preview-3310aa4519a6.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e4223b8f7b0cd51f-preview-1561ce4e2f19.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -373695,6 +374836,15 @@
         "4408ba6c4ed74824"
       ],
       "mergedHash": "e0688de8302c1b163ebe2d972d40d26f3eac6bbe41e0ba673263dbcfbadaaba1",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/05f270a76e4480f7.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/05f270a76e4480f7-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/05f270a76e4480f7-preview-6951d284191a.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/05f270a76e4480f7-preview-dda190e13b22.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/05f270a76e4480f7-preview-3310aa4519a6.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/05f270a76e4480f7-preview-1561ce4e2f19.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -375585,6 +376735,15 @@
         "8fa45d46c66b9217"
       ],
       "mergedHash": "606b2e3f249bd86cd44aa33f6f65c1d130c4f6151d97e8e385cd1dd523f11fff",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4318de4045af123f.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4318de4045af123f-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4318de4045af123f-preview-6951d284191a.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4318de4045af123f-preview-dda190e13b22.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4318de4045af123f-preview-3310aa4519a6.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4318de4045af123f-preview-1561ce4e2f19.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "themameking"
     },
@@ -375658,6 +376817,13 @@
         "3385e0e7a2307cd0"
       ],
       "mergedHash": "9e1d7756784a36e06bffb3353d861a0490e93c7962f77de73489ff1e1d2020fe",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7c97a74acd3d792c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7c97a74acd3d792c-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7c97a74acd3d792c-preview-f3e543816ac8.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7c97a74acd3d792c-preview-0657bb74d9eb.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "horizon"
     },
@@ -375930,6 +377096,12 @@
         "f20381daea4fd1d6"
       ],
       "mergedHash": "c88f596bde221952f9ffd01027f1eb3631c26e620f6585542cb759f50929bf94",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2ef09be498dbb781.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2ef09be498dbb781-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2ef09be498dbb781-preview-5e06a0583a68.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "ice"
     },
@@ -376592,6 +377764,13 @@
         "332d9161acd25596"
       ],
       "mergedHash": "892ceb68c926c21cb971a72ed967e87ff78c77b6e0a6d84f319a6f4ba4e1ae54",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e82bcdcb4f175abd.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e82bcdcb4f175abd-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e82bcdcb4f175abd-preview-7b09d10c3be6.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e82bcdcb4f175abd-preview-ded8eabb1601.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "parosilience"
     },
@@ -376764,6 +377943,13 @@
         "f3e59b01ad8233fa"
       ],
       "mergedHash": "3d545c2921f3329216cbd428edff9e2dccc45cb39d617bc21d2dda704e30ff55",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2cf8053ddb1a3cac.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2cf8053ddb1a3cac-preview-aeb534da0b96.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2cf8053ddb1a3cac-preview-c6526ace8bfa.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2cf8053ddb1a3cac-preview-c275dd281926.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "parosilience"
     },
@@ -377569,6 +378755,11 @@
         "a8658f843d4d6161"
       ],
       "mergedHash": "ae2b6e11c7be800d38847208df3fcc17513089279f41fda4ddaaee09726e7a2d",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/73469daf3b14e22d.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/73469daf3b14e22d-landscape.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -378035,6 +379226,9 @@
         "1357a6a9764733c4"
       ],
       "mergedHash": "54b1c1c4246f10859ff5639f12c1e7c04d2dca971e216f7434fd1b965586136c",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8395467c30d99b65.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "r3bel"
     },
@@ -379388,6 +380582,13 @@
         "10490c4f107d9b7c"
       ],
       "mergedHash": "003c811daf3c886a81a9e71110b8be5fd4813ab991c86e7a8266ce63a216c75b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/bccacc7344aad88c.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/bccacc7344aad88c-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/bccacc7344aad88c-preview-7b746345de4c.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/bccacc7344aad88c-preview-24bfc4ae8416.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "aphaits"
     },
@@ -379450,6 +380651,13 @@
         "f59a3d2f324f6228"
       ],
       "mergedHash": "8b4ccd4f4af6ce4057ebb46993769eb5920646978188efdfcb75844c06bc581b",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/c7a48be5e1c5231e.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/c7a48be5e1c5231e-landscape.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/c7a48be5e1c5231e-preview-7e2c2c979e9b.png",
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/c7a48be5e1c5231e-preview-3f6ddf0c1bb9.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "soolra"
     },
@@ -379660,6 +380868,11 @@
         "321bb05970ac65e0"
       ],
       "mergedHash": "5325edf64afe30c307316b7445f8b2952be1e2184dae4acac5e81c8a9f332114",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7d81d3252d43b001.png",
+      "screenshotURLs": [
+        "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7d81d3252d43b001-preview-ed4474e4f7ee.png"
+      ],
       "addedAt": "2026-12-20",
       "creator": "tatoling"
     },
@@ -382175,6 +383388,9 @@
         "e40af452ddaa23aa"
       ],
       "mergedHash": "6173387db3c934632b66f5c4c3d4306aedcff3559f97a0688e18b08e405f11e3",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/bceede364c2d679c.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "keoni-dev"
     },
@@ -382383,6 +383599,9 @@
         "7affcaec47b8eabf"
       ],
       "mergedHash": "fbfc214af213f6a27dece9b69c8303a20afac35175da5f61e3a9d859df0b22b3",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/17e01c5b2e1b426a.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "keoni-dev"
     },
@@ -382468,6 +383687,9 @@
         "acaa5771aca94ac9"
       ],
       "mergedHash": "0c925efe28156af97123a509958fadd29919fa2c866e2d8e91d50133508be393",
+      "thumbnailRendererVersion": 1,
+      "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/973a80967484cfa3.png",
+      "screenshotURLs": [],
       "addedAt": "2026-12-20",
       "creator": "keoni-dev"
     },
