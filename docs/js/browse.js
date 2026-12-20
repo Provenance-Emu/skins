@@ -1024,7 +1024,7 @@ function renderActiveFilters() {
   if (activeHasVariants)      parts.push("Has variants");
   if (searchQuery)            parts.push(`"${searchQuery}"`);
 
-  // Use inline style (not hidden attribute) — avoids CSS specificity fights with display:flex
+  container.hidden = false; // The initial markup hides this until filters are ready.
   if (parts.length === 0) {
     container.style.display = "none";
     container.innerHTML = "";
@@ -1032,8 +1032,8 @@ function renderActiveFilters() {
   }
   container.style.display = "";
   container.innerHTML =
-    `<span class="active-filter-label">Showing: ${parts.join(" · ")}</span>` +
-    `<button class="clear-filters-btn" onclick="clearAllFilters()">✕ Clear all</button>`;
+    `<span class="active-filter-label">Showing: ${escHtml(parts.join(" · "))}</span>` +
+    `<button class="clear-filters-btn" data-browse="clearAllFilters">✕ Clear all</button>`;
 }
 
 function clearAllFilters() {
@@ -1358,7 +1358,7 @@ function renderGrid(savePreferences = true) {
       <div class="empty-state">
         <div class="icon">🔍</div>
         <h3>No skins found</h3>
-        <p>Try a different search or filter, or <button class="link-btn" onclick="clearAllFilters()">clear all filters</button>.</p>
+        <p>Try a different search or filter, or <button class="link-btn" data-browse="clearAllFilters">clear all filters</button>.</p>
       </div>`;
     gridSkins = [];
     gridRendered = 0;
@@ -1440,7 +1440,7 @@ document.getElementById("skin-grid")?.addEventListener("click", e => {
     updateFavoritesChip();
     return;
   }
-  if (e.target.closest("a")) return; // let download link work normally
+  if (e.target.closest("a, [data-browse]")) return; // let download link work normally
   const card = e.target.closest(".skin-card[data-idx]");
   if (card) openModal(parseInt(card.dataset.idx, 10));
 });
@@ -1456,7 +1456,7 @@ function lineCardHTML(skin, idx) {
   const name = escHtml(line.name || "Unnamed");
   const authorName = skin.author ? escHtml(skin.author) : "";
   const author = authorName
-    ? `${authorAvatarHtml(authorName, skin.source, 20, creatorSlug(skin))}${authorLinkHtml(skin, authorName, "event.stopPropagation()")}`
+    ? `${authorAvatarHtml(authorName, skin.source, 20, creatorSlug(skin))}${authorLinkHtml(skin, authorName)}`
     : "";
   const systems = (line.systems || skin.systems || []).map(s =>
     `<span class="system-badge">${SYSTEM_LABELS[s] || s}</span>`).join("");
@@ -1497,20 +1497,20 @@ function cardHTML(skin, idx) {
     ? authorAvatarHtml(authorName, skin.source, 20, creatorSlug(skin))
     : "";
   const author = authorName
-    ? `${avatarHtml}${authorLinkHtml(skin, authorName, "event.stopPropagation()")}`
+    ? `${avatarHtml}${authorLinkHtml(skin, authorName)}`
     : "";
   const systems = (skin.systems || []).map(s =>
-    `<span class="system-badge clickable-badge" onclick="event.stopPropagation();setSystemFilter('${escHtml(s)}')" title="Filter by ${SYSTEM_LABELS[s] || s}">${SYSTEM_LABELS[s] || s}</span>`
+    `<span class="system-badge clickable-badge" data-browse="setSystemFilter" data-value="${escHtml(s)}" title="Filter by ${SYSTEM_LABELS[s] || s}">${SYSTEM_LABELS[s] || s}</span>`
   ).join("");
   const tags = (skin.tags || []).slice(0, 3).map(t =>
-    `<span class="tag clickable-badge" onclick="event.stopPropagation();setQuickSearch('${escHtml(t)}')" title="Search: ${escHtml(t)}">${escHtml(t)}</span>`
+    `<span class="tag clickable-badge" data-browse="setQuickSearch" data-value="${escHtml(t)}" title="Search: ${escHtml(t)}">${escHtml(t)}</span>`
   ).join("");
 
   // Thumbnails are 350x350 PNGs shown in a 16:10 box (object-fit: cover).
   // The first few load eagerly (one is the LCP); the rest wait until near the viewport.
   const eager = idx < EAGER_THUMB_COUNT;
   const thumb = skin.thumbnailURL
-    ? `<img src="${escHtml(skin.thumbnailURL)}" alt="${name}" width="350" height="219" decoding="async" ${idx === 0 ? 'fetchpriority="high"' : eager ? "" : 'loading="lazy"'} onerror="this.parentElement.innerHTML='<span class=\\'no-thumb\\'>🎮</span>'">`
+    ? `<img src="${escHtml(skin.thumbnailURL)}" alt="${name}" width="350" height="219" decoding="async" ${idx === 0 ? 'fetchpriority="high"' : eager ? "" : 'loading="lazy"'} data-fallback="thumb">`
     : `<span class="no-thumb">🎮</span>`;
 
   const isFav  = gridFavs.has(skin.id);
@@ -1519,10 +1519,10 @@ function cardHTML(skin, idx) {
   const skinId = escHtml(skin.id || "");
 
   const installBtn = isInApp
-    ? `<a href="${escHtml(skin.downloadURL)}" class="btn btn-primary btn-sm" onclick="event.stopPropagation()">📲 Install Skin</a>`
+    ? `<a href="${escHtml(skin.downloadURL)}" class="btn btn-primary btn-sm">📲 Install Skin</a>`
     : isIOS
-      ? `<a href="${escHtml(skin.downloadURL)}" class="btn btn-primary btn-sm ios-install" onclick="event.stopPropagation()">📲 Install</a>`
-      : `<a href="${escHtml(skin.downloadURL)}" class="btn btn-primary btn-sm" download onclick="event.stopPropagation()">⬇ Download</a>`;
+      ? `<a href="${escHtml(skin.downloadURL)}" class="btn btn-primary btn-sm ios-install">📲 Install</a>`
+      : `<a href="${escHtml(skin.downloadURL)}" class="btn btn-primary btn-sm" download>⬇ Download</a>`;
 
   return `
   <div class="skin-card" data-idx="${idx}" data-skin-id="${skinId}" tabindex="0" role="button" aria-label="View details for ${name}">
@@ -1545,7 +1545,7 @@ function cardHTML(skin, idx) {
     <div class="card-footer">
       ${isBundle && !isIOS && !isInApp ? downloadAllBtn(skin.family, "btn btn-primary btn-sm") : installBtn}
       ${skin.downloadCount > 0 ? `<span class="dl-count">${skin.downloadCount.toLocaleString()} views</span>` : ""}
-      <a class="report-link" href="${escHtml(reportUrl(skin))}" target="_blank" rel="noopener" title="Report this skin" onclick="event.stopPropagation()">Report</a>
+      <a class="report-link" href="${escHtml(reportUrl(skin))}" target="_blank" rel="noopener" title="Report this skin">Report</a>
     </div>
   </div>`;
 }
@@ -1604,12 +1604,12 @@ function buildGallery(skin, name) {
   currentGalleryImages = images;
   if (!images.length) return `<div class="modal-no-thumb" role="status">Preview coming soon</div>`;
   return `<div class="img-gallery-main">
-    <img id="gallery-img" src="${escHtml(images[0])}" alt="${name} — preview 1" onerror="this.alt='Preview unavailable'">
-    ${images.length > 1 ? `<button class="img-arrow img-arrow-prev" onclick="stepGallery(-1)" aria-label="Previous image">‹</button>
-    <button class="img-arrow img-arrow-next" onclick="stepGallery(1)" aria-label="Next image">›</button>` : ""}
+    <img id="gallery-img" src="${escHtml(images[0])}" alt="${name} — preview 1" data-fallback="preview">
+    ${images.length > 1 ? `<button class="img-arrow img-arrow-prev" data-browse="stepGallery" data-value="-1" aria-label="Previous image">‹</button>
+    <button class="img-arrow img-arrow-next" data-browse="stepGallery" data-value="1" aria-label="Next image">›</button>` : ""}
   </div>
   ${images.length > 1 ? `<div class="gallery-thumbnails" aria-label="Screenshots">${images.map((url, i) =>
-    `<button class="gallery-thumbnail${i === 0 ? ' active' : ''}" onclick="setGalleryImg(${i})" aria-label="Preview ${i + 1}" aria-pressed="${i === 0}"><img src="${escHtml(url)}" alt="" loading="lazy"></button>`
+    `<button class="gallery-thumbnail${i === 0 ? ' active' : ''}" data-browse="setGalleryImg" data-value="${i}" aria-label="Preview ${i + 1}" aria-pressed="${i === 0}"><img src="${escHtml(url)}" alt="" loading="lazy"></button>`
   ).join("")}</div>` : ""}
   <p class="gallery-position" aria-live="polite">Preview 1 of ${images.length}</p>`;
 }
@@ -1649,8 +1649,8 @@ function familyNavigation(family, selected) {
   return `<details class="family-navigation" open>
     <summary>${family.length} variants · choose a preview</summary>
     <nav class="family-children" aria-label="Skin variants">${family.map((v, i) =>
-      `<button type="button" data-variant-index="${i}" onclick="selectVariant(${i})" aria-pressed="${v.id === selected.id}" class="family-child${v.id === selected.id ? ' active' : ''}">
-        ${v.thumbnailURL ? `<img src="${escHtml(v.thumbnailURL)}" alt="" loading="lazy" onerror="this.hidden=true">` : '<span class="variant-placeholder" aria-hidden="true">◇</span>'}
+      `<button type="button" data-variant-index="${i}" data-browse="selectVariant" data-value="${i}" aria-pressed="${v.id === selected.id}" class="family-child${v.id === selected.id ? ' active' : ''}">
+        ${v.thumbnailURL ? `<img src="${escHtml(v.thumbnailURL)}" alt="" loading="lazy" data-fallback="hide">` : '<span class="variant-placeholder" aria-hidden="true">◇</span>'}
         <span>${escHtml(v.label)}</span>
       </button>`).join("")}</nav>
   </details>`;
@@ -1697,10 +1697,10 @@ function renderModal(skin) {
   const name = escHtml(displayName || "Unnamed Skin");
   const authorName = skin.author ? escHtml(skin.author) : null;
   const systems = (skin.systems || []).map(s =>
-    `<span class="system-badge clickable-badge" onclick="closeModal();setSystemFilter('${escHtml(s)}')" title="Filter by ${SYSTEM_LABELS[s] || s}">${SYSTEM_LABELS[s] || s}</span>`
+    `<span class="system-badge clickable-badge" data-browse="setSystemFilter" data-value="${escHtml(s)}" title="Filter by ${SYSTEM_LABELS[s] || s}">${SYSTEM_LABELS[s] || s}</span>`
   ).join(" ");
   const tags = (skin.tags || []).map(t =>
-    `<span class="tag clickable-badge" onclick="closeModal();setQuickSearch('${escHtml(t)}')" title="Search: ${escHtml(t)}">${escHtml(t)}</span>`
+    `<span class="tag clickable-badge" data-browse="setQuickSearch" data-value="${escHtml(t)}" title="Search: ${escHtml(t)}">${escHtml(t)}</span>`
   ).join(" ");
   const url = skin.downloadURL || "";
   const ext = url.split(".").pop().toLowerCase();
@@ -1733,7 +1733,7 @@ function renderModal(skin) {
   }
   if (skin.source) {
     const srcLabel = escHtml(SOURCE_LABELS[skin.source] || skin.source);
-    meta += `<div class="modal-meta-row"><span>Source</span><strong><button class="inline-filter-btn" onclick="closeModal();setSourceFilter('${escHtml(skin.source)}')" title="Browse ${srcLabel} skins">${srcLabel}</button></strong></div>`;
+    meta += `<div class="modal-meta-row"><span>Source</span><strong><button class="inline-filter-btn" data-browse="setSourceFilter" data-value="${escHtml(skin.source)}" title="Browse ${srcLabel} skins">${srcLabel}</button></strong></div>`;
   }
   if (skin.downloadCount) meta += `<div class="modal-meta-row"><span>Views</span><strong>${skin.downloadCount.toLocaleString()}</strong></div>`;
 
@@ -1765,12 +1765,12 @@ function renderModal(skin) {
     </div>` : "";
 
   const nav = `
-    <button class="modal-nav modal-prev" onclick="navigateModal(-1)" aria-label="Previous skin">‹</button>
-    <button class="modal-nav modal-next" onclick="navigateModal(1)" aria-label="Next skin">›</button>`;
+    <button class="modal-nav modal-prev" data-browse="navigateModal" data-value="-1" aria-label="Previous skin">‹</button>
+    <button class="modal-nav modal-next" data-browse="navigateModal" data-value="1" aria-label="Next skin">›</button>`;
 
   document.getElementById("modal-content").innerHTML = `
     ${nav}
-    <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+    <button class="modal-close" data-browse="closeModal" aria-label="Close">✕</button>
     <div class="modal-body">
       <div class="modal-gallery">${isBundle ? `<p class="family-gallery-title">${name}</p>` : ""}<div class="modal-thumb">${thumb}</div>
         ${isBundle ? `<p class="selected-variant" aria-live="polite">Selected: <strong>${escHtml(selected.label)}</strong></p><div class="variant-download">${primaryActionHtml}</div>${familyNavigation(family, selected)}` : ""}</div>
@@ -1796,9 +1796,9 @@ function renderModal(skin) {
         ${isBundle ? "" : primaryActionHtml}
         ${isBundle && !isIOS && !isInApp ? downloadAllBtn(family, "btn btn-outline btn-full") : ""}
         <div class="modal-actions${isBundle ? ' modal-actions-secondary' : ''}">
-          ${isBundle ? "" : `<button class="btn btn-outline" onclick="copyUrl('${escHtml(url)}')" id="copy-btn">📋 Copy File URL</button>`}
-          ${isBundle ? `<button class="btn btn-outline" onclick="copyUrl('${escHtml(url)}')" id="copy-btn">📋 Copy File URL</button>` : ""}
-          <button class="btn btn-outline" onclick="shareLink('${escHtml(skin.id || "")}')" id="share-btn">
+          ${isBundle ? "" : `<button class="btn btn-outline" data-browse="copyUrl" data-value="${escHtml(url)}" id="copy-btn">📋 Copy File URL</button>`}
+          ${isBundle ? `<button class="btn btn-outline" data-browse="copyUrl" data-value="${escHtml(url)}" id="copy-btn">📋 Copy File URL</button>` : ""}
+          <button class="btn btn-outline" data-browse="shareLink" data-value="${escHtml(skin.id || "")}" id="share-btn">
             🔗 Share
           </button>
           <a class="btn btn-outline" href="${escHtml(reportUrl(skin))}" target="_blank" rel="noopener">⚑ Report this skin</a>
@@ -1878,9 +1878,9 @@ function renderRelatedSkins(skin) {
   const cards = related.map(s => {
     const idx = filteredCache.indexOf(s);
     const thumb = s.thumbnailURL
-      ? `<img src="${escHtml(s.thumbnailURL)}" class="related-thumb" loading="lazy" onerror="this.style.display='none'">`
+      ? `<img src="${escHtml(s.thumbnailURL)}" class="related-thumb" loading="lazy" data-fallback="hide">`
       : `<div class="related-thumb" style="display:flex;align-items:center;justify-content:center;font-size:20px;opacity:0.2;">&#127918;</div>`;
-    return `<div class="related-card" onclick="openModal(${idx})" role="button" tabindex="0" aria-label="View ${escHtml(s.name || 'skin')}">
+    return `<div class="related-card" data-browse="openModal" data-value="${idx}" role="button" tabindex="0" aria-label="View ${escHtml(s.name || 'skin')}">
       ${thumb}
       <div class="related-name">${escHtml(s.name || "Unnamed")}</div>
     </div>`;
@@ -1958,9 +1958,9 @@ function creatorSlug(skin) {
 }
 
 /** Link to the creator's page (authors/<slug>.html) in place of the old quick-search button. */
-function authorLinkHtml(skin, escapedName, onclick) {
+function authorLinkHtml(skin, escapedName) {
   const href = escHtml(new URL(`authors/${creatorSlug(skin)}.html`, SITE_ROOT).href);
-  return `<a class="inline-filter-btn" href="${href}"${onclick ? ` onclick="${onclick}"` : ""} ` +
+  return `<a class="inline-filter-btn" href="${href}" ` +
     `title="See ${escapedName}'s profile and skins">${escapedName}</a>`;
 }
 
@@ -2010,7 +2010,7 @@ function authorAvatarHtml(authorName, source, size, creatorSlugValue) {
   if (creatorSlugValue) loadCreatorAvatars();
   return `<img class="author-avatar" src="${src}" alt="${escHtml(authorName)}" ` +
     `${creatorSlugValue ? `data-creator="${escHtml(creatorSlugValue)}" ` : ""}` +
-    `width="${sz}" height="${sz}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${fb}'">`;
+    `width="${sz}" height="${sz}" loading="lazy" decoding="async" data-avatar-fallback="${fb}">`;
 }
 
 // ---------------------------------------------------------------------------
@@ -2117,3 +2117,44 @@ if ("serviceWorker" in navigator) {
     });
   });
 }
+
+// Delegation survives grid, modal and gallery re-renders under a strict script policy.
+document.addEventListener("click", event => {
+  const control = event.target.closest("[data-browse]");
+  if (!control) return;
+  const { browse, value } = control.dataset;
+  if (control.closest("#skin-modal") && ["setSystemFilter", "setQuickSearch", "setSourceFilter"].includes(browse)) closeModal();
+  switch (browse) {
+    case "clearAllFilters": return clearAllFilters();
+    case "setSystemFilter": return setSystemFilter(value);
+    case "setQuickSearch": return setQuickSearch(value);
+    case "setSourceFilter": return setSourceFilter(value);
+    case "stepGallery": return stepGallery(Number(value));
+    case "setGalleryImg": return setGalleryImg(Number(value));
+    case "selectVariant": return selectVariant(Number(value));
+    case "navigateModal": return navigateModal(Number(value));
+    case "openModal": return openModal(Number(value));
+    case "closeModal": return closeModal();
+    case "shareLink": return shareLink(value);
+    case "copyUrl": return copyUrl(value);
+  }
+});
+
+// Image errors do not bubble. Capture them and try the avatar fallback only once.
+document.addEventListener("error", ({ target }) => {
+  if (!(target instanceof HTMLImageElement)) return;
+  if (target.dataset.avatarFallback) {
+    const fallback = target.dataset.avatarFallback;
+    delete target.dataset.avatarFallback;
+    target.src = fallback;
+  } else if (target.dataset.fallback === "thumb") {
+    const icon = document.createElement("span");
+    icon.className = "no-thumb";
+    icon.textContent = "🎮";
+    target.replaceWith(icon);
+  } else if (target.dataset.fallback === "preview") {
+    target.alt = "Preview unavailable";
+  } else if (target.dataset.fallback === "hide") {
+    target.hidden = true;
+  }
+}, true);
