@@ -492,6 +492,16 @@ def check_all(skins: list[dict], workers: int = 8, client=None) -> dict[str, dic
         return {s["id"]: f.result() for s, f in futures}
 
 
+def merge_health(health: dict, skins: list[dict], results: dict[str, dict]) -> dict:
+    """Preserve failure history but trust only successes observed at this URL this run."""
+    records = {sid: rec for sid, rec in health["skins"].items() if rec.get("result") != "ok"}
+    for skin in skins:
+        sid = skin["id"]
+        if results.get(sid, {}).get("result") == "ok":
+            records[sid] = {"result": "ok", "url": skin["downloadURL"]}
+    return {**health, "skins": records}
+
+
 def needs_thumbnail(entry: dict) -> bool:
     """Skins generate_thumbnails.py will build from the archive (no thumbnail yet)."""
     return not entry.get("thumbnailURL")
@@ -521,6 +531,8 @@ def main():
                         help="download cache shared with the other steps (default: $SKIN_CACHE_DIR, else a temp dir)")
     parser.add_argument("--polite-workers", type=int, default=None,
                         help="concurrent deltastyles.com downloads, 1 or 2 (default 2)")
+    parser.add_argument("--merge-health", type=Path,
+                        help="Write a transient health snapshot for merge_variants.py")
     parser.add_argument("--export-cache", default=None,
                         help="copy cached archives of skins that still need a thumbnail here (for generate-thumbnails.yml)")
     parser.add_argument("--cache-max-mb", type=int, default=3072,
@@ -575,6 +587,8 @@ def main():
     else:
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         health = update_health(health, skins, results, today)
+        if args.merge_health:
+            args.merge_health.write_text(json.dumps(merge_health(health, skins, results)), encoding="utf-8")
         with open(args.health_file, "w") as f:
             json.dump(health, f, indent=2, ensure_ascii=False)
             f.write("\n")

@@ -455,3 +455,17 @@ def test_a_mature_member_makes_the_merged_entry_mature():
                 "_source_file": plain.entry["_file"]}
     again, _ = plan(entries=tagged, existing=[existing])
     assert again.outcome == "themes" and "mature" in again.entry["tags"]
+
+
+def test_health_handoff_allows_only_current_successes():
+    _, entries, _, _ = load_case("themes-three-colours")
+    results = {e["id"]: {"result": "ok"} for e in entries}
+    history = lh.update_health({"skins": {}}, entries, results, "2026-12-19")
+    snapshot = lh.merge_health(history, entries, results)
+    assert not history["skins"]
+    assert plan(health=snapshot)[0].archive
+    changed = dict(entries[0], downloadURL="https://example.invalid/new.zip")
+    assert not mv.is_healthy(changed, snapshot)
+    # A partial run cannot inherit an earlier success, even at the same URL.
+    partial = lh.merge_health(snapshot, entries[1:], results)
+    assert plan(health=partial)[0].outcome == "skipped"
