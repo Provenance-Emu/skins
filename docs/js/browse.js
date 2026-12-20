@@ -118,6 +118,7 @@ function refreshFollows() {
   const recent = catalog.filter(s => follows.has(creatorSlug(s))).sort((a, b) =>
     (effectiveDate(b) || "").localeCompare(effectiveDate(a) || "") || a.name.localeCompare(b.name));
   const seen = new Set();
+  let newCount = 0;
   const list = document.getElementById("follow-skins");
   list.replaceChildren();
   for (const skin of recent) {
@@ -129,10 +130,16 @@ function refreshFollows() {
     link.href = skinPermalink(skin.id);
     link.textContent = skin.name;
     item.append(link, " · " + skin.author);
-    if (isNewSkin(skin)) item.append(" · New");
+    if (isNewSkin(skin)) {
+      newCount++;
+      item.append(" · New");
+    }
     list.append(item);
     if (seen.size === 8) break;
   }
+  const badge = document.getElementById("follow-new");
+  badge.hidden = !newCount;
+  badge.textContent = newCount + " new";
   if (!seen.size && follows.size) list.innerHTML = "<li>No visible skins from these creators.</li>";
 }
 
