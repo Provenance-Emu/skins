@@ -40,6 +40,12 @@ async function run(engine) {
     await modalToggle.click();
 
     await visit("/");
+    const summary = page.locator("#follow-heading");
+    const shelf = page.locator("#follow-shelf");
+    await summary.waitFor();
+    assert.ok((await shelf.boundingBox()).height <= 48);
+    assert.equal(await page.locator("#follow-skins").isVisible(), false);
+    await summary.press("Enter");
     await page.locator("#follow-skins a").first().waitFor();
     assert.match(await page.locator("#follow-skins").innerText(), /LitRitt/i);
     page.once("dialog", dialog => dialog.dismiss());
@@ -51,6 +57,7 @@ async function run(engine) {
     await visit("/?follow=aphaits,litritt,aphaits,unknown-creator");
     await page.locator("#skin-grid .skin-card").first().waitFor();
     assert.deepEqual(await follows(), ["aphaits", "litritt"]);
+    await summary.click();
     await page.evaluate(() => Object.defineProperty(navigator, "clipboard", {
       value: {writeText: async value => { window.copiedFollowLink = value; }}
     }));
@@ -67,7 +74,12 @@ async function run(engine) {
     assert.deepEqual(urls, ["aphaits", "litritt"].map(slug => "https://emuskins.com/authors/" + slug + ".xml"));
     await page.evaluate(() => localStorage.removeItem("prov-follows"));
     page.once("dialog", dialog => dialog.accept());
+    await page.setViewportSize({width: 360, height: 740});
     await visit("/" + new URL(shared).search);
+    await summary.waitFor();
+    assert.ok((await shelf.boundingBox()).height <= 48);
+    await summary.click();
+    assert.ok(await shelf.evaluate(el => el.scrollWidth <= el.clientWidth));
     await page.locator("#follow-skins a").first().waitFor();
     assert.deepEqual(await follows(), ["aphaits", "litritt"]);
   } finally {

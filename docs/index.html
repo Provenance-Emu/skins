@@ -144,13 +144,15 @@
   <div class="stat"><div class="stat-value" id="stat-updated">—</div><div class="stat-label">Last Updated</div></div>
 </div>
 
-<section id="follow-shelf" aria-labelledby="follow-heading" hidden>
-  <h2 id="follow-heading">From creators you follow</h2>
+<details id="follow-shelf" hidden>
+  <summary id="follow-heading">From creators you follow <span id="follow-new" hidden></span></summary>
   <ul id="follow-skins"></ul>
-  <button type="button" class="btn btn-outline" id="copy-follows">Copy follow link</button>
-  <button type="button" class="btn btn-outline" id="export-follows">Export feeds as OPML</button>
-  <span id="follow-status" role="status"></span>
-</section>
+  <div class="follow-actions">
+    <button type="button" class="btn btn-outline" id="copy-follows">Copy follow link</button>
+    <button type="button" class="btn btn-outline" id="export-follows">Export feeds as OPML</button>
+    <span id="follow-status" role="status"></span>
+  </div>
+</details>
 
 <div class="filters">
   <div class="search-wrap">
