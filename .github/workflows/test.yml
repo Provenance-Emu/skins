@@ -208,8 +208,13 @@ jobs:
 
   # docs/retroarch.html, docs/submit.html and docs/edit.html end to end in Chromium and WebKit
   # (tests/browser/retroarch.cjs, submit.cjs, editor.cjs).
+  # The suites take about 90 s one after another, the longest job here, so two jobs run half each.
   browser:
     runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        half: [1, 2]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -238,6 +243,8 @@ jobs:
           npx playwright install --with-deps chromium webkit
 
       - name: Test the pages in browsers
+        env:
+          HALF: ${{ matrix.half }}
         run: |
           python3 -m http.server 8765 --directory docs > /tmp/emuskins-http.log 2>&1 &
           trap 'kill $!' EXIT
@@ -245,4 +252,8 @@ jobs:
             curl --silent --fail http://localhost:8765/retroarch.html > /dev/null && break
             sleep 1
           done
-          npm test --prefix tests/browser
+          # `npm test` is the list of suites ("node a.cjs && node b.cjs && ..."): this job runs every other one.
+          cd tests/browser
+          suites=$(node -p "require('./package.json').scripts.test.split(' && ').filter((_, i) => i % 2 === $HALF - 1).join(' && ')")
+          echo "$suites"
+          eval "$suites"
