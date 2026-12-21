@@ -259,13 +259,29 @@ class Fetcher:
 
 
 def plan(case="themes-three-colours", existing=(), health=None, digest=lambda url: f"etag:{url}", entries=None,
-         tmp="skins", item_art_themes=False):
+         tmp="skins", item_art_themes=False, serial=None):
     group, case_entries, archives, _ = load_case(case)
     entries = entries if entries is not None else case_entries
     fetch = Fetcher(archives)
     result = mv.plan_family(group, entries, list(existing), health or healthy(entries), fetch, digest, tmp,
-                            item_art_themes)
+                            item_art_themes, **({} if serial is None else {"serial": serial}))
     return result, fetch
+
+
+@pytest.mark.parametrize("serial", [lambda url: False, lambda url: url.endswith("0.deltaskin") or "red" in url])
+def test_members_read_several_at_a_time_give_the_same_plan(serial):
+    one_at_a_time, _ = plan(digest=lambda url: None)
+    together, fetch = plan(digest=lambda url: None, serial=serial)
+    assert together.outcome == one_at_a_time.outcome == "themes"
+    assert together.entry == one_at_a_time.entry and together.archive == one_at_a_time.archive
+    assert sorted(fetch.calls) == sorted(set(fetch.calls))  # each archive still downloaded once
+
+
+def test_a_failed_download_among_several_fails_the_family():
+    def digest(url):
+        raise OSError("connection reset")
+    with pytest.raises(OSError):
+        plan(digest=digest, serial=lambda url: False)
 
 
 def test_plan_builds_the_merged_entry():

@@ -62,6 +62,7 @@ import re
 import sys
 import zipfile
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable, Optional
@@ -84,6 +85,10 @@ ALT_PREFIX = "alt__"
 # A merged file this big is a lot to install for one skin (the site's RetroArch
 # converter refuses 80 MB); such a family stays split. Design open question 4.
 MAX_MERGED_BYTES = 40 * 1024 * 1024
+# Members on hosts without polite_http's rules (GitHub releases) are read this many
+# at a time, as link_health.py checks them. One at a time, a weekly run spent 45 minutes
+# on some ten thousand requests.
+FETCH_WORKERS = 8
 _ZIP_DATE = (1980, 1, 1, 0, 0, 0)
 
 
@@ -498,11 +503,22 @@ class Plan:
     remove: list[str] = field(default_factory=list)   # merged entry files to delete
 
 
+def _for_each(function: Callable, members: list[dict], serial: Callable[[str], bool]) -> list:
+    """`function(member)` for every member, in the members' order. Members whose
+    `downloadURL` is `serial` are done one at a time on this thread; the rest
+    FETCH_WORKERS at a time. The first failure is raised."""
+    with ThreadPoolExecutor(FETCH_WORKERS) as pool:
+        started = {i: pool.submit(function, m) for i, m in enumerate(members) if not serial(m["downloadURL"])}
+        return [started[i].result() if i in started else function(m) for i, m in enumerate(members)]
+
+
 def plan_family(group: str, members: list[dict], existing: list[dict], health: dict,
                 fetch: Callable[[str], bytes], digest: Callable[[str], Optional[str]],
-                skins_dir: str = "skins", item_art_themes: bool = False) -> Plan:
+                skins_dir: str = "skins", item_art_themes: bool = False,
+                serial: Callable[[str], bool] = lambda url: True) -> Plan:
     """What to do for one family. `fetch` returns archive bytes; `digest` returns a
-    validator for a URL without downloading it, or None."""
+    validator for a URL without downloading it, or None. `serial` says which URLs
+    must be read one at a time (all of them, unless told otherwise)."""
     stale = [e["_source_file"] for e in existing if e.get("_source_file")]
     visible = [m for m in members if is_visible(m, health)]
     if len(visible) < 2:
@@ -513,19 +529,21 @@ def plan_family(group: str, members: list[dict], existing: list[dict], health: d
         return Plan(group, "skipped", f"not checked ok this run: {', '.join(unhealthy)}")
 
     data: dict[str, bytes] = {}
-    digests = []
-    for m in visible:
+
+    def digest_of(m: dict) -> str:
         d = digest(m["downloadURL"])
         if d is None:
             data[m["id"]] = fetch(m["downloadURL"])
             d = "sha256:" + hashlib.sha256(data[m["id"]]).hexdigest()
-        digests.append(d)
+        return d
+
+    digests = _for_each(digest_of, visible, serial)
     mhash = merged_hash(visible, digests, item_art_themes)
     current = [e for e in existing if e["id"] == merged_id(group)]
     if len(existing) == 1 and current and current[0].get("mergedHash") == mhash:
         return Plan(group, "unchanged", "mergedHash matches")
 
-    loaded = [read_member(m, data.get(m["id"]) or fetch(m["downloadURL"])) for m in visible]
+    loaded = _for_each(lambda m: read_member(m, data.pop(m["id"], None) or fetch(m["downloadURL"])), visible, serial)
     merge = merge_family(loaded, item_art_themes)
     archive = merge.archive() if merge.kind != "split" else None
     if archive and len(archive) > MAX_MERGED_BYTES:
@@ -595,7 +613,8 @@ def main():
     for group in groups:
         try:
             plan = plan_family(group, families.get(group, []), merged.get(group, []), health,
-                               download, archive_digest, args.skins_dir, args.item_art_themes)
+                               download, archive_digest, args.skins_dir, args.item_art_themes,
+                               serial=polite_http.get_client().is_polite)
         except Exception as e:
             plan = Plan(group, "skipped", f"error: {type(e).__name__}: {e}"[:200])
         size = ""
@@ -608,7 +627,7 @@ def main():
             size = f", {len(plan.archive) // 1024} KB"
             plan.archive = None
         plans.append(plan)
-        print(f"{group}: {plan.outcome} ({plan.reason}{size})")
+        print(f"{group}: {plan.outcome} ({plan.reason}{size})", flush=True)  # the log shows where a slow run is
 
     counts = Counter(p.outcome for p in plans)
     print("\n" + (", ".join(f"{n} {k}" for k, n in sorted(counts.items())) or "No families."))

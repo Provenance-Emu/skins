@@ -161,6 +161,12 @@ class TestThumbnailAssetPaging:
         assert len(bc_module.fetch_release_assets(get_json=self.fake_get(200, calls))) == 200
         assert calls[-1].endswith("page=3")
 
+    def test_token_goes_to_the_github_api_only(self):
+        api = "https://api.github.com/repos/Provenance-Emu/skins/releases"
+        assert bc_module._api_headers(api, {"GITHUB_TOKEN": "t0ken"})["Authorization"] == "Bearer t0ken"
+        assert "Authorization" not in bc_module._api_headers(api, {})
+        assert "Authorization" not in bc_module._api_headers("https://api.github.com.evil.example/x", {"GITHUB_TOKEN": "t0ken"})
+
     def test_release_without_assets_url_uses_embedded_assets(self):
         get = lambda url: {"assets": [{"name": "a.png", "download_count": 5}]}
         assert bc_module.fetch_release_assets(get_json=get) == [{"name": "a.png", "download_count": 5}]

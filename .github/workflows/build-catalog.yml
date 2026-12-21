@@ -85,6 +85,9 @@ jobs:
       - name: Build and publish from the latest main (retry concurrent updates)
         env:
           ACCEPT_COUNT_JUMPS: ${{ inputs.accept_count_jumps }}
+          # build_catalog.py reads every thumbnail release's assets for view counts: over a
+          # hundred API pages, where a runner's shared address gets 60 an hour without a token.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/publish_site.sh
 
       - name: Upload Pages artifact

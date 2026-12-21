@@ -316,6 +316,35 @@ def test_skin_cards_skip_what_has_no_picture_and_drop_stale_ones(card_docs):
     assert sorted(f.name for f in stale.parent.iterdir()) == [f"{_card_skin(0)['id']}.jpg"]
 
 
+def test_cards_drawn_on_several_cores_are_the_same_files(card_docs):
+    import generate_share_cards as cards
+    family = [_card_skin(i, groupId="g", groupOrder=i, variantLabel=f"V{i}") for i in range(2)]
+    third_party = dict(SKINS[1], id="thirdparty", thumbnailURL="https://example.com/t.png")
+    skins = family + [_card_skin(i) for i in range(2, 10)] + [third_party]
+    cards.write_skin_cards(skins, cards_dir=card_docs / "one" / "cards", workers=1)
+    cards.write_skin_cards(skins, cards_dir=card_docs / "two" / "cards", workers=2)
+    files = lambda root: {str(f.relative_to(root)): f.read_bytes() for f in sorted(root.rglob("*.jpg"))}
+    assert len(files(card_docs / "one")) == 9  # eight skins and one family; the third-party skin has none
+    assert files(card_docs / "one") == files(card_docs / "two")
+
+
+def _square(i):
+    return i * i
+
+
+def _too_big():
+    sys.exit("error: card.jpg is 400 KB, over 300 KB")
+
+
+def test_run_jobs_keeps_order_and_reports_an_oversized_card():
+    from generate_share_cards import run_jobs
+    assert run_jobs([(_square, i) for i in range(20)], workers=2) == [i * i for i in range(20)]
+    with pytest.raises(SystemExit, match="over 300 KB"):
+        run_jobs([(_square, 1)] * 10 + [(_too_big,)], workers=2)
+    with pytest.raises(SystemExit, match="over 300 KB"):
+        run_jobs([(_too_big,)], workers=1)
+
+
 def test_card_plan_groups_listed_variants():
     from generate_share_cards import plan_skin_cards
     skins = [

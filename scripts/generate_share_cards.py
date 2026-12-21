@@ -39,9 +39,12 @@ MAX_BYTES (WhatsApp is known to drop large previews).
 """
 
 import colorsys
+import functools
 import hashlib
 import io
 import json
+import multiprocessing
+import os
 import sys
 import urllib.request
 from pathlib import Path
@@ -119,6 +122,12 @@ def horizontal_gradient(width, height, stops):
 
 
 def background():
+    """A fresh copy of the backdrop every card starts from. It is drawn once per process."""
+    return _background().copy()
+
+
+@functools.lru_cache(maxsize=1)
+def _background():
     img = Image.new("RGB", (WIDTH, HEIGHT), BG)
     # Purple glow from the top centre, cyan from the bottom (same as the site hero).
     for colour, centre_y, strength in ((PURPLE, 0, 0.30), (CYAN, HEIGHT, 0.12)):
@@ -544,47 +553,85 @@ def remove_stale(folder, kept, why):
             print(f"  - cards/{folder.name}/{stale.name} ({why})")
 
 
-def write_skin_cards(skins, lines=(), cards_dir=None):
+def _call(job):
+    function, *args = job
+    try:
+        return function(*args)
+    except SystemExit as stop:  # save_card's size limit: a worker that exits would lose the message
+        return stop
+
+
+def run_jobs(jobs, workers=None):
+    """The result of each of `jobs`, a list of (function, *arguments), in order.
+    Drawing and encoding a card is CPU work and there are about a thousand, so
+    they are spread over the machine's cores. A card's bytes are the same either way."""
+    workers = workers or int(os.environ.get("SHARE_CARD_WORKERS") or os.cpu_count() or 1)
+    if workers < 2 or len(jobs) < 4 * workers:
+        results = [_call(job) for job in jobs]
+    else:
+        # spawn, not fork: the caller may have threads (pytest-xdist does).
+        with multiprocessing.get_context("spawn").Pool(workers) as pool:
+            results = pool.map(_call, jobs, chunksize=8)
+    for result in results:
+        if isinstance(result, SystemExit):
+            raise result
+    return results
+
+
+# One card each. They return save_card's result, or None for a card with no picture of ours.
+
+def _skin_card(cards_dir, skin_id, skin):
+    previews = skin_previews(skin)
+    if not previews:
+        return None
+    card = render_skin_card(skin.get("name") or "Unnamed skin", credit(skin), previews, includes_note(skin))
+    return save_card(card, cards_dir / Path(skin_card_path(skin_id)).relative_to("cards"))
+
+
+def _family_card(cards_dir, group, members):
+    thumbs = strip_thumbs(members)
+    if not thumbs:
+        return None
+    card = render_strip_card(family_name(members[0]), credit(members[0], plural=True), variants_badge(len(members)), thumbs)
+    return save_card(card, cards_dir / Path(family_card_path(group)).relative_to("cards"))
+
+
+def _line_card(cards_dir, line, members):
+    thumbs = strip_thumbs(line_strip_members(members))
+    if not thumbs:
+        return None
+    card = render_strip_card(line.get("name") or "Unnamed", credit(members[0], plural=True), line_badge(line), thumbs)
+    return save_card(card, cards_dir / Path(line_card_path(line["id"])).relative_to("cards"))
+
+
+def write_skin_cards(skins, lines=(), cards_dir=None, workers=None):
     """Skin, family and line cards, written under `cards_dir` (docs/cards). Prints a
     summary, not a line per card: there are about a thousand."""
     cards_dir = cards_dir or CARDS_DIR
     singles, families = plan_skin_cards(skins)
     counts = {"written": 0, "unchanged": 0, "no picture": 0}
 
-    def save(card, rel):
-        result = save_card(card, cards_dir / Path(rel).relative_to("cards"))
-        counts["unchanged" if result == "unchanged" else "written"] += 1
-        return Path(rel).name
-
-    kept = set()
+    planned = []  # (folder, card file name, job, whether a card with no picture is counted)
     for skin_id, skin in sorted(singles.items()):
-        previews = skin_previews(skin)
-        if not previews:
-            counts["no picture"] += 1
-            continue
-        card = render_skin_card(skin.get("name") or "Unnamed skin", credit(skin), previews, includes_note(skin))
-        kept.add(save(card, skin_card_path(skin_id)))
-    remove_stale(cards_dir / "skins", kept, "no longer a skin with its own card")
-
-    kept = set()
+        planned.append(("skins", Path(skin_card_path(skin_id)).name, (_skin_card, cards_dir, skin_id, skin), True))
     for group, members in sorted(families.items()):
-        thumbs = strip_thumbs(members)
-        if not thumbs:
-            counts["no picture"] += 1
-            continue
-        card = render_strip_card(family_name(members[0]), credit(members[0], plural=True), variants_badge(len(members)), thumbs)
-        kept.add(save(card, family_card_path(group)))
-    remove_stale(cards_dir / "families", kept, "no longer a family")
-
-    kept = set()
+        planned.append(("families", Path(family_card_path(group)).name, (_family_card, cards_dir, group, members), True))
     for line in lines or ():
-        members = [s for s in skins if s.get("lineId") == line.get("id")]
-        thumbs = strip_thumbs(line_strip_members(members))
-        if not line.get("id") or not thumbs:
+        if not line.get("id"):
             continue
-        card = render_strip_card(line.get("name") or "Unnamed", credit(members[0], plural=True), line_badge(line), thumbs)
-        kept.add(save(card, line_card_path(line["id"])))
-    remove_stale(cards_dir / "lines", kept, "no longer a line")
+        members = [s for s in skins if s.get("lineId") == line["id"]]
+        planned.append(("lines", Path(line_card_path(line["id"])).name, (_line_card, cards_dir, line, members), False))
+
+    kept = {"skins": set(), "families": set(), "lines": set()}
+    for (folder, name, _job, counted), result in zip(planned, run_jobs([p[2] for p in planned], workers)):
+        if result is None:
+            counts["no picture"] += counted
+            continue
+        counts["unchanged" if result == "unchanged" else "written"] += 1
+        kept[folder].add(name)
+    remove_stale(cards_dir / "skins", kept["skins"], "no longer a skin with its own card")
+    remove_stale(cards_dir / "families", kept["families"], "no longer a family")
+    remove_stale(cards_dir / "lines", kept["lines"], "no longer a line")
 
     print(f"  v cards/skins, cards/families, cards/lines: {counts['written']} written, "
           f"{counts['unchanged']} unchanged, {counts['no picture']} without a picture of ours")
