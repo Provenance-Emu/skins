@@ -177,7 +177,7 @@ Overview, tutorial, examples, playground and the schema reference, under the sit
 - **dispute.yml** — on the `disputed`/`resolved` label of a `content-report` issue, runs `disputed.py`, pushes `disputed.json` and dispatches the catalog build
 - **optout.yml** — runs `process_optout.py` for `repo-optout` issues and `/verify` comments
 - **claim-profile.yml** — runs `process_claim.py` for `creator-claim` issues, the author's `/verify` and a maintainer's `/approve`
-- **test.yml** — pytest on Python 3.11 & 3.12 when `scripts/` or `tests/` change
+- **test.yml** — pytest on Python 3.11 & 3.12 (`-n auto`, so tests must not share state) when `scripts/` or `tests/` change, plus the Node and browser suites. Its jobs check out without `thumbnails/` (850 MB of the repo's 1.1 GB; pytest keeps the files named `00*`, which two tests open): a job that starts reading thumbnails needs its `sparse-checkout` widened
 - **validate-pr.yml** — validates changed skin JSON files in PRs
 - **generate-thumbnails.yml** — generates thumbnails, uploads to the GitHub Releases `thumbnails`, `thumbnails-2`, ... (an input promotes repo-hosted URLs)
 - **link-health.yml** — weekly Tuesday 4am UTC: runs `link_health.py`, repacks zip packs to the `mirror` release, commits `link-health.json`, then dispatches the catalog and thumbnail builds

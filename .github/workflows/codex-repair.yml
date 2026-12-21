@@ -28,6 +28,13 @@ concurrency:
 
 jobs:
   prepare:
+    # Most triggers are not repair requests: every finished run of six workflows and every
+    # comment on any issue. Those that plainly are not skip the job, and with it the runner.
+    # This only narrows: codex-context.cjs still authorizes each one that gets through.
+    if: >-
+      (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure') &&
+      (github.event_name != 'issue_comment' || contains(github.event.comment.body, '@codex')) &&
+      (github.event_name != 'issues' || github.event.label.name == 'codex')
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -43,10 +50,12 @@ jobs:
       source: ${{ steps.context.outputs.source }}
       issue: ${{ steps.context.outputs.issue }}
     steps:
+      # Only the trigger script is read here; `repair` checks out everything at the sha recorded below.
       - uses: actions/checkout@v4
         with:
           ref: refs/heads/${{ github.event.repository.default_branch }}
           persist-credentials: false
+          sparse-checkout: .github/scripts
       - name: Authorize trigger and collect issue / failure logs
         id: context
         uses: actions/github-script@v7

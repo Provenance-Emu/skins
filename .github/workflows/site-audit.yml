@@ -25,7 +25,14 @@ jobs:
     name: Lighthouse Audit
     runs-on: ubuntu-latest
     steps:
+      # The audit loads the live site. From the repository it needs only its
+      # config and the script that reads the scores, not the 1.1 GB checkout.
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.lighthouserc.yml
+            /scripts/lighthouse_homepage.py
 
       - name: Run Lighthouse CI
         id: lhci

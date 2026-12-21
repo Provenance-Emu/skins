@@ -83,10 +83,32 @@ ASSETS_PER_PAGE = 100
 MAX_ASSET_PAGES = 100   # a safety stop: 10,000 assets
 
 
+def _api_headers(url: str, env=None) -> dict[str, str]:
+    """Request headers for the GitHub API. With GITHUB_TOKEN set (CI passes the
+    workflow's own), requests are authenticated: a build reads over a hundred
+    pages of release assets, and without a token GitHub allows a runner's shared
+    address 60 requests an hour. The token goes to api.github.com only."""
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "build-catalog/1.0"}
+    token = (os.environ if env is None else env).get("GITHUB_TOKEN")
+    if token and url.startswith("https://api.github.com/"):
+        headers["Authorization"] = f"Bearer {token}"
+    return headers
+
+
+class _KeepTokenOnGitHub(urllib.request.HTTPRedirectHandler):
+    """urllib repeats every header on a redirect. The token must not follow one off api.github.com."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        new = super().redirect_request(req, fp, code, msg, headers, newurl)
+        if new is not None and not newurl.startswith("https://api.github.com/"):
+            new.headers.pop("Authorization", None)
+            new.unredirected_hdrs.pop("Authorization", None)
+        return new
+
+
 def _get_json(url: str):
-    req = urllib.request.Request(
-        url, headers={"Accept": "application/vnd.github+json", "User-Agent": "build-catalog/1.0"})
-    with urllib.request.urlopen(req, timeout=10) as resp:
+    req = urllib.request.Request(url, headers=_api_headers(url))
+    with urllib.request.build_opener(_KeepTokenOnGitHub).open(req, timeout=10) as resp:
         return json.loads(resp.read().decode())
 
 
