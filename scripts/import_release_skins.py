@@ -184,9 +184,12 @@ def plan_import(source, existing, assets, read, baseline_dir=None, stage_dir=Non
             if name and name in names:
                 skipped["existing_name"] += 1
                 continue
-            system = system_from_gti(info.get("gameTypeIdentifier", ""))
-            if not system or not info.get("name"):
-                raise ValueError(f"{asset['name']}: missing skin name or supported game type")
+            if not info.get("name") or not info.get("gameTypeIdentifier"):
+                raise ValueError(f"{asset['name']}: missing skin name or game type")
+            # A game type the catalog has no system for (Manic's Flash, #151) is
+            # listed under "unofficial", as submissions and the crawler do. One
+            # such skin must not stop the import of every other pack.
+            system = system_from_gti(info["gameTypeIdentifier"]) or "unofficial"
             sid = make_id(source["repo"], fingerprint)
             extension = ".manicskin" if (
                 skin["path"].lower().endswith(".manicskin")

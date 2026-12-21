@@ -57,6 +57,42 @@ def test_existing_pack_and_repeated_release_asset_do_not_duplicate():
     assert plans[0]["entry"]["originalURL"] == "release"
 
 
+def retyped(data, game_type):
+    buffer = io.BytesIO()
+    with ZipFile(io.BytesIO(data)) as original, ZipFile(buffer, "w") as out:
+        for member in original.infolist():
+            body = original.read(member.filename)
+            if member.filename == "info.json":
+                info = importer.parse_info_json(body)
+                if game_type is None:
+                    info.pop("gameTypeIdentifier", None)
+                else:
+                    info["gameTypeIdentifier"] = game_type
+                body = json.dumps(info).encode()
+            out.writestr(member.filename, body)
+    return buffer.getvalue()
+
+
+def test_unknown_game_type_is_listed_as_unofficial():
+    # #151: one Flash pack stopped the whole weekly import.
+    flash = retyped(skin("Flash", "com.test.flash"), "public.aoshuang.game.flash")
+    bodies = {"release": pack({"Flash.manicskin": flash, "New.manicskin": skin("New", "com.test.new")})}
+    plans, _ = importer.plan_import(
+        SOURCE, [], [{"name": "Release.zip", "browser_download_url": "release"}], bodies.__getitem__)
+    entries = {plan["entry"]["name"]: plan["entry"] for plan in plans}
+    assert set(entries) == {"Flash", "New"}
+    assert entries["Flash"]["systems"] == ["unofficial"]
+    assert entries["Flash"]["gameTypeIdentifier"] == "public.aoshuang.game.flash"
+    assert entries["Flash"]["downloadURL"].endswith(".manicskin")
+
+
+def test_missing_game_type_still_stops_the_import():
+    bodies = {"release": pack({"Odd.manicskin": retyped(skin("Odd", "com.test.odd"), None)})}
+    with pytest.raises(ValueError, match="not installable|missing skin name or game type"):
+        importer.plan_import(
+            SOURCE, [], [{"name": "Release.zip", "browser_download_url": "release"}], bodies.__getitem__)
+
+
 def test_same_identifier_with_changed_data_needs_update_review():
     plans, skipped = importer.plan_import(SOURCE,
         [{"id": "original-id", "author": "Artist", "downloadURL": "old"}],
