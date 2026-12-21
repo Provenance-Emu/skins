@@ -167,6 +167,16 @@ class TestThumbnailAssetPaging:
         assert "Authorization" not in bc_module._api_headers(api, {})
         assert "Authorization" not in bc_module._api_headers("https://api.github.com.evil.example/x", {"GITHUB_TOKEN": "t0ken"})
 
+    def test_token_does_not_follow_a_redirect_to_another_host(self):
+        import urllib.request
+        api = "https://api.github.com/repos/Provenance-Emu/skins/releases"
+        req = urllib.request.Request(api, headers={"Authorization": "Bearer t0ken", "Accept": "x"})
+        handler = bc_module._KeepTokenOnGitHub()
+        away = handler.redirect_request(req, None, 302, "Found", {}, "https://objects.example.com/x")
+        assert not away.has_header("Authorization") and away.has_header("Accept")
+        same = handler.redirect_request(req, None, 302, "Found", {}, api + "?page=2")
+        assert same.get_header("Authorization") == "Bearer t0ken"
+
     def test_release_without_assets_url_uses_embedded_assets(self):
         get = lambda url: {"assets": [{"name": "a.png", "download_count": 5}]}
         assert bc_module.fetch_release_assets(get_json=get) == [{"name": "a.png", "download_count": 5}]

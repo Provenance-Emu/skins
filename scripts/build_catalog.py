@@ -95,9 +95,20 @@ def _api_headers(url: str, env=None) -> dict[str, str]:
     return headers
 
 
+class _KeepTokenOnGitHub(urllib.request.HTTPRedirectHandler):
+    """urllib repeats every header on a redirect. The token must not follow one off api.github.com."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        new = super().redirect_request(req, fp, code, msg, headers, newurl)
+        if new is not None and not newurl.startswith("https://api.github.com/"):
+            new.headers.pop("Authorization", None)
+            new.unredirected_hdrs.pop("Authorization", None)
+        return new
+
+
 def _get_json(url: str):
     req = urllib.request.Request(url, headers=_api_headers(url))
-    with urllib.request.urlopen(req, timeout=10) as resp:
+    with urllib.request.build_opener(_KeepTokenOnGitHub).open(req, timeout=10) as resp:
         return json.loads(resp.read().decode())
 
 
