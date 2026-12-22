@@ -94,9 +94,12 @@ def notify():
     else:
         raise RuntimeError("Live proof or sitemap is stale. Retry after Pages finishes.")
     for start in range(0, len(changed), 10000):
-        body = json.dumps(dict(host=HOST, key=KEY, urlList=changed[start:start + 10000])).encode()
+        body = json.dumps(dict(host=HOST, key=KEY, keyLocation=BASE + KEY + ".txt",
+                               urlList=changed[start:start + 10000])).encode()
+        # urllib's default "Python-urllib" agent is commonly rejected with 403.
         req = Request("https://api.indexnow.org/indexnow", data=body,
-                      headers={"Content-Type": "application/json; charset=utf-8"})
+                      headers={"Content-Type": "application/json; charset=utf-8",
+                               "User-Agent": "SitePublishCheck/1.0"})
         for attempt in range(4):
             try:
                 with urlopen(req, timeout=40) as res:
@@ -106,6 +109,8 @@ def notify():
                 break
             except OSError as exc:
                 if isinstance(exc, HTTPError) and exc.code < 500 and exc.code not in (408, 429):
+                    # Show why IndexNow refused (it explains key/host problems in the body).
+                    print("IndexNow HTTP", exc.code, exc.read(500).decode("utf-8", "replace"))
                     raise
                 if attempt == 3:
                     raise
