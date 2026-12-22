@@ -41,6 +41,7 @@ on:
       - "scripts/assets/**"
       - "scripts/build_site.sh"
       - "scripts/publish_site.sh"
+      - ".github/indexnow.py"
       - ".github/workflows/build-catalog.yml"
   workflow_dispatch:
     inputs:
