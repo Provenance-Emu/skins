@@ -128,7 +128,7 @@ jobs:
           exit "${PIPESTATUS[0]}"
 
   notify-failure:
-    needs: [build, link-check]
+    needs: [build, link-check, indexnow]
     if: failure()
     runs-on: ubuntu-latest
     permissions:

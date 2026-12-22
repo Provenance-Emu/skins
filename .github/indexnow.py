@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 import time
 import xml.etree.ElementTree as ET
+from urllib.error import HTTPError
 from urllib.parse import unquote, urlsplit
 from urllib.request import Request, urlopen
 
@@ -49,7 +50,17 @@ def build(root):
             path = path.with_suffix(".html")
         if not path.is_file() or not path.resolve().is_relative_to(root.resolve()) or not path.stat().st_size:
             raise ValueError("Missing or empty page: " + url)
-        pages[url] = hashlib.sha256(path.read_bytes()).hexdigest()
+        fingerprint = hashlib.sha256(path.read_bytes())
+        # These pages load their primary content from JSON after rendering.
+        if url == BASE:
+            for name in ("catalog.min.json", "featured.json", "creators.json"):
+                data = root / name
+                if data.exists() or name == "catalog.min.json":
+                    fingerprint.update(name.encode())
+                    fingerprint.update(hashlib.sha256(data.read_bytes()).digest())
+        elif path.parent == root / "l":
+            fingerprint.update((root / "lines" / (path.stem + ".json")).read_bytes())
+        pages[url] = fingerprint.hexdigest()
     print("Validated", len(pages), "pages")
     (root / (KEY + ".txt")).write_text(KEY + "\n")
     (root / "indexnow-version.txt").write_text(identity(pages))
@@ -86,10 +97,19 @@ def notify():
         body = json.dumps(dict(host=HOST, key=KEY, urlList=changed[start:start + 10000])).encode()
         req = Request("https://api.indexnow.org/indexnow", data=body,
                       headers={"Content-Type": "application/json; charset=utf-8"})
-        with urlopen(req, timeout=40) as res:
-            print("IndexNow HTTP", res.status)
-            if res.status not in (200, 202):
-                raise RuntimeError("IndexNow declined the submission")
+        for attempt in range(4):
+            try:
+                with urlopen(req, timeout=40) as res:
+                    print("IndexNow HTTP", res.status)
+                    if res.status not in (200, 202):
+                        raise RuntimeError("IndexNow declined the submission")
+                break
+            except OSError as exc:
+                if isinstance(exc, HTTPError) and exc.code < 500 and exc.code not in (408, 429):
+                    raise
+                if attempt == 3:
+                    raise
+                time.sleep(15 * 2 ** attempt)
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps(current, sort_keys=True))
 
