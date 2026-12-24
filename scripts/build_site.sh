@@ -15,6 +15,14 @@ python3 scripts/generate_share_cards.py
 
 python3 scripts/generate_system_pages.py
 python3 scripts/generate_author_pages.py
+# Refresh once per publication attempt, including after a rejected push.
+# Both page and sitemap generation read the exact same release snapshot.
+if [[ "${REFRESH_SKIN_DIGESTS:-}" == "true" ]]; then
+  export SKIN_MIRROR_ASSETS="$RUNNER_TEMP/mirror.json"
+  mirror_id=$(gh api repos/Provenance-Emu/skins/releases/tags/mirror --jq '.id')
+  gh api --paginate "repos/Provenance-Emu/skins/releases/$mirror_id/assets?per_page=100" \
+    | jq -s '[.[][] | {browser_download_url, digest}]' > "$SKIN_MIRROR_ASSETS"
+fi
 python3 scripts/generate_skin_pages.py
 python3 scripts/generate_line_pages.py
 python3 scripts/generate_sitemap.py

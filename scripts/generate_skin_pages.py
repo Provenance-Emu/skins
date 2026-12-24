@@ -380,14 +380,18 @@ def main():
 
     SKIN_DIR.mkdir(parents=True, exist_ok=True)
     aliases = skin_canonicals.aliases(skins)
+    by_id = {skin["id"]: skin for skin in skins}
     keep, small, large = set(), 0, 0
     for s in skins:
         out = SKIN_DIR / f"{s['id']}.html"
-        if s["id"] in aliases:
-            html = migration_redirect_page(f"s/{aliases[s['id']]}.html")
-        else:
-            html = generate_skin_page(s, system_pages, author_pages, families.get(s.get("groupId"), ()),
-                                      line=lines_by_id.get(s.get("lineId")))
+        target = aliases.get(s["id"])
+        page = by_id[target] if target else s
+        html = generate_skin_page(page, system_pages, author_pages, families.get(page.get("groupId"), ()),
+                                  line=lines_by_id.get(page.get("lineId")))
+        if target:
+            # Preview crawlers may ignore refresh. Serve the destination's
+            # complete metadata and a functional fallback on the old URL.
+            html = html.replace("</head>", f'<meta http-equiv="refresh" content="0;url={target}.html">\n</head>', 1)
         if not out.exists() or out.read_text(encoding="utf-8") != html:
             out.write_text(html, encoding="utf-8")
         keep.add(out.name)

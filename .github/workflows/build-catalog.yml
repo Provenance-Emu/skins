@@ -84,16 +84,9 @@ jobs:
       - name: Install Pillow (share cards and image sizes in page tags)
         run: pip install Pillow
 
-      - name: Snapshot mirror digests for both generators
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh api repos/Provenance-Emu/skins/releases/tags/mirror \
-            --jq '[.assets[] | {browser_download_url, digest}]' > "$RUNNER_TEMP/mirror.json"
-          echo "SKIN_MIRROR_ASSETS=$RUNNER_TEMP/mirror.json" >> "$GITHUB_ENV"
-
       - name: Build and publish from the latest main (retry concurrent updates)
         env:
+          REFRESH_SKIN_DIGESTS: "true"
           ACCEPT_COUNT_JUMPS: ${{ inputs.accept_count_jumps }}
           # build_catalog.py reads every thumbnail release's assets for view counts: over a
           # hundred API pages, where a runner's shared address gets 60 an hour without a token.

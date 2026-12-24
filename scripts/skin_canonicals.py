@@ -7,6 +7,7 @@ from pathlib import Path
 
 from content_policy import is_mature
 from family_cards import listed
+from skin_schema import valid_skin_id
 
 
 def aliases(skins, assets=None):
@@ -20,7 +21,7 @@ def aliases(skins, assets=None):
     groups = defaultdict(set)
     for skin in listed(skins):
         sid = skin.get("id", "")
-        if not re.fullmatch(r"[0-9a-f]{16}", sid) or is_mature(skin):
+        if not valid_skin_id(sid) or is_mature(skin):
             continue
         digest = digests.get(skin.get("downloadURL"))
         if digest and re.fullmatch(r"sha256:[0-9a-f]{64}", digest):
