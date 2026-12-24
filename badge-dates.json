@@ -65,6 +65,7 @@
       "creator.dual-screen": "2026-11-06",
       "creator.family-builder": "2026-11-06",
       "creator.first-release": "2026-11-06",
+      "creator.reach.1": "2026-12-24",
       "creator.systems.3": "2026-11-06",
       "creator.systems.5": "2026-11-06"
     },
@@ -177,7 +178,8 @@
       "creator.reach.2": "2026-11-06"
     },
     "classicallybrok3n": {
-      "creator.first-release": "2026-11-06"
+      "creator.first-release": "2026-11-06",
+      "creator.reach.1": "2026-12-24"
     },
     "clearcasestudio": {
       "creator.dual-screen": "2026-11-06",
