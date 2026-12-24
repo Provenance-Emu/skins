@@ -32,6 +32,7 @@ from PIL import Image  # noqa: E402
 
 from family_cards import family_name, line_badge, listed, variant_label  # noqa: E402
 from content_policy import is_mature, report_link_html, split_mature  # noqa: E402
+import skin_canonicals  # noqa: E402
 import creator_pages  # noqa: E402
 import thumbnail_shards  # noqa: E402
 from generate_author_pages import build_nav, slugify as author_slug  # noqa: E402
@@ -378,11 +379,19 @@ def main():
         members.sort(key=lambda m: m.get("groupOrder", float("inf")))
 
     SKIN_DIR.mkdir(parents=True, exist_ok=True)
+    aliases = skin_canonicals.aliases(skins)
+    by_id = {skin["id"]: skin for skin in skins}
     keep, small, large = set(), 0, 0
     for s in skins:
         out = SKIN_DIR / f"{s['id']}.html"
-        html = generate_skin_page(s, system_pages, author_pages, families.get(s.get("groupId"), ()),
-                                  line=lines_by_id.get(s.get("lineId")))
+        target = aliases.get(s["id"])
+        page = by_id[target] if target else s
+        html = generate_skin_page(page, system_pages, author_pages, families.get(page.get("groupId"), ()),
+                                  line=lines_by_id.get(page.get("lineId")))
+        if target:
+            # Preview crawlers may ignore refresh. Serve the destination's
+            # complete metadata and a functional fallback on the old URL.
+            html = html.replace("</head>", f'<meta http-equiv="refresh" content="0;url={target}.html">\n</head>', 1)
         if not out.exists() or out.read_text(encoding="utf-8") != html:
             out.write_text(html, encoding="utf-8")
         keep.add(out.name)

@@ -458,7 +458,7 @@ def validate_entry(entry: dict, catalog_ids: set = None) -> list[str]:
             errors.append(f"Missing required field: {f}")
 
     if "id" in entry:
-        if not re.fullmatch(r"[0-9a-f]{16}", entry["id"]):
+        if not valid_skin_id(entry["id"]):
             errors.append(f"id must be exactly 16 lowercase hex chars, got: {entry['id']!r}")
         if catalog_ids and entry["id"] in catalog_ids:
             errors.append(f"Duplicate id: {entry['id']}")
@@ -517,6 +517,10 @@ def validate_entry(entry: dict, catalog_ids: set = None) -> list[str]:
 # "Install all" never fetches the merged file with its sources.
 _HEX16 = re.compile(r"[0-9a-f]{16}")
 _HEX64 = re.compile(r"[0-9a-f]{64}")
+
+
+def valid_skin_id(value):
+    return isinstance(value, str) and _HEX16.fullmatch(value) is not None
 
 
 def validate_merge_fields(entry: dict) -> list[str]:
