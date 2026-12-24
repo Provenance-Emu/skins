@@ -34,6 +34,7 @@ on:
       - "scripts/generate_share_cards.py"
       - "scripts/generate_skin_pages.py"
       - "scripts/generate_sitemap.py"
+      - "scripts/skin_canonicals.py"
       - "scripts/generate_llms.py"
       - "scripts/check_links.py"
       - "scripts/generate_rss.py"
@@ -82,6 +83,14 @@ jobs:
 
       - name: Install Pillow (share cards and image sizes in page tags)
         run: pip install Pillow
+
+      - name: Snapshot mirror digests for both generators
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api repos/Provenance-Emu/skins/releases/tags/mirror \
+            --jq '[.assets[] | {browser_download_url, digest}]' > "$RUNNER_TEMP/mirror.json"
+          echo "SKIN_MIRROR_ASSETS=$RUNNER_TEMP/mirror.json" >> "$GITHUB_ENV"
 
       - name: Build and publish from the latest main (retry concurrent updates)
         env:

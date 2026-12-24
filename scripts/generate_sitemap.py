@@ -15,6 +15,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import skin_canonicals  # noqa: E402
 import creator_pages  # noqa: E402
 from family_cards import listed  # noqa: E402
 from content_policy import split_mature  # noqa: E402
@@ -209,9 +210,10 @@ def main():
         ))
 
     # Static per-skin pages (generate_skin_pages.py) — priority 0.6
+    aliases = skin_canonicals.aliases(skins)
     for skin in skins:
         skin_id = skin.get("id")
-        if not skin_id:
+        if not skin_id or skin_id in aliases:
             continue
         entries.append(url_entry(
             loc=BASE_URL + f"s/{skin_id}.html",
