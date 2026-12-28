@@ -1,0 +1,25 @@
+{
+  "author": "starvingartist",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.gbc",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": null,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "deltastyles:850",
+  "groupOrder": 1,
+  "name": "Delta x Manic [Game Boy] — dxm-gbc",
+  "downloadURL": "https://deltastyles.com/files/skins/850/dxm-gbc.deltaskin",
+  "systems": [
+    "gbc"
+  ],
+  "source": "deltastyles.com",
+  "variantLabel": "dxm-gbc",
+  "id": "85d9cdfaf90c1ff2"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.flash",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 449037,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "1c728780e59e983f",
+  "groupOrder": 2709,
+  "id": "fb64d97e318fa20a",
+  "name": "Arcade Flex Invisible Flash - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "unofficial"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/fb64d97e318fa20a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/FLASH_FLEX_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

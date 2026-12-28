@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.snes",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 473513,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "ea5f90e4aa6fb3dd",
+  "groupOrder": 2778,
+  "id": "61c0a4a0023c50a6",
+  "name": "Arcade Flex Invisible SNES - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "snes"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/61c0a4a0023c50a6.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/SNES-FLEX-Nightfall-Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

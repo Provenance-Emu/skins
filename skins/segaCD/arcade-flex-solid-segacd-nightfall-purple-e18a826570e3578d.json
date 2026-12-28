@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.mcd",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 605456,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "ba29c6cd66c118c0",
+  "groupOrder": 2770,
+  "id": "e18a826570e3578d",
+  "name": "Arcade Flex Solid SegaCD - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "segaCD"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e18a826570e3578d.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/SegaCD_Flex_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ps2",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 663736,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "05201d3ca0e81b84",
+  "groupOrder": 2762,
+  "id": "8371193f9db14313",
+  "name": "Arcade Flex Solid PS2 - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "unofficial"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/8371193f9db14313.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/PS2-Flex-Nightfall-Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

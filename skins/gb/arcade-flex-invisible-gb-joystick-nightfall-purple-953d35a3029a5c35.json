@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.gb",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 316584,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "dd25a676feb77de0",
+  "groupOrder": 2730,
+  "id": "953d35a3029a5c35",
+  "name": "Arcade Flex Invisible GB Joystick - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "gb"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/953d35a3029a5c35.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/GameBoy_FLEX_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

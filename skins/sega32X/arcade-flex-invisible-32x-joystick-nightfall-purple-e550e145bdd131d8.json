@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.32x",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 580133,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "0b13cd979fb4da61",
+  "groupOrder": 2688,
+  "id": "e550e145bdd131d8",
+  "name": "Arcade Flex Invisible 32X Joystick - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "sega32X"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e550e145bdd131d8.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/32X_Flex_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

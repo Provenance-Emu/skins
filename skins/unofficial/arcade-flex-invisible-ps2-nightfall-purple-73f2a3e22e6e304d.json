@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.ps2",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 648100,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "05201d3ca0e81b84",
+  "groupOrder": 2760,
+  "id": "73f2a3e22e6e304d",
+  "name": "Arcade Flex Invisible PS2 - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "unofficial"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/73f2a3e22e6e304d.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/PS2-Flex-Nightfall-Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

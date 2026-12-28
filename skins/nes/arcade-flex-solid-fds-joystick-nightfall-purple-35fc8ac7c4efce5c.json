@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.fds",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 336972,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "f62de3f393109e2f",
+  "groupOrder": 2705,
+  "id": "35fc8ac7c4efce5c",
+  "name": "Arcade Flex Solid FDS Joystick - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "nes"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/35fc8ac7c4efce5c.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/Famicom_Disc_System_FLEX_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

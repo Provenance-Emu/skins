@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.vb",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 360988,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "40594d894d153c36",
+  "groupOrder": 2785,
+  "id": "f235eee80f00b4b4",
+  "name": "Arcade Flex Solid VB - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "virtualBoy"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/f235eee80f00b4b4.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/Virtual-Boy-FLEX-Nightfall-Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

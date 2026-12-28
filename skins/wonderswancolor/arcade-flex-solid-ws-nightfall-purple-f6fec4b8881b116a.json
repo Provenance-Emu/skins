@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.wsc",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 609961,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "fb63629e33295551",
+  "groupOrder": 2790,
+  "id": "f6fec4b8881b116a",
+  "name": "Arcade Flex Solid WS - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "wonderswancolor"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/f6fec4b8881b116a.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/WonderSwan_FLEX_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

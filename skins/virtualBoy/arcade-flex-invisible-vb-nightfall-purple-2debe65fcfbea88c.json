@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.vb",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 352410,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "40594d894d153c36",
+  "groupOrder": 2784,
+  "id": "2debe65fcfbea88c",
+  "name": "Arcade Flex Invisible VB - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "virtualBoy"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2debe65fcfbea88c.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/Virtual-Boy-FLEX-Nightfall-Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.snes",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 475762,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "ea5f90e4aa6fb3dd",
+  "groupOrder": 2781,
+  "id": "dea6163aeb4abd9e",
+  "name": "Arcade Flex SNES Joystick - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "snes"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/dea6163aeb4abd9e.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/SNES-FLEX-Nightfall-Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

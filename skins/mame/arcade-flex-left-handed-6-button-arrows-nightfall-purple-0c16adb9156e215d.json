@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 1750547,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "85ca381b92b724a0",
+  "groupOrder": 5099,
+  "id": "0c16adb9156e215d",
+  "name": "Arcade Flex Left-Handed 6-Button Arrows - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "systems": [
+    "mame"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0c16adb9156e215d.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/Starter-Packs/Starter_Pack_Left-Hand_MAME_Flex_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

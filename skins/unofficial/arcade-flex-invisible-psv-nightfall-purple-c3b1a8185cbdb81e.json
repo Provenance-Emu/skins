@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.psv",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 562517,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "41a9caa9cccd1c93",
+  "groupOrder": 2763,
+  "id": "c3b1a8185cbdb81e",
+  "name": "Arcade Flex Invisible PSV - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "unofficial"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/c3b1a8185cbdb81e.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/PSV_Flex_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}

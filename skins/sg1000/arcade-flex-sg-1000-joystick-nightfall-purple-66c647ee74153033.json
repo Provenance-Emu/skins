@@ -1,0 +1,33 @@
+{
+  "author": "TheMameKing",
+  "gameTypeIdentifier": "public.aoshuang.game.sg1000",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [
+    "ipad",
+    "ipad-landscape",
+    "ipad-portrait",
+    "iphone",
+    "iphone-landscape",
+    "iphone-portrait"
+  ],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": 309961,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "ebf819a1ae5bc1d2",
+  "groupOrder": 2775,
+  "id": "66c647ee74153033",
+  "name": "Arcade Flex SG-1000 Joystick - Nightfall Purple",
+  "source": "TheMameKing/manic-emu-console-skins",
+  "systems": [
+    "sg1000"
+  ],
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/66c647ee74153033.manicskin",
+  "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/SG-1000_FLEX_Nightfall_Purple.zip",
+  "variantLabel": "Nightfall Purple"
+}
