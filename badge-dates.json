@@ -430,6 +430,9 @@
       "creator.first-release": "2026-11-06",
       "creator.reach.1": "2026-12-01"
     },
+    "lamwaunga": {
+      "creator.first-release": "2026-12-28"
+    },
     "lancelotlac": {
       "creator.dual-screen": "2026-11-06",
       "creator.family-builder": "2026-11-06",
@@ -492,6 +495,9 @@
       "creator.dual-screen": "2026-11-06",
       "creator.first-release": "2026-11-06",
       "creator.reach.1": "2026-11-06"
+    },
+    "mcen33": {
+      "creator.first-release": "2026-12-28"
     },
     "ml2486": {
       "creator.dual-screen": "2026-11-06",
@@ -621,6 +627,10 @@
       "creator.reach.1": "2026-11-06",
       "creator.systems.3": "2026-11-06"
     },
+    "roastedwhitebear": {
+      "creator.dual-screen": "2026-12-28",
+      "creator.first-release": "2026-12-28"
+    },
     "ross10201": {
       "creator.first-release": "2026-11-06"
     },
@@ -721,9 +731,11 @@
     },
     "themameking": {
       "creator.claimed": "2026-11-20",
+      "creator.dual-screen": "2026-12-28",
       "creator.family-builder": "2026-11-06",
       "creator.first-release": "2026-11-06",
       "creator.reach.1": "2026-11-20",
+      "creator.systems.10": "2026-12-28",
       "creator.systems.3": "2026-12-07",
       "creator.systems.5": "2026-12-07"
     },
@@ -755,6 +767,9 @@
       "creator.family-builder": "2026-11-06",
       "creator.first-release": "2026-11-06",
       "creator.reach.1": "2026-11-06"
+    },
+    "vind4893": {
+      "creator.first-release": "2026-12-28"
     },
     "vustom": {
       "creator.first-release": "2026-11-06",
@@ -793,6 +808,9 @@
       "creator.reach.1": "2026-11-06",
       "creator.reach.2": "2026-11-06"
     },
+    "yxngbizzy": {
+      "creator.first-release": "2026-12-28"
+    },
     "zachwf": {
       "creator.dual-screen": "2026-11-06",
       "creator.first-release": "2026-11-06"
@@ -800,6 +818,9 @@
     "zeskotzo-9575": {
       "creator.first-release": "2026-11-06",
       "creator.reach.1": "2026-11-06"
+    },
+    "zillasaurus": {
+      "creator.first-release": "2026-12-28"
     }
   }
 }
