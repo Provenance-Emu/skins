@@ -2,7 +2,7 @@
   "author": "starvingartist",
   "gameTypeIdentifier": "public.aoshuang.game.arcade",
   "version": null,
-  "thumbnailURL": null,
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/2be8c6e8bf4f91a1.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -20,5 +20,6 @@
     "mame"
   ],
   "source": "deltastyles.com",
-  "id": "2be8c6e8bf4f91a1"
+  "id": "2be8c6e8bf4f91a1",
+  "thumbnailRendererVersion": 1
 }

@@ -2,8 +2,12 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.arcade",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/0c16adb9156e215d.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/0c16adb9156e215d-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/0c16adb9156e215d-preview-003854ebb563.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/0c16adb9156e215d-preview-f860db191d32.png"
+  ],
   "tags": [],
   "deviceSupport": [
     "ipad",
@@ -29,5 +33,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0c16adb9156e215d.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/Starter-Packs/Starter_Pack_Left-Hand_MAME_Flex_Nightfall_Purple.zip",
-  "variantLabel": "Nightfall Purple"
+  "variantLabel": "Nightfall Purple",
+  "thumbnailRendererVersion": 1
 }

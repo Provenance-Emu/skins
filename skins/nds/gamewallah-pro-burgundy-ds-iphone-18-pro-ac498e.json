@@ -2,8 +2,10 @@
   "author": "naiem",
   "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/ac498ebd7e7316db.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/ac498ebd7e7316db-landscape.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -22,5 +24,6 @@
   "source": "deltastyles.com",
   "variantLabel": "GameWallah Pro · Burgundy (DS, iPhone 18 Pro)",
   "id": "ac498ebd7e7316db",
-  "originalURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip"
+  "originalURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip",
+  "thumbnailRendererVersion": 1
 }

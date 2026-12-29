@@ -2,8 +2,12 @@
   "author": "starvingartist",
   "gameTypeIdentifier": "com.rileytestut.delta.game.gbc",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/85d9cdfaf90c1ff2.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/85d9cdfaf90c1ff2-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/85d9cdfaf90c1ff2-preview-0d27a8474aa4.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/85d9cdfaf90c1ff2-preview-3b1b57ba277d.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -21,5 +25,6 @@
   ],
   "source": "deltastyles.com",
   "variantLabel": "dxm-gbc",
-  "id": "85d9cdfaf90c1ff2"
+  "id": "85d9cdfaf90c1ff2",
+  "thumbnailRendererVersion": 1
 }

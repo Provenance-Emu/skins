@@ -2,8 +2,14 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.gba",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/24dea16133a54f0a.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/24dea16133a54f0a-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/24dea16133a54f0a-preview-79dd984f558f.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/24dea16133a54f0a-preview-6658d499539a.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/24dea16133a54f0a-preview-175fecd51153.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/24dea16133a54f0a-preview-ad0a02b7f001.png"
+  ],
   "tags": [],
   "deviceSupport": [
     "ipad",
@@ -29,5 +35,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/24dea16133a54f0a.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/GameBoyAdvance_FLEX_Nightfall_Purple.zip",
-  "variantLabel": "Nightfall Purple"
+  "variantLabel": "Nightfall Purple",
+  "thumbnailRendererVersion": 1
 }

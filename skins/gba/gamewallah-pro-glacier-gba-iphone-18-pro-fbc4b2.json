@@ -2,8 +2,10 @@
   "author": "naiem",
   "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/fbc4b2cafa4e040d.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/fbc4b2cafa4e040d-landscape.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -22,5 +24,6 @@
   "source": "deltastyles.com",
   "variantLabel": "GameWallah Pro · Glacier (GBA, iPhone 18 Pro)",
   "id": "fbc4b2cafa4e040d",
-  "originalURL": "https://deltastyles.com/files/skins/803/GameWallah%20Pro%20-%20GBA%20iPhone%2018%20Pro.zip"
+  "originalURL": "https://deltastyles.com/files/skins/803/GameWallah%20Pro%20-%20GBA%20iPhone%2018%20Pro.zip",
+  "thumbnailRendererVersion": 1
 }

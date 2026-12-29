@@ -2,8 +2,14 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.pce",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4995d6a765ef10e6.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4995d6a765ef10e6-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4995d6a765ef10e6-preview-c2fa9cdb357b.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4995d6a765ef10e6-preview-8f59c57e71ec.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4995d6a765ef10e6-preview-b137a66e9433.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4995d6a765ef10e6-preview-2f83c70974e2.png"
+  ],
   "tags": [],
   "deviceSupport": [
     "ipad",
@@ -29,5 +35,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/4995d6a765ef10e6.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/PCE_TurboGrafx-16_FLEX_Nightfall_Purple.zip",
-  "variantLabel": "Nightfall Purple"
+  "variantLabel": "Nightfall Purple",
+  "thumbnailRendererVersion": 1
 }

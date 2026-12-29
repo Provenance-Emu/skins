@@ -2,8 +2,10 @@
   "author": "naiem",
   "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4059687c81a55fbe.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/4059687c81a55fbe-preview-267d9266a8a9.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -22,5 +24,6 @@
   "source": "deltastyles.com",
   "variantLabel": "GameWallah Pro · Red Nostalgia Red (GBA)",
   "id": "4059687c81a55fbe",
-  "originalURL": "https://deltastyles.com/files/skins/805/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20iPhone%20Duo.zip"
+  "originalURL": "https://deltastyles.com/files/skins/805/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20iPhone%20Duo.zip",
+  "thumbnailRendererVersion": 1
 }

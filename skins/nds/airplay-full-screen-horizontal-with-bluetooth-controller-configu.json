@@ -2,8 +2,12 @@
   "author": "Mcen33",
   "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/d04735d8d4e48578.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/d04735d8d4e48578-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/d04735d8d4e48578-preview-3db0ce9a7833.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/d04735d8d4e48578-preview-094a6275ac7a.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -22,5 +26,6 @@
   "source": "deltastyles.com",
   "variantLabel": "Coleman DS Phone Companion Updated",
   "id": "d04735d8d4e48578",
-  "originalURL": "https://deltastyles.com/files/skins/857/Coleman_DS_Phone_Companion%20Updated.zip"
+  "originalURL": "https://deltastyles.com/files/skins/857/Coleman_DS_Phone_Companion%20Updated.zip",
+  "thumbnailRendererVersion": 1
 }

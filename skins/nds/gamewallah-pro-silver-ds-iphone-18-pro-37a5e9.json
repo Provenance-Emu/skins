@@ -2,8 +2,10 @@
   "author": "naiem",
   "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/37a5e9bad8d93538.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/37a5e9bad8d93538-landscape.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -22,5 +24,6 @@
   "source": "deltastyles.com",
   "variantLabel": "GameWallah Pro · Silver (DS, iPhone 18 Pro)",
   "id": "37a5e9bad8d93538",
-  "originalURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip"
+  "originalURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip",
+  "thumbnailRendererVersion": 1
 }

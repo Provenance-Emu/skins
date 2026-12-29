@@ -2,8 +2,14 @@
   "author": "TheMameKing",
   "gameTypeIdentifier": "public.aoshuang.game.ps2",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/8371193f9db14313.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/8371193f9db14313-landscape.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/8371193f9db14313-preview-12547433d14f.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/8371193f9db14313-preview-894668ffaed3.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/8371193f9db14313-preview-780862409335.png",
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/8371193f9db14313-preview-ce9967bfcf17.png"
+  ],
   "tags": [],
   "deviceSupport": [
     "ipad",
@@ -29,5 +35,6 @@
   ],
   "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/8371193f9db14313.manicskin",
   "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/PS2-Flex-Nightfall-Purple.zip",
-  "variantLabel": "Nightfall Purple"
+  "variantLabel": "Nightfall Purple",
+  "thumbnailRendererVersion": 1
 }

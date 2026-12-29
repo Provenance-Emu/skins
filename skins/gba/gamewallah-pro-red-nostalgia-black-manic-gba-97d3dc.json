@@ -2,8 +2,10 @@
   "author": "naiem",
   "gameTypeIdentifier": "public.aoshuang.game.gba",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/97d3dc1c82714df3.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/97d3dc1c82714df3-preview-8e8df022bd63.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -22,5 +24,6 @@
   "source": "deltastyles.com",
   "variantLabel": "GameWallah Pro · Red Nostalgia Black (Manic, GBA)",
   "id": "97d3dc1c82714df3",
-  "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20Manic%20EMU.zip"
+  "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20Manic%20EMU.zip",
+  "thumbnailRendererVersion": 1
 }

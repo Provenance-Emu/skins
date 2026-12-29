@@ -2,8 +2,10 @@
   "author": "Vind4893",
   "gameTypeIdentifier": "public.aoshuang.game.psv",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/28c75ded74ef0091.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/28c75ded74ef0091-landscape.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -21,5 +23,6 @@
   ],
   "source": "deltastyles.com",
   "id": "28c75ded74ef0091",
-  "originalURL": "https://deltastyles.com/files/skins/862/Vita_AMOLED_Backlit_v2.zip"
+  "originalURL": "https://deltastyles.com/files/skins/862/Vita_AMOLED_Backlit_v2.zip",
+  "thumbnailRendererVersion": 1
 }

@@ -2,7 +2,7 @@
   "author": "naiem",
   "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
   "version": null,
-  "thumbnailURL": null,
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/7a7a5bc1a0b32b8c.png",
   "screenshotURLs": [],
   "tags": [],
   "deviceSupport": [],
@@ -22,5 +22,6 @@
   "source": "deltastyles.com",
   "variantLabel": "GameWallah Pro · Red Nostalgia Red (DS, Outside Side Buttons)",
   "id": "7a7a5bc1a0b32b8c",
-  "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20DS%20iPhone%20Duo%20Delta%20Emu%20.zip"
+  "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20DS%20iPhone%20Duo%20Delta%20Emu%20.zip",
+  "thumbnailRendererVersion": 1
 }

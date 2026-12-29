@@ -2,8 +2,10 @@
   "author": "YxngBizzy",
   "gameTypeIdentifier": "public.aoshuang.game.psp",
   "version": null,
-  "thumbnailURL": null,
-  "screenshotURLs": [],
+  "thumbnailURL": "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e4cab02c3013b969.png",
+  "screenshotURLs": [
+    "https://raw.githubusercontent.com/Provenance-Emu/skins/main/thumbnails/e4cab02c3013b969-landscape.png"
+  ],
   "tags": [],
   "deviceSupport": [],
   "downloadCount": null,
@@ -20,5 +22,6 @@
     "psp"
   ],
   "source": "deltastyles.com",
-  "id": "e4cab02c3013b969"
+  "id": "e4cab02c3013b969",
+  "thumbnailRendererVersion": 1
 }
