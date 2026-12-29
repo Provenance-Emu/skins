@@ -4,8 +4,40 @@
     <title>EmuSkins</title>
     <link>https://emuskins.com/</link>
     <description>Latest community controller skins for Provenance, iCube, iFly, Delta and Manic EMU</description>
-    <lastBuildDate>Mon, 28 Dec 2026 12:06:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:28:57 +0000</lastBuildDate>
     <atom:link href="https://emuskins.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+        <title>Arcade Flex 6-Button Arrows — All variants</title>
+        <link>https://emuskins.com/s/456e144bba907bd6.html</link>
+        <description>Author: TheMameKing | Systems: mame</description>
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/456e144bba907bd6.html</guid>
+
+    </item>
+    <item>
+        <title>Arcade Flex Invisible VB — All variants</title>
+        <link>https://emuskins.com/s/46cd8ce854de70b1.html</link>
+        <description>Author: TheMameKing | Systems: virtualBoy</description>
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/46cd8ce854de70b1.html</guid>
+
+    </item>
+    <item>
+        <title>Arcade Flex Left-Handed 6-Button Arrows — All variants</title>
+        <link>https://emuskins.com/s/215ac8fd61092f54.html</link>
+        <description>Author: TheMameKing | Systems: mame</description>
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/215ac8fd61092f54.html</guid>
+
+    </item>
+    <item>
+        <title>GameWallah Pro · Red Nostalgia Red (Manic, GBA)</title>
+        <link>https://emuskins.com/s/a29129d2dc05c49a.html</link>
+        <description>Author: naiem | Systems: gba</description>
+        <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="true">https://emuskins.com/s/a29129d2dc05c49a.html</guid>
+
+    </item>
     <item>
         <title>Arcade Flex 32X - Nightfall Purple</title>
         <link>https://emuskins.com/s/303f990e03e2e40f.html</link>
@@ -132,38 +164,6 @@
         <description>Author: TheMameKing | Systems: gba</description>
         <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
         <guid isPermaLink="true">https://emuskins.com/s/d93dbe145e323a94.html</guid>
-
-    </item>
-    <item>
-        <title>Arcade Flex GBC - Nightfall Purple</title>
-        <link>https://emuskins.com/s/6fb1405ed9fdbf69.html</link>
-        <description>Author: TheMameKing | Systems: gbc</description>
-        <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/6fb1405ed9fdbf69.html</guid>
-
-    </item>
-    <item>
-        <title>Arcade Flex GBC Joystick - Nightfall Purple</title>
-        <link>https://emuskins.com/s/bcd4eb560b342e8f.html</link>
-        <description>Author: TheMameKing | Systems: gbc</description>
-        <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/bcd4eb560b342e8f.html</guid>
-
-    </item>
-    <item>
-        <title>Arcade Flex GG - Nightfall Purple</title>
-        <link>https://emuskins.com/s/323aec4e2412bed9.html</link>
-        <description>Author: TheMameKing | Systems: gamegear</description>
-        <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/323aec4e2412bed9.html</guid>
-
-    </item>
-    <item>
-        <title>Arcade Flex GG Joystick - Nightfall Purple</title>
-        <link>https://emuskins.com/s/e34c3f72b20f8f08.html</link>
-        <description>Author: TheMameKing | Systems: gamegear</description>
-        <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="true">https://emuskins.com/s/e34c3f72b20f8f08.html</guid>
 
     </item>
   </channel>

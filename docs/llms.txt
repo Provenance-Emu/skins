@@ -1,14 +1,14 @@
 # EmuSkins
 
-> Free, community-made controller skins (.deltaskin and .manicskin) for iPhone and iPad emulators: Provenance, iCube, iFly, Delta and Manic EMU. 9561 skins across 28 systems, each linking to its creator's own download.
+> Free, community-made controller skins (.deltaskin and .manicskin) for iPhone and iPad emulators: Provenance, iCube, iFly, Delta and Manic EMU. 9573 skins across 28 systems, each linking to its creator's own download.
 
 EmuSkins is run by the Provenance team (https://provenance-emu.com). Skins are indexed from creators' own repositories and sites; the catalog source is https://github.com/Provenance-Emu/skins. Every skin has a page at https://emuskins.com/s/<id>.html, listed in https://emuskins.com/sitemap.xml.
 
 ## Browse
 
 - [EmuSkins — Free Controller Skins for iPhone and iPad Emulators](https://emuskins.com/): Hundreds of free, community-made controller skins for iPhone and iPad emulators: Provenance, iCube, iFly, Delta and Manic EMU. SNES, PlayStation, N64, GBA, GameCube, Dreamcast and 30+ more systems.
-- [All Systems — Free Emulator Skins for iPhone and iPad | EmuSkins](https://emuskins.com/systems/): Browse 26 retro gaming systems with 9545 free controller skins for Provenance, iCube, iFly, Delta and Manic EMU. SNES, N64, PlayStation, GBA, Dreamcast and more, for iPhone and iPad.
-- [Skin Contributors — Free Emulator Skins for iPhone and iPad | EmuSkins](https://emuskins.com/authors/): 163 community artists have made 9547 free controller skins for Provenance, iCube, iFly, Delta and Manic EMU.
+- [All Systems — Free Emulator Skins for iPhone and iPad | EmuSkins](https://emuskins.com/systems/): Browse 26 retro gaming systems with 9557 free controller skins for Provenance, iCube, iFly, Delta and Manic EMU. SNES, N64, PlayStation, GBA, Dreamcast and more, for iPhone and iPad.
+- [Skin Contributors — Free Emulator Skins for iPhone and iPad | EmuSkins](https://emuskins.com/authors/): 163 community artists have made 9559 free controller skins for Provenance, iCube, iFly, Delta and Manic EMU.
 
 ## Make and submit skins
 
@@ -32,15 +32,15 @@ EmuSkins is run by the Provenance team (https://provenance-emu.com). Skins are i
 - [GameCube Skins — 6 Free Downloads | EmuSkins](https://emuskins.com/systems/gamecube.html): Download 6 free GameCube controller skins for iCube, Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [Game Gear Skins — 8 Free Downloads | EmuSkins](https://emuskins.com/systems/gamegear.html): Download 8 free Game Gear controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [Game Boy Skins — 6 Free Downloads | EmuSkins](https://emuskins.com/systems/gb.html): Download 6 free Game Boy controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
-- [Game Boy Advance Skins — 357 Free Downloads | EmuSkins](https://emuskins.com/systems/gba.html): Download 357 free Game Boy Advance controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Game Boy Advance Skins — 361 Free Downloads | EmuSkins](https://emuskins.com/systems/gba.html): Download 361 free Game Boy Advance controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [Game Boy Color Skins — 224 Free Downloads | EmuSkins](https://emuskins.com/systems/gbc.html): Download 224 free Game Boy Color controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [Sega Genesis Skins — 2375 Free Downloads | EmuSkins](https://emuskins.com/systems/genesis.html): Download 2375 free Sega Genesis controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [Atari Jaguar Skins — 8 Free Downloads | EmuSkins](https://emuskins.com/systems/jaguar.html): Download 8 free Atari Jaguar controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [Atari Lynx Skins — 3 Free Downloads | EmuSkins](https://emuskins.com/systems/lynx.html): Download 3 free Atari Lynx controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
-- [MAME Skins — 5209 Free Downloads | EmuSkins](https://emuskins.com/systems/mame.html): Download 5209 free MAME controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [MAME Skins — 5211 Free Downloads | EmuSkins](https://emuskins.com/systems/mame.html): Download 5211 free MAME controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [Master System Skins — 13 Free Downloads | EmuSkins](https://emuskins.com/systems/masterSystem.html): Download 13 free Master System controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [Nintendo 64 Skins — 122 Free Downloads | EmuSkins](https://emuskins.com/systems/n64.html): Download 122 free Nintendo 64 controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
-- [Nintendo DS Skins — 447 Free Downloads | EmuSkins](https://emuskins.com/systems/nds.html): Download 447 free Nintendo DS controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Nintendo DS Skins — 452 Free Downloads | EmuSkins](https://emuskins.com/systems/nds.html): Download 452 free Nintendo DS controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [NES Skins — 102 Free Downloads | EmuSkins](https://emuskins.com/systems/nes.html): Download 102 free NES controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [PC Engine / TurboGrafx-16 Skins — 11 Free Downloads | EmuSkins](https://emuskins.com/systems/pce.html): Download 11 free PC Engine / TurboGrafx-16 controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [PSP Skins — 80 Free Downloads | EmuSkins](https://emuskins.com/systems/psp.html): Download 80 free PSP controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
@@ -52,7 +52,7 @@ EmuSkins is run by the Provenance team (https://provenance-emu.com). Skins are i
 - [SNES Skins — 132 Free Downloads | EmuSkins](https://emuskins.com/systems/snes.html): Download 132 free SNES controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [Nintendo 3DS Skins — 109 Free Downloads | EmuSkins](https://emuskins.com/systems/threeDS.html): Download 109 free Nintendo 3DS controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [unofficial Skins — 18 Free Downloads | EmuSkins](https://emuskins.com/systems/unofficial.html): Download 18 free unofficial controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
-- [Virtual Boy Skins — 4 Free Downloads | EmuSkins](https://emuskins.com/systems/virtualBoy.html): Download 4 free Virtual Boy controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
+- [Virtual Boy Skins — 5 Free Downloads | EmuSkins](https://emuskins.com/systems/virtualBoy.html): Download 5 free Virtual Boy controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 - [WonderSwan Color Skins — 9 Free Downloads | EmuSkins](https://emuskins.com/systems/wonderswancolor.html): Download 9 free WonderSwan Color controller skins for Provenance and other iPhone and iPad emulators. Community-made designs for iPhone and iPad.
 
 ## Skin lines

@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "lastUpdated": "2026-12-28T12:04:57Z",
-  "totalSkins": 9561,
+  "lastUpdated": "2026-12-29T12:27:11Z",
+  "totalSkins": 9573,
   "heldDownloadURLHashes": [
     "016441375caa242e393f733b764eebbfff79bd5bed0f35f17a7773af3217bf46",
     "0191b0041bfab75a9af01d4d7f3d449eaf609b2e42fc69dc40fb54c0b885e7b3",
@@ -3637,7 +3637,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 847,
+      "downloadCount": 868,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -3669,7 +3669,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 358,
+      "downloadCount": 362,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -4462,7 +4462,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8e38bc76fe27afb8.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 1046,
+      "downloadCount": 1087,
       "variants": [
         {
           "kind": "theme",
@@ -4589,7 +4589,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e0a064de8b96955e-preview-b4ebb8b4e77a.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 1038,
+      "downloadCount": 1098,
       "variants": [
         {
           "kind": "alt",
@@ -4741,7 +4741,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 165,
+      "downloadCount": 180,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -4768,7 +4768,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 486,
+      "downloadCount": 488,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -4840,7 +4840,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a9c799ba8188de3d.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 687,
+      "downloadCount": 728,
       "variants": [
         {
           "kind": "theme",
@@ -5406,7 +5406,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1a958e6d26b6f993-preview-6c5ce1085d88.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 144,
+      "downloadCount": 160,
       "variants": [
         {
           "kind": "theme",
@@ -6183,7 +6183,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 404,
+      "downloadCount": 416,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -6508,7 +6508,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 162,
+      "downloadCount": 172,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -6644,7 +6644,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/89e2afb2c0b779b5.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 103,
+      "downloadCount": 115,
       "variants": [
         {
           "kind": "theme",
@@ -6881,7 +6881,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5f957733d98edfbc-preview-f1e002ef431d.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 88,
+      "downloadCount": 99,
       "variants": [
         {
           "kind": "theme",
@@ -6966,7 +6966,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 151,
+      "downloadCount": 160,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -7057,7 +7057,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 1029,
+      "downloadCount": 1036,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -7466,71 +7466,18 @@
       "fileSize": null,
       "submittedBy": null,
       "submittedAt": null,
-      "groupId": "deltastyles:805",
-      "groupOrder": 1,
-      "name": "GameWallah Pro - GBA [iPhone Duo] Red Nostalgia Special Edition | Liquid-Glass Energy Friendly Skins by Naiem — Game Wallah Pro Red Nostalgia - GBA i Phone Duo",
-      "downloadURL": "https://deltastyles.com/files/skins/805/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20iPhone%20Duo.zip",
-      "systems": [
-        "gba"
-      ],
-      "source": "deltastyles.com",
-      "variantLabel": "Game Wallah Pro Red Nostalgia - GBA i Phone Duo",
-      "id": "44e7495824247f17",
-      "addedAt": "2026-12-28",
-      "creator": "naiem"
-    },
-    {
-      "author": "naiem",
-      "gameTypeIdentifier": "public.aoshuang.game.gba",
-      "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
-      "tags": [],
-      "deviceSupport": [],
-      "downloadCount": null,
-      "rating": null,
-      "lastUpdated": null,
-      "fileSize": null,
-      "submittedBy": null,
-      "submittedAt": null,
-      "groupId": "deltastyles:806",
-      "groupOrder": 2,
-      "name": "GameWallah Pro - NDS [iPhone Duo] Red Nostalgia Special Edition | Liquid-Glass Energy Friendly Skins by Naiemv1.0 — Game Wallah Pro Red Nostalgia - GBA Manic EMU",
-      "downloadURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20Manic%20EMU.zip",
-      "systems": [
-        "gba"
-      ],
-      "source": "deltastyles.com",
-      "variantLabel": "Game Wallah Pro Red Nostalgia - GBA Manic EMU",
-      "id": "80de6205df6ee66d",
-      "addedAt": "2026-12-28",
-      "creator": "naiem"
-    },
-    {
-      "author": "naiem",
-      "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
-      "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
-      "tags": [],
-      "deviceSupport": [],
-      "downloadCount": null,
-      "rating": null,
-      "lastUpdated": null,
-      "fileSize": null,
-      "submittedBy": null,
-      "submittedAt": null,
       "groupId": "deltastyles:803",
-      "groupOrder": 1,
-      "name": "GameWallah Pro GBA for iPhone  Standard/Pro – Liquid Glass, Energy-Efficient OLED Skins — Game Wallah Pro - GBA i Phone 18 Pro",
-      "downloadURL": "https://deltastyles.com/files/skins/803/GameWallah%20Pro%20-%20GBA%20iPhone%2018%20Pro.zip",
+      "groupOrder": 2,
+      "name": "GameWallah Pro · Burgundy (GBA, iPhone 18 Pro)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/2096d7a78506f3a4.deltaskin",
       "systems": [
         "gba"
       ],
       "source": "deltastyles.com",
-      "variantLabel": "Game Wallah Pro - GBA i Phone 18 Pro",
-      "id": "39869f6187237f6d",
-      "addedAt": "2026-12-28",
+      "variantLabel": "GameWallah Pro · Burgundy (GBA, iPhone 18 Pro)",
+      "id": "2096d7a78506f3a4",
+      "originalURL": "https://deltastyles.com/files/skins/803/GameWallah%20Pro%20-%20GBA%20iPhone%2018%20Pro.zip",
+      "addedAt": "2026-04-02",
       "creator": "naiem"
     },
     {
@@ -7677,6 +7624,34 @@
       "author": "naiem",
       "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
       "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:803",
+      "groupOrder": 3,
+      "name": "GameWallah Pro · Glacier (GBA, iPhone 18 Pro)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/fbc4b2cafa4e040d.deltaskin",
+      "systems": [
+        "gba"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Glacier (GBA, iPhone 18 Pro)",
+      "id": "fbc4b2cafa4e040d",
+      "originalURL": "https://deltastyles.com/files/skins/803/GameWallah%20Pro%20-%20GBA%20iPhone%2018%20Pro.zip",
+      "addedAt": "2026-12-28",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
+      "version": null,
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-2/de218eaa6439eb16.png",
       "screenshotURLs": [],
       "tags": [],
@@ -7744,6 +7719,146 @@
       "originalURL": "https://deltastyles.com/files/skins/796/GameWallah%20Pro%20-%20GBA%20%5BManic%20EMU%5D.zip",
       "thumbnailRendererVersion": 1,
       "addedAt": "2026-11-09",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:805",
+      "groupOrder": 2,
+      "name": "GameWallah Pro · Red Nostalgia Black (GBA)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/c2e4621391765c14.deltaskin",
+      "systems": [
+        "gba"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Red Nostalgia Black (GBA)",
+      "id": "c2e4621391765c14",
+      "originalURL": "https://deltastyles.com/files/skins/805/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20iPhone%20Duo.zip",
+      "addedAt": "2026-04-02",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "public.aoshuang.game.gba",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:806",
+      "groupOrder": 2,
+      "name": "GameWallah Pro · Red Nostalgia Black (Manic, GBA)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/97d3dc1c82714df3.manicskin",
+      "systems": [
+        "gba"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Red Nostalgia Black (Manic, GBA)",
+      "id": "97d3dc1c82714df3",
+      "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20Manic%20EMU.zip",
+      "addedAt": "2026-12-28",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:805",
+      "groupOrder": 1,
+      "name": "GameWallah Pro · Red Nostalgia Red (GBA)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/4059687c81a55fbe.deltaskin",
+      "systems": [
+        "gba"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Red Nostalgia Red (GBA)",
+      "id": "4059687c81a55fbe",
+      "originalURL": "https://deltastyles.com/files/skins/805/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20iPhone%20Duo.zip",
+      "addedAt": "2026-12-28",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "public.aoshuang.game.gba",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:806",
+      "groupOrder": 1,
+      "name": "GameWallah Pro · Red Nostalgia Red (Manic, GBA)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/a29129d2dc05c49a.manicskin",
+      "systems": [
+        "gba"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Red Nostalgia Red (Manic, GBA)",
+      "id": "a29129d2dc05c49a",
+      "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20Manic%20EMU.zip",
+      "addedAt": "2026-12-29",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:803",
+      "groupOrder": 1,
+      "name": "GameWallah Pro · Silver (GBA, iPhone 18 Pro)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/c4373d87f0a14a42.deltaskin",
+      "systems": [
+        "gba"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Silver (GBA, iPhone 18 Pro)",
+      "id": "c4373d87f0a14a42",
+      "originalURL": "https://deltastyles.com/files/skins/803/GameWallah%20Pro%20-%20GBA%20iPhone%2018%20Pro.zip",
+      "addedAt": "2026-12-28",
       "creator": "naiem"
     },
     {
@@ -7968,7 +8083,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 1086,
+      "downloadCount": 1094,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -8242,7 +8357,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 213,
+      "downloadCount": 221,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -8762,7 +8877,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 176,
+      "downloadCount": 177,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -8840,7 +8955,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/aa21a010d5351758-preview-e3ffc4842e9f.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 79,
+      "downloadCount": 88,
       "variants": [
         {
           "kind": "theme",
@@ -10011,7 +10126,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/65a2a875203ea608-preview-62c00e9d7839.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 91,
+      "downloadCount": 100,
       "variants": [
         {
           "kind": "alt",
@@ -10110,7 +10225,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/02e548994fb78b55-preview-89c59c090a31.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 90,
+      "downloadCount": 99,
       "variants": [
         {
           "kind": "alt",
@@ -10221,7 +10336,10 @@
       "thumbnailURL": null,
       "screenshotURLs": [],
       "tags": [],
-      "deviceSupport": [],
+      "deviceSupport": [
+        "iphone",
+        "iphone-landscape"
+      ],
       "downloadCount": null,
       "rating": null,
       "lastUpdated": null,
@@ -10344,7 +10462,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 179,
+      "downloadCount": 185,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -10784,7 +10902,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f17e9db96514dd7a-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 71,
+      "downloadCount": 79,
       "variants": [
         {
           "kind": "theme",
@@ -10810,7 +10928,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 103,
+      "downloadCount": 109,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -10996,7 +11114,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 73,
+      "downloadCount": 79,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -11031,7 +11149,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 80,
+      "downloadCount": 86,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -11114,7 +11232,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b9653f9406d19c01-preview-ccaf89e27bd4.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 62,
+      "downloadCount": 69,
       "variants": [
         {
           "kind": "theme",
@@ -12007,7 +12125,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5d113dbd68789dd9-preview-304ed1dfc288.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 50,
+      "downloadCount": 60,
       "variants": [
         {
           "kind": "theme",
@@ -12570,7 +12688,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 125,
+      "downloadCount": 127,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -12906,7 +13024,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8ab3d4a8a27da889-preview-fee9a38bc3d2.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 51,
+      "downloadCount": 55,
       "variants": [
         {
           "kind": "alt",
@@ -13903,7 +14021,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/aaaa2a6fcb887342.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 60,
+      "downloadCount": 64,
       "variants": [
         {
           "kind": "theme",
@@ -14210,7 +14328,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 98,
+      "downloadCount": 100,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -14977,7 +15095,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 164,
+      "downloadCount": 168,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -15204,7 +15322,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 605,
+      "downloadCount": 607,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -15378,7 +15496,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 131,
+      "downloadCount": 134,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -15677,7 +15795,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 50,
+      "downloadCount": 52,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -15734,7 +15852,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 2096,
+      "downloadCount": 2119,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -15896,7 +16014,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/deb2676334626da6-preview-0d897954d3a1.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 979,
+      "downloadCount": 1027,
       "variants": [
         {
           "kind": "alt",
@@ -16591,7 +16709,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 192,
+      "downloadCount": 195,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -16903,7 +17021,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/9b858dd2f758f374-preview-e6ba3298dc3f.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 72,
+      "downloadCount": 78,
       "variants": [
         {
           "kind": "theme",
@@ -17201,7 +17319,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c1442300cdac4b2a.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 80,
+      "downloadCount": 85,
       "variants": [
         {
           "kind": "theme",
@@ -17261,7 +17379,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 209,
+      "downloadCount": 210,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -17563,7 +17681,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 112,
+      "downloadCount": 117,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -17592,7 +17710,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 282,
+      "downloadCount": 285,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -17726,7 +17844,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/57f7e2ce099c4538-preview-9558fe570e0b.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 59,
+      "downloadCount": 64,
       "variants": [
         {
           "kind": "alt",
@@ -17780,7 +17898,14 @@
       "thumbnailURL": null,
       "screenshotURLs": [],
       "tags": [],
-      "deviceSupport": [],
+      "deviceSupport": [
+        "ipad",
+        "ipad-landscape",
+        "ipad-portrait",
+        "iphone",
+        "iphone-landscape",
+        "iphone-portrait"
+      ],
       "downloadCount": null,
       "rating": null,
       "lastUpdated": null,
@@ -18544,7 +18669,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 133,
+      "downloadCount": 136,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -19301,7 +19426,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b1aeb27547849647-preview-f2294c2e1296.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 55,
+      "downloadCount": 59,
       "variants": [
         {
           "kind": "alt",
@@ -19330,7 +19455,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 114,
+      "downloadCount": 116,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -19426,7 +19551,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 118,
+      "downloadCount": 122,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -19516,7 +19641,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 83,
+      "downloadCount": 85,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -19908,7 +20033,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 94,
+      "downloadCount": 97,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -20085,7 +20210,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 141,
+      "downloadCount": 142,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -20818,7 +20943,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 75,
+      "downloadCount": 76,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -21576,7 +21701,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 91,
+      "downloadCount": 93,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -21726,7 +21851,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 56,
+      "downloadCount": 57,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -21944,7 +22069,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 84,
+      "downloadCount": 86,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -22004,7 +22129,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 66,
+      "downloadCount": 68,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -22786,7 +22911,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 122,
+      "downloadCount": 125,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -26298,7 +26423,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3fbfb743cd5b4bd5-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 487,
+      "downloadCount": 507,
       "variants": [
         {
           "kind": "theme",
@@ -26458,7 +26583,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c09e916ee49be59d-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 514,
+      "downloadCount": 536,
       "variants": [
         {
           "kind": "theme",
@@ -26618,7 +26743,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/3c9122ce29b122fd-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 553,
+      "downloadCount": 575,
       "variants": [
         {
           "kind": "theme",
@@ -28318,7 +28443,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/63e0e818acafa39b-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 447,
+      "downloadCount": 467,
       "variants": [
         {
           "kind": "theme",
@@ -28478,7 +28603,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/d3a3bdd08bd86879-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 462,
+      "downloadCount": 483,
       "variants": [
         {
           "kind": "theme",
@@ -28638,7 +28763,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/4ff44877dabd75be-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 578,
+      "downloadCount": 601,
       "variants": [
         {
           "kind": "theme",
@@ -31108,7 +31233,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e37e21d82c8452e3-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 402,
+      "downloadCount": 421,
       "variants": [
         {
           "kind": "theme",
@@ -31268,7 +31393,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/99281c91e9d3436f-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 408,
+      "downloadCount": 428,
       "variants": [
         {
           "kind": "theme",
@@ -31428,7 +31553,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1ba6c9ce1b3a8660-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 379,
+      "downloadCount": 387,
       "variants": [
         {
           "kind": "theme",
@@ -33898,7 +34023,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/933820401d3b197d-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 305,
+      "downloadCount": 313,
       "variants": [
         {
           "kind": "theme",
@@ -34058,7 +34183,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8e1ac7c7de7568ee-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 310,
+      "downloadCount": 317,
       "variants": [
         {
           "kind": "theme",
@@ -34218,7 +34343,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/ee005e392e456fde-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 347,
+      "downloadCount": 355,
       "variants": [
         {
           "kind": "theme",
@@ -46698,7 +46823,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5ca287edfbe99b92-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 296,
+      "downloadCount": 313,
       "variants": [
         {
           "kind": "theme",
@@ -46858,7 +46983,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b0cbf3fcf80f6408-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 259,
+      "downloadCount": 265,
       "variants": [
         {
           "kind": "theme",
@@ -47018,7 +47143,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0342635722564d86-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 275,
+      "downloadCount": 280,
       "variants": [
         {
           "kind": "theme",
@@ -48718,7 +48843,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2e7339d9cc31cda2-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 243,
+      "downloadCount": 248,
       "variants": [
         {
           "kind": "theme",
@@ -48878,7 +49003,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0766006a895d2c8f-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 249,
+      "downloadCount": 253,
       "variants": [
         {
           "kind": "theme",
@@ -49038,7 +49163,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/1724a164c53580c7-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 280,
+      "downloadCount": 285,
       "variants": [
         {
           "kind": "theme",
@@ -51508,7 +51633,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2efd7c584dbe1792-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 214,
+      "downloadCount": 219,
       "variants": [
         {
           "kind": "theme",
@@ -51668,7 +51793,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/11a2696ac11f4062-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 220,
+      "downloadCount": 224,
       "variants": [
         {
           "kind": "theme",
@@ -51828,7 +51953,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5cc1723b1bbbac96-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 221,
+      "downloadCount": 225,
       "variants": [
         {
           "kind": "theme",
@@ -54298,7 +54423,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/d82fa71ab5f669c3-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 87,
+      "downloadCount": 90,
       "variants": [
         {
           "kind": "theme",
@@ -54458,7 +54583,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0669381615ec170d-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 204,
+      "downloadCount": 207,
       "variants": [
         {
           "kind": "theme",
@@ -54618,7 +54743,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/513418668fbe1825-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 212,
+      "downloadCount": 215,
       "variants": [
         {
           "kind": "theme",
@@ -65779,7 +65904,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/f0656d11db0a8231-preview-a4f43c65469e.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 93,
+      "downloadCount": 97,
       "variants": [
         {
           "kind": "theme",
@@ -67698,7 +67823,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/51375a756a59c960-preview-2300ad2217e5.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 93,
+      "downloadCount": 98,
       "variants": [
         {
           "kind": "theme",
@@ -69617,7 +69742,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8c88e17ad9674416-preview-a4f43c65469e.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 85,
+      "downloadCount": 90,
       "variants": [
         {
           "kind": "theme",
@@ -71536,7 +71661,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/7be71a59f866aa64-preview-2300ad2217e5.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 81,
+      "downloadCount": 85,
       "variants": [
         {
           "kind": "theme",
@@ -73234,7 +73359,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/08fc1be4a59981e2-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 78,
+      "downloadCount": 80,
       "variants": [
         {
           "kind": "theme",
@@ -74934,7 +75059,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/0e341dcc16e47406-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 76,
+      "downloadCount": 78,
       "variants": [
         {
           "kind": "theme",
@@ -76634,7 +76759,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8156c29f1fb0f2c7-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 72,
+      "downloadCount": 74,
       "variants": [
         {
           "kind": "theme",
@@ -78334,7 +78459,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2a2cf401590b8a20-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 68,
+      "downloadCount": 69,
       "variants": [
         {
           "kind": "theme",
@@ -80255,7 +80380,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/e4bcae43d81bb62a-preview-a4f43c65469e.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 68,
+      "downloadCount": 71,
       "variants": [
         {
           "kind": "theme",
@@ -82174,7 +82299,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8cac065eb1f7358a-preview-2300ad2217e5.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 67,
+      "downloadCount": 70,
       "variants": [
         {
           "kind": "theme",
@@ -85402,7 +85527,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/96da0b0f1bd272ee-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 60,
+      "downloadCount": 63,
       "variants": [
         {
           "kind": "theme",
@@ -85500,7 +85625,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/c5227e314f960e21-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 57,
+      "downloadCount": 60,
       "variants": [
         {
           "kind": "theme",
@@ -85600,7 +85725,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/530682d81cbd18be-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 61,
+      "downloadCount": 64,
       "variants": [
         {
           "kind": "theme",
@@ -85760,7 +85885,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/2793e1d60ff1c2a2-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 65,
+      "downloadCount": 67,
       "variants": [
         {
           "kind": "theme",
@@ -90528,7 +90653,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/632c915c5e090019-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 53,
+      "downloadCount": 55,
       "variants": [
         {
           "kind": "theme",
@@ -90618,7 +90743,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/83221a0256631328-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 54,
+      "downloadCount": 56,
       "variants": [
         {
           "kind": "theme",
@@ -90728,7 +90853,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/21f98a0c17a79c17-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 55,
+      "downloadCount": 57,
       "variants": [
         {
           "kind": "theme",
@@ -90888,7 +91013,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8da3613c43b69301-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 58,
+      "downloadCount": 61,
       "variants": [
         {
           "kind": "theme",
@@ -95668,7 +95793,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/8bd0b24bd5fd81fa-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 51,
+      "downloadCount": 54,
       "variants": [
         {
           "kind": "theme",
@@ -95828,7 +95953,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/b876cede0c4aa1cd-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": null,
+      "downloadCount": 50,
       "variants": [
         {
           "kind": "theme",
@@ -95988,7 +96113,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/46498216ad45a36b-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 56,
+      "downloadCount": 58,
       "variants": [
         {
           "kind": "theme",
@@ -100928,7 +101053,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/5661aa9fb7152687-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 50,
+      "downloadCount": 52,
       "variants": [
         {
           "kind": "theme",
@@ -112900,7 +113025,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 268,
+      "downloadCount": 269,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -113617,7 +113742,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-10/a0bb61d47a9b378d.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 255,
+      "downloadCount": 274,
       "variants": [
         {
           "kind": "theme",
@@ -217703,6 +217828,29 @@
       "creator": "themameking"
     },
     {
+      "id": "456e144bba907bd6",
+      "name": "Arcade Flex 6-Button Arrows — All variants",
+      "author": "TheMameKing",
+      "systems": [
+        "mame"
+      ],
+      "source": "TheMameKing/manic-emu-arcade-skins",
+      "gameTypeIdentifier": "public.aoshuang.game.arcade",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/456e144bba907bd6.manicskin",
+      "tags": [],
+      "groupId": "e6abe9c45f2a744f",
+      "groupOrder": 0,
+      "variantLabel": "All variants",
+      "mergedFrom": [
+        "a371470356e3b6d1",
+        "95c62eb44820856a",
+        "60b0bb9e2c464a12"
+      ],
+      "mergedHash": "b0b34e09858d4eec0b7792ad092ffc77a88b326b565b9662142bcbbf99fd2c5d",
+      "addedAt": "2026-12-29",
+      "creator": "themameking"
+    },
+    {
       "author": "TheMameKing",
       "gameTypeIdentifier": "public.aoshuang.game.arcade",
       "version": null,
@@ -218250,6 +218398,29 @@
       "originalURL": "https://github.com/TheMameKing/manic-emu-arcade-skins/releases/download/Starter-Packs/Starter_Pack_Left-Hand_MAME_Flex_Nightfall_Purple.zip",
       "variantLabel": "Nightfall Purple",
       "addedAt": "2026-12-28",
+      "creator": "themameking"
+    },
+    {
+      "id": "215ac8fd61092f54",
+      "name": "Arcade Flex Left-Handed 6-Button Arrows — All variants",
+      "author": "TheMameKing",
+      "systems": [
+        "mame"
+      ],
+      "source": "TheMameKing/manic-emu-arcade-skins",
+      "gameTypeIdentifier": "public.aoshuang.game.arcade",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/215ac8fd61092f54.manicskin",
+      "tags": [],
+      "groupId": "85ca381b92b724a0",
+      "groupOrder": 0,
+      "variantLabel": "All variants",
+      "mergedFrom": [
+        "0c16adb9156e215d",
+        "53e76046b5eda20f",
+        "09f962c5d646bb74"
+      ],
+      "mergedHash": "18b85770f89804a5def3af9a64bafeffca0ee03e4e7dc2cb1dd9dc2d00dc9e56",
+      "addedAt": "2026-12-29",
       "creator": "themameking"
     },
     {
@@ -361894,7 +362065,10 @@
       "thumbnailURL": null,
       "screenshotURLs": [],
       "tags": [],
-      "deviceSupport": [],
+      "deviceSupport": [
+        "iphone",
+        "iphone-portrait"
+      ],
       "downloadCount": null,
       "rating": null,
       "lastUpdated": null,
@@ -365569,7 +365743,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/ff21b4b1e44759ee-preview-9b01c616f193.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 64,
+      "downloadCount": 70,
       "variants": [
         {
           "kind": "alt",
@@ -366263,7 +366437,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 873,
+      "downloadCount": 881,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -366372,7 +366546,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e00611495bbfd917-preview-d667599bdd21.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": null,
+      "downloadCount": 50,
       "variants": [
         {
           "kind": "alt",
@@ -366592,7 +366766,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/426a59f9275d6594.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": null,
+      "downloadCount": 50,
       "variants": [
         {
           "kind": "theme",
@@ -367199,7 +367373,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 670,
+      "downloadCount": 679,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -367440,7 +367614,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 1262,
+      "downloadCount": 1269,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -367535,13 +367709,14 @@
       "groupId": "deltastyles:857",
       "groupOrder": 1,
       "name": "AirPlay Full Screen Horizontal With Bluetooth Controller Configuration — Coleman DS Phone Companion Updated",
-      "downloadURL": "https://deltastyles.com/files/skins/857/Coleman_DS_Phone_Companion%20Updated.zip",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/d04735d8d4e48578.deltaskin",
       "systems": [
         "nds"
       ],
       "source": "deltastyles.com",
       "variantLabel": "Coleman DS Phone Companion Updated",
       "id": "d04735d8d4e48578",
+      "originalURL": "https://deltastyles.com/files/skins/857/Coleman_DS_Phone_Companion%20Updated.zip",
       "addedAt": "2026-04-02",
       "creator": "mcen33"
     },
@@ -367589,7 +367764,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 287,
+      "downloadCount": 292,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -368221,7 +368396,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9d87f7e48ebbb72c-preview-955ee7bbf4e8.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 185,
+      "downloadCount": 190,
       "variants": [
         {
           "kind": "alt",
@@ -368359,7 +368534,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4653659fc3c47da5.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 177,
+      "downloadCount": 182,
       "variants": [
         {
           "kind": "theme",
@@ -368385,7 +368560,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 361,
+      "downloadCount": 362,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -368488,7 +368663,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 475,
+      "downloadCount": 479,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -368584,7 +368759,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 333,
+      "downloadCount": 337,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -369049,7 +369224,7 @@
         "ipad",
         "ipad-portrait"
       ],
-      "downloadCount": 369,
+      "downloadCount": 371,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -369094,7 +369269,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8fe7290d710ffb9c.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 162,
+      "downloadCount": 167,
       "variants": [
         {
           "kind": "theme",
@@ -369280,7 +369455,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/1bc9fd01f808d9de-preview-5a3982566765.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 155,
+      "downloadCount": 160,
       "variants": [
         {
           "kind": "theme",
@@ -369345,7 +369520,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 342,
+      "downloadCount": 344,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -369708,7 +369883,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 400,
+      "downloadCount": 406,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -369786,7 +369961,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/b21405e6aa33356f-preview-34c6841dfd40.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 174,
+      "downloadCount": 181,
       "variants": [
         {
           "kind": "alt",
@@ -369920,7 +370095,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f632cf6c11bcf79c-landscape.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 115,
+      "downloadCount": 123,
       "variants": [
         {
           "kind": "theme",
@@ -370445,7 +370620,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 217,
+      "downloadCount": 222,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -370981,7 +371156,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 206,
+      "downloadCount": 207,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -371131,7 +371306,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/cea7bb93f03b9211-preview-4f22073dc0b5.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 102,
+      "downloadCount": 106,
       "variants": [
         {
           "kind": "theme",
@@ -371294,7 +371469,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 274,
+      "downloadCount": 279,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -371483,7 +371658,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/629ff0f14bf79f87-preview-7bacf76d9abe.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 93,
+      "downloadCount": 99,
       "variants": [
         {
           "kind": "theme",
@@ -371582,7 +371757,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 255,
+      "downloadCount": 256,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -371719,7 +371894,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 222,
+      "downloadCount": 227,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -371749,7 +371924,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 143,
+      "downloadCount": 148,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -372158,7 +372333,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 264,
+      "downloadCount": 271,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -372189,7 +372364,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 257,
+      "downloadCount": 262,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -373504,7 +373679,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 259,
+      "downloadCount": 265,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -373597,7 +373772,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 2390,
+      "downloadCount": 2396,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -373793,7 +373968,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 2133,
+      "downloadCount": 2138,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -373849,34 +374024,6 @@
       "originalURL": "https://deltastyles.com/files/skins/797/GameWallah%20Pro%20-%20DS%20%5BManic%20EMU%5D.zip",
       "thumbnailRendererVersion": 1,
       "addedAt": "2026-11-09",
-      "dualScreen": true,
-      "creator": "naiem"
-    },
-    {
-      "author": "naiem",
-      "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
-      "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
-      "tags": [],
-      "deviceSupport": [],
-      "downloadCount": null,
-      "rating": null,
-      "lastUpdated": null,
-      "fileSize": null,
-      "submittedBy": null,
-      "submittedAt": null,
-      "groupId": "deltastyles:806",
-      "groupOrder": 1,
-      "name": "GameWallah Pro - NDS [iPhone Duo] Red Nostalgia Special Edition | Liquid-Glass Energy Friendly Skins by Naiemv1.0 — Game Wallah Pro Red Nostalgia - DS i Phone Duo Delta Emu",
-      "downloadURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20DS%20iPhone%20Duo%20Delta%20Emu%20.zip",
-      "systems": [
-        "nds"
-      ],
-      "source": "deltastyles.com",
-      "variantLabel": "Game Wallah Pro Red Nostalgia - DS i Phone Duo Delta Emu",
-      "id": "84d37f5a99b6f588",
-      "addedAt": "2026-12-28",
       "dualScreen": true,
       "creator": "naiem"
     },
@@ -374019,34 +374166,6 @@
       "originalURL": "https://deltastyles.com/files/skins/797/GameWallah%20Pro%20-%20DS%20%5BManic%20EMU%5D.zip",
       "thumbnailRendererVersion": 1,
       "addedAt": "2026-11-09",
-      "dualScreen": true,
-      "creator": "naiem"
-    },
-    {
-      "author": "naiem",
-      "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
-      "version": null,
-      "thumbnailURL": null,
-      "screenshotURLs": [],
-      "tags": [],
-      "deviceSupport": [],
-      "downloadCount": null,
-      "rating": null,
-      "lastUpdated": null,
-      "fileSize": null,
-      "submittedBy": null,
-      "submittedAt": null,
-      "groupId": "deltastyles:804",
-      "groupOrder": 1,
-      "name": "GameWallah Pro NDS for iPhone Standard/Pro – Liquid Glass, Energy-Efficient OLED Skins — Game Wallah Pro - DS i Phone 18 Pro",
-      "downloadURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip",
-      "systems": [
-        "nds"
-      ],
-      "source": "deltastyles.com",
-      "variantLabel": "Game Wallah Pro - DS i Phone 18 Pro",
-      "id": "819bb367fd1eff8a",
-      "addedAt": "2026-12-28",
       "dualScreen": true,
       "creator": "naiem"
     },
@@ -374264,6 +374383,202 @@
       "creator": "naiem"
     },
     {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:804",
+      "groupOrder": 1,
+      "name": "GameWallah Pro · Burgundy (DS, iPhone 18 Pro)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/ac498ebd7e7316db.deltaskin",
+      "systems": [
+        "nds"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Burgundy (DS, iPhone 18 Pro)",
+      "id": "ac498ebd7e7316db",
+      "originalURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip",
+      "addedAt": "2026-12-28",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:804",
+      "groupOrder": 3,
+      "name": "GameWallah Pro · Glacier (DS, iPhone 18 Pro)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/4f32b5364bb55ae5.deltaskin",
+      "systems": [
+        "nds"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Glacier (DS, iPhone 18 Pro)",
+      "id": "4f32b5364bb55ae5",
+      "originalURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip",
+      "addedAt": "2026-04-02",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:806",
+      "groupOrder": 2,
+      "name": "GameWallah Pro · Red Nostalgia Black (DS)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/96e704373663011b.deltaskin",
+      "systems": [
+        "nds"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Red Nostalgia Black (DS)",
+      "id": "96e704373663011b",
+      "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20DS%20iPhone%20Duo%20Delta%20Emu%20.zip",
+      "addedAt": "2026-12-28",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:806",
+      "groupOrder": 4,
+      "name": "GameWallah Pro · Red Nostalgia Black (DS, Outside Side Buttons)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/f971db36bc79be09.deltaskin",
+      "systems": [
+        "nds"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Red Nostalgia Black (DS, Outside Side Buttons)",
+      "id": "f971db36bc79be09",
+      "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20DS%20iPhone%20Duo%20Delta%20Emu%20.zip",
+      "addedAt": "2026-12-28",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:806",
+      "groupOrder": 1,
+      "name": "GameWallah Pro · Red Nostalgia Red (DS)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/3f8e7350fe2683b2.deltaskin",
+      "systems": [
+        "nds"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Red Nostalgia Red (DS)",
+      "id": "3f8e7350fe2683b2",
+      "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20DS%20iPhone%20Duo%20Delta%20Emu%20.zip",
+      "addedAt": "2026-12-28",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:806",
+      "groupOrder": 3,
+      "name": "GameWallah Pro · Red Nostalgia Red (DS, Outside Side Buttons)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/7a7a5bc1a0b32b8c.deltaskin",
+      "systems": [
+        "nds"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Red Nostalgia Red (DS, Outside Side Buttons)",
+      "id": "7a7a5bc1a0b32b8c",
+      "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20DS%20iPhone%20Duo%20Delta%20Emu%20.zip",
+      "addedAt": "2026-12-28",
+      "creator": "naiem"
+    },
+    {
+      "author": "naiem",
+      "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+      "version": null,
+      "thumbnailURL": null,
+      "screenshotURLs": [],
+      "tags": [],
+      "deviceSupport": [],
+      "downloadCount": null,
+      "rating": null,
+      "lastUpdated": null,
+      "fileSize": null,
+      "submittedBy": null,
+      "submittedAt": null,
+      "groupId": "deltastyles:804",
+      "groupOrder": 2,
+      "name": "GameWallah Pro · Silver (DS, iPhone 18 Pro)",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/37a5e9bad8d93538.deltaskin",
+      "systems": [
+        "nds"
+      ],
+      "source": "deltastyles.com",
+      "variantLabel": "GameWallah Pro · Silver (DS, iPhone 18 Pro)",
+      "id": "37a5e9bad8d93538",
+      "originalURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip",
+      "addedAt": "2026-04-02",
+      "creator": "naiem"
+    },
+    {
       "author": "Azalen",
       "gameTypeIdentifier": null,
       "version": null,
@@ -374346,7 +374661,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9c61cac4c27b55bc.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 92,
+      "downloadCount": 97,
       "variants": [
         {
           "kind": "theme",
@@ -374384,7 +374699,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/8d613b821fe855e4.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 87,
+      "downloadCount": 92,
       "variants": [
         {
           "kind": "theme",
@@ -374473,7 +374788,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 307,
+      "downloadCount": 314,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -374601,7 +374916,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 928,
+      "downloadCount": 934,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -374659,7 +374974,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 130,
+      "downloadCount": 136,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -374868,7 +375183,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 184,
+      "downloadCount": 189,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -374982,7 +375297,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/25fdd15d421f733c-preview-1d4705e1a2ce.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 91,
+      "downloadCount": 96,
       "variants": [
         {
           "kind": "alt",
@@ -375300,7 +375615,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5e14550b2eb7ec7e-preview-d87f08919f3a.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 73,
+      "downloadCount": 77,
       "variants": [
         {
           "kind": "alt",
@@ -375525,7 +375840,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/3c5616554da5e76c-preview-c2f4f1714f8d.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 70,
+      "downloadCount": 75,
       "variants": [
         {
           "kind": "alt",
@@ -375551,7 +375866,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 184,
+      "downloadCount": 186,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -375619,7 +375934,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 169,
+      "downloadCount": 173,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -375653,7 +375968,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 166,
+      "downloadCount": 170,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -375755,7 +376070,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 125,
+      "downloadCount": 128,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -375906,7 +376221,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 232,
+      "downloadCount": 237,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -375935,7 +376250,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 772,
+      "downloadCount": 776,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -375964,7 +376279,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 152,
+      "downloadCount": 155,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -376146,7 +376461,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 173,
+      "downloadCount": 175,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -376419,7 +376734,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 119,
+      "downloadCount": 122,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -376455,7 +376770,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 149,
+      "downloadCount": 151,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -376488,7 +376803,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 140,
+      "downloadCount": 141,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -376667,7 +376982,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 111,
+      "downloadCount": 113,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -376818,7 +377133,12 @@
       "thumbnailURL": null,
       "screenshotURLs": [],
       "tags": [],
-      "deviceSupport": [],
+      "deviceSupport": [
+        "ipad",
+        "ipad-portrait",
+        "iphone",
+        "iphone-portrait"
+      ],
       "downloadCount": null,
       "rating": null,
       "lastUpdated": null,
@@ -376883,7 +377203,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 64,
+      "downloadCount": 66,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -376930,7 +377250,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/fcaf327647b5945e-preview-5a3982566765.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 80,
+      "downloadCount": 84,
       "variants": [
         {
           "kind": "theme",
@@ -376999,7 +377319,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 162,
+      "downloadCount": 165,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -377153,7 +377473,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 181,
+      "downloadCount": 184,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -377410,7 +377730,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 126,
+      "downloadCount": 127,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -377605,7 +377925,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 80,
+      "downloadCount": 81,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -377647,7 +377967,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2c1a5d3df199e619.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 67,
+      "downloadCount": 68,
       "variants": [
         {
           "kind": "theme",
@@ -377745,7 +378065,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4545a5acfdcfcf62.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 63,
+      "downloadCount": 65,
       "variants": [
         {
           "kind": "theme",
@@ -377786,7 +378106,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 167,
+      "downloadCount": 168,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -377985,7 +378305,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/9f7e3dfccc3dc1e8.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 60,
+      "downloadCount": 61,
       "variants": [
         {
           "kind": "theme",
@@ -378031,7 +378351,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 161,
+      "downloadCount": 162,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -378231,7 +378551,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/dcbede5be4f22450.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 57,
+      "downloadCount": 58,
       "variants": [
         {
           "kind": "theme",
@@ -378267,7 +378587,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 103,
+      "downloadCount": 104,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -378406,7 +378726,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/f60504b362c71f09.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 58,
+      "downloadCount": 59,
       "variants": [
         {
           "kind": "theme",
@@ -378447,7 +378767,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 106,
+      "downloadCount": 107,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -378620,7 +378940,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/5b4efa32dcd6c8c8.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 54,
+      "downloadCount": 55,
       "variants": [
         {
           "kind": "theme",
@@ -378927,7 +379247,7 @@
         "ipad-landscape",
         "ipad-portrait"
       ],
-      "downloadCount": 113,
+      "downloadCount": 115,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -378958,7 +379278,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 175,
+      "downloadCount": 177,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -379133,7 +379453,7 @@
         "ipad-landscape",
         "ipad-portrait"
       ],
-      "downloadCount": 102,
+      "downloadCount": 103,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -379215,7 +379535,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e18bd95755108ddf-preview-67f0261504b8.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 59,
+      "downloadCount": 60,
       "variants": [
         {
           "kind": "alt",
@@ -379499,7 +379819,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/fc0ff14a7a709096.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 61,
+      "downloadCount": 64,
       "variants": [
         {
           "kind": "theme",
@@ -379627,7 +379947,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 89,
+      "downloadCount": 90,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -379934,7 +380254,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 166,
+      "downloadCount": 169,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -380279,7 +380599,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 102,
+      "downloadCount": 104,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -380379,14 +380699,14 @@
       "groupId": null,
       "groupOrder": null,
       "name": "Touchpad and Buttons",
-      "downloadURL": "https://deltastyles.com/files/skins/854/Touchpad%20and%20Buttons%20v6.0.1.zip",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/26a7526a8e47099c.manicskin",
       "systems": [
         "nds"
       ],
       "source": "deltastyles.com",
       "id": "26a7526a8e47099c",
+      "originalURL": "https://deltastyles.com/files/skins/854/Touchpad%20and%20Buttons%20v6.0.1.zip",
       "addedAt": "2026-04-02",
-      "dualScreen": true,
       "creator": "moulinsoki"
     },
     {
@@ -380400,7 +380720,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 141,
+      "downloadCount": 142,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -380432,7 +380752,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 139,
+      "downloadCount": 140,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -380659,7 +380979,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2729129c1ed04a2a-preview-cb3dfed72ce1.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 70,
+      "downloadCount": 73,
       "variants": [
         {
           "kind": "theme",
@@ -381030,7 +381350,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 115,
+      "downloadCount": 117,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -382727,7 +383047,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 126,
+      "downloadCount": 127,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -383249,7 +383569,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 677,
+      "downloadCount": 678,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -383886,7 +384206,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 56,
+      "downloadCount": 57,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -384116,7 +384436,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 76,
+      "downloadCount": 77,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -384176,7 +384496,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 93,
+      "downloadCount": 94,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -384206,7 +384526,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 138,
+      "downloadCount": 140,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -384307,7 +384627,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 87,
+      "downloadCount": 88,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -384834,7 +385154,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 147,
+      "downloadCount": 148,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -388294,7 +388614,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 383,
+      "downloadCount": 393,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -388322,7 +388642,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 370,
+      "downloadCount": 380,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -388677,7 +388997,11 @@
       "thumbnailURL": null,
       "screenshotURLs": [],
       "tags": [],
-      "deviceSupport": [],
+      "deviceSupport": [
+        "iphone",
+        "iphone-landscape",
+        "iphone-portrait"
+      ],
       "downloadCount": null,
       "rating": null,
       "lastUpdated": null,
@@ -393604,7 +393928,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/e4223b8f7b0cd51f-preview-1561ce4e2f19.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 87,
+      "downloadCount": 93,
       "variants": [
         {
           "kind": "theme",
@@ -395619,7 +395943,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/05f270a76e4480f7-preview-1561ce4e2f19.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 82,
+      "downloadCount": 87,
       "variants": [
         {
           "kind": "theme",
@@ -397634,7 +397958,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/4318de4045af123f-preview-1561ce4e2f19.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 65,
+      "downloadCount": 69,
       "variants": [
         {
           "kind": "theme",
@@ -397775,7 +398099,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 487,
+      "downloadCount": 488,
       "rating": null,
       "lastUpdated": "2025-08-09",
       "fileSize": null,
@@ -397830,7 +398154,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/7c97a74acd3d792c-preview-0657bb74d9eb.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 52,
+      "downloadCount": 55,
       "variants": [
         {
           "kind": "alt",
@@ -397948,7 +398272,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 131,
+      "downloadCount": 133,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -398646,7 +398970,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 103,
+      "downloadCount": 104,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -398751,7 +399075,7 @@
         "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/2ef09be498dbb781-preview-5e06a0583a68.png"
       ],
       "addedAt": "2026-12-20",
-      "downloadCount": 910,
+      "downloadCount": 939,
       "variants": [
         {
           "kind": "alt",
@@ -398875,7 +399199,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 354,
+      "downloadCount": 358,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -399295,7 +399619,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 238,
+      "downloadCount": 241,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -399674,7 +399998,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 58,
+      "downloadCount": 60,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -399923,7 +400247,10 @@
       "thumbnailURL": null,
       "screenshotURLs": [],
       "tags": [],
-      "deviceSupport": [],
+      "deviceSupport": [
+        "iphone",
+        "iphone-portrait"
+      ],
       "downloadCount": null,
       "rating": null,
       "lastUpdated": null,
@@ -400301,7 +400628,7 @@
         "iphone",
         "iphone-landscape"
       ],
-      "downloadCount": 112,
+      "downloadCount": 113,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -400545,7 +400872,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 87,
+      "downloadCount": 88,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -401248,7 +401575,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 84,
+      "downloadCount": 86,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -401479,7 +401806,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 68,
+      "downloadCount": 69,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -401570,7 +401897,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 558,
+      "downloadCount": 559,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -401994,7 +402321,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 57,
+      "downloadCount": 59,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -402713,7 +403040,7 @@
         "iphone-landscape",
         "iphone-portrait"
       ],
-      "downloadCount": 139,
+      "downloadCount": 140,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -402967,7 +403294,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 621,
+      "downloadCount": 623,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -405550,7 +405877,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/bceede364c2d679c.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 251,
+      "downloadCount": 275,
       "variants": [
         {
           "kind": "theme",
@@ -405596,7 +405923,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 588,
+      "downloadCount": 589,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -405794,7 +406121,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/17e01c5b2e1b426a.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 250,
+      "downloadCount": 273,
       "variants": [
         {
           "kind": "theme",
@@ -405851,7 +406178,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 553,
+      "downloadCount": 554,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -405895,7 +406222,7 @@
       "thumbnailURL": "https://github.com/Provenance-Emu/skins/releases/download/thumbnails-11/973a80967484cfa3.png",
       "screenshotURLs": [],
       "addedAt": "2026-12-20",
-      "downloadCount": 238,
+      "downloadCount": 256,
       "variants": [
         {
           "kind": "theme",
@@ -405926,7 +406253,7 @@
         "iphone",
         "iphone-portrait"
       ],
-      "downloadCount": 538,
+      "downloadCount": 539,
       "rating": null,
       "lastUpdated": null,
       "fileSize": null,
@@ -407281,12 +407608,13 @@
       "groupId": null,
       "groupOrder": null,
       "name": "PS Vita Darkmode",
-      "downloadURL": "https://deltastyles.com/files/skins/862/Vita_AMOLED_Backlit_v2.zip",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/28c75ded74ef0091.manicskin",
       "systems": [
         "unofficial"
       ],
       "source": "deltastyles.com",
       "id": "28c75ded74ef0091",
+      "originalURL": "https://deltastyles.com/files/skins/862/Vita_AMOLED_Backlit_v2.zip",
       "addedAt": "2026-04-02",
       "creator": "vind4893"
     },
@@ -407323,6 +407651,29 @@
       "originalURL": "https://github.com/TheMameKing/manic-emu-console-skins/releases/download/Starter-Packs/Virtual-Boy-FLEX-Nightfall-Purple.zip",
       "variantLabel": "Nightfall Purple",
       "addedAt": "2026-12-28",
+      "creator": "themameking"
+    },
+    {
+      "id": "46cd8ce854de70b1",
+      "name": "Arcade Flex Invisible VB — All variants",
+      "author": "TheMameKing",
+      "systems": [
+        "virtualBoy"
+      ],
+      "source": "TheMameKing/manic-emu-console-skins",
+      "gameTypeIdentifier": "public.aoshuang.game.vb",
+      "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/46cd8ce854de70b1.manicskin",
+      "tags": [],
+      "groupId": "40594d894d153c36",
+      "groupOrder": 0,
+      "variantLabel": "All variants",
+      "mergedFrom": [
+        "2debe65fcfbea88c",
+        "f235eee80f00b4b4",
+        "4a4c520e33f6e439"
+      ],
+      "mergedHash": "ea33de8eb76c9f75b953ec7eff9b4bc6ec5d95680cd44fe1e7f416cb2750c6db",
+      "addedAt": "2026-12-29",
       "creator": "themameking"
     },
     {
