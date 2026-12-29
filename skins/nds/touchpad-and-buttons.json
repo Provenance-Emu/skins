@@ -15,10 +15,11 @@
   "groupId": null,
   "groupOrder": null,
   "name": "Touchpad and Buttons",
-  "downloadURL": "https://deltastyles.com/files/skins/854/Touchpad%20and%20Buttons%20v6.0.1.zip",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/26a7526a8e47099c.manicskin",
   "systems": [
     "nds"
   ],
   "source": "deltastyles.com",
-  "id": "26a7526a8e47099c"
+  "id": "26a7526a8e47099c",
+  "originalURL": "https://deltastyles.com/files/skins/854/Touchpad%20and%20Buttons%20v6.0.1.zip"
 }

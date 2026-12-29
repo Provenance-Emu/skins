@@ -1,0 +1,26 @@
+{
+  "author": "naiem",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.ds",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": null,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "deltastyles:806",
+  "groupOrder": 1,
+  "name": "GameWallah Pro · Red Nostalgia Red (DS)",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/3f8e7350fe2683b2.deltaskin",
+  "systems": [
+    "nds"
+  ],
+  "source": "deltastyles.com",
+  "variantLabel": "GameWallah Pro · Red Nostalgia Red (DS)",
+  "id": "3f8e7350fe2683b2",
+  "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20DS%20iPhone%20Duo%20Delta%20Emu%20.zip"
+}

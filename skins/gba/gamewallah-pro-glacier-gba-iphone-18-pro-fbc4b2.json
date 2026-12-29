@@ -13,13 +13,14 @@
   "submittedBy": null,
   "submittedAt": null,
   "groupId": "deltastyles:803",
-  "groupOrder": 1,
-  "name": "GameWallah Pro GBA for iPhone  Standard/Pro – Liquid Glass, Energy-Efficient OLED Skins — Game Wallah Pro - GBA i Phone 18 Pro",
-  "downloadURL": "https://deltastyles.com/files/skins/803/GameWallah%20Pro%20-%20GBA%20iPhone%2018%20Pro.zip",
+  "groupOrder": 3,
+  "name": "GameWallah Pro · Glacier (GBA, iPhone 18 Pro)",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/fbc4b2cafa4e040d.deltaskin",
   "systems": [
     "gba"
   ],
   "source": "deltastyles.com",
-  "variantLabel": "Game Wallah Pro - GBA i Phone 18 Pro",
-  "id": "39869f6187237f6d"
+  "variantLabel": "GameWallah Pro · Glacier (GBA, iPhone 18 Pro)",
+  "id": "fbc4b2cafa4e040d",
+  "originalURL": "https://deltastyles.com/files/skins/803/GameWallah%20Pro%20-%20GBA%20iPhone%2018%20Pro.zip"
 }

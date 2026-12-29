@@ -14,12 +14,13 @@
   "submittedAt": null,
   "groupId": "deltastyles:806",
   "groupOrder": 2,
-  "name": "GameWallah Pro - NDS [iPhone Duo] Red Nostalgia Special Edition | Liquid-Glass Energy Friendly Skins by Naiemv1.0 — Game Wallah Pro Red Nostalgia - GBA Manic EMU",
-  "downloadURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20Manic%20EMU.zip",
+  "name": "GameWallah Pro · Red Nostalgia Black (Manic, GBA)",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/97d3dc1c82714df3.manicskin",
   "systems": [
     "gba"
   ],
   "source": "deltastyles.com",
-  "variantLabel": "Game Wallah Pro Red Nostalgia - GBA Manic EMU",
-  "id": "80de6205df6ee66d"
+  "variantLabel": "GameWallah Pro · Red Nostalgia Black (Manic, GBA)",
+  "id": "97d3dc1c82714df3",
+  "originalURL": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20Manic%20EMU.zip"
 }

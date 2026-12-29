@@ -1,0 +1,21 @@
+{
+  "id": "456e144bba907bd6",
+  "name": "Arcade Flex 6-Button Arrows — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/456e144bba907bd6.manicskin",
+  "tags": [],
+  "groupId": "e6abe9c45f2a744f",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "a371470356e3b6d1",
+    "95c62eb44820856a",
+    "60b0bb9e2c464a12"
+  ],
+  "mergedHash": "b0b34e09858d4eec0b7792ad092ffc77a88b326b565b9662142bcbbf99fd2c5d"
+}

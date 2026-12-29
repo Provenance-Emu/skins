@@ -1,0 +1,21 @@
+{
+  "id": "46cd8ce854de70b1",
+  "name": "Arcade Flex Invisible VB — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "virtualBoy"
+  ],
+  "source": "TheMameKing/manic-emu-console-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.vb",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/46cd8ce854de70b1.manicskin",
+  "tags": [],
+  "groupId": "40594d894d153c36",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "2debe65fcfbea88c",
+    "f235eee80f00b4b4",
+    "4a4c520e33f6e439"
+  ],
+  "mergedHash": "ea33de8eb76c9f75b953ec7eff9b4bc6ec5d95680cd44fe1e7f416cb2750c6db"
+}

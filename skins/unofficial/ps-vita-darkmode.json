@@ -15,10 +15,11 @@
   "groupId": null,
   "groupOrder": null,
   "name": "PS Vita Darkmode",
-  "downloadURL": "https://deltastyles.com/files/skins/862/Vita_AMOLED_Backlit_v2.zip",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/28c75ded74ef0091.manicskin",
   "systems": [
     "unofficial"
   ],
   "source": "deltastyles.com",
-  "id": "28c75ded74ef0091"
+  "id": "28c75ded74ef0091",
+  "originalURL": "https://deltastyles.com/files/skins/862/Vita_AMOLED_Backlit_v2.zip"
 }

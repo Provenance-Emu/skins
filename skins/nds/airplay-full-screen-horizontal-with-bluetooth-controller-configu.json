@@ -15,11 +15,12 @@
   "groupId": "deltastyles:857",
   "groupOrder": 1,
   "name": "AirPlay Full Screen Horizontal With Bluetooth Controller Configuration — Coleman DS Phone Companion Updated",
-  "downloadURL": "https://deltastyles.com/files/skins/857/Coleman_DS_Phone_Companion%20Updated.zip",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/d04735d8d4e48578.deltaskin",
   "systems": [
     "nds"
   ],
   "source": "deltastyles.com",
   "variantLabel": "Coleman DS Phone Companion Updated",
-  "id": "d04735d8d4e48578"
+  "id": "d04735d8d4e48578",
+  "originalURL": "https://deltastyles.com/files/skins/857/Coleman_DS_Phone_Companion%20Updated.zip"
 }

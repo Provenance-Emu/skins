@@ -1,0 +1,21 @@
+{
+  "id": "215ac8fd61092f54",
+  "name": "Arcade Flex Left-Handed 6-Button Arrows — All variants",
+  "author": "TheMameKing",
+  "systems": [
+    "mame"
+  ],
+  "source": "TheMameKing/manic-emu-arcade-skins",
+  "gameTypeIdentifier": "public.aoshuang.game.arcade",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/215ac8fd61092f54.manicskin",
+  "tags": [],
+  "groupId": "85ca381b92b724a0",
+  "groupOrder": 0,
+  "variantLabel": "All variants",
+  "mergedFrom": [
+    "0c16adb9156e215d",
+    "53e76046b5eda20f",
+    "09f962c5d646bb74"
+  ],
+  "mergedHash": "18b85770f89804a5def3af9a64bafeffca0ee03e4e7dc2cb1dd9dc2d00dc9e56"
+}

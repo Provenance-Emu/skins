@@ -1,0 +1,26 @@
+{
+  "author": "naiem",
+  "gameTypeIdentifier": "com.rileytestut.delta.game.gba",
+  "version": null,
+  "thumbnailURL": null,
+  "screenshotURLs": [],
+  "tags": [],
+  "deviceSupport": [],
+  "downloadCount": null,
+  "rating": null,
+  "lastUpdated": null,
+  "fileSize": null,
+  "submittedBy": null,
+  "submittedAt": null,
+  "groupId": "deltastyles:805",
+  "groupOrder": 2,
+  "name": "GameWallah Pro · Red Nostalgia Black (GBA)",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/c2e4621391765c14.deltaskin",
+  "systems": [
+    "gba"
+  ],
+  "source": "deltastyles.com",
+  "variantLabel": "GameWallah Pro · Red Nostalgia Black (GBA)",
+  "id": "c2e4621391765c14",
+  "originalURL": "https://deltastyles.com/files/skins/805/GameWallah%20Pro%20Red%20Nostalgia%20-%20GBA%20iPhone%20Duo.zip"
+}

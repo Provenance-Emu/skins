@@ -14,12 +14,13 @@
   "submittedAt": null,
   "groupId": "deltastyles:804",
   "groupOrder": 1,
-  "name": "GameWallah Pro NDS for iPhone Standard/Pro – Liquid Glass, Energy-Efficient OLED Skins — Game Wallah Pro - DS i Phone 18 Pro",
-  "downloadURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip",
+  "name": "GameWallah Pro · Burgundy (DS, iPhone 18 Pro)",
+  "downloadURL": "https://github.com/Provenance-Emu/skins/releases/download/mirror/ac498ebd7e7316db.deltaskin",
   "systems": [
     "nds"
   ],
   "source": "deltastyles.com",
-  "variantLabel": "Game Wallah Pro - DS i Phone 18 Pro",
-  "id": "819bb367fd1eff8a"
+  "variantLabel": "GameWallah Pro · Burgundy (DS, iPhone 18 Pro)",
+  "id": "ac498ebd7e7316db",
+  "originalURL": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip"
 }

@@ -280,6 +280,18 @@
       "ipad-portrait"
     ]
   },
+  "0065ceb4ddc59ff6": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0065ceb4ddc59ff6.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "0071341e9812989d": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/0071341e9812989d.manicskin",
     "variants": [],
@@ -3066,6 +3078,18 @@
       "ipad-portrait"
     ]
   },
+  "0697946a2b885047": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0697946a2b885047.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "069806311be62ab2": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/069806311be62ab2.manicskin",
     "variants": [],
@@ -3097,6 +3121,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/06a8058285f52c2c.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "06ad4e597642d1eb": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/06ad4e597642d1eb.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -3923,11 +3959,6 @@
       "iphone-portrait"
     ]
   },
-  "08dfcb267fddf0c0": {
-    "url": "https://deltastyles.com/files/skins/NDS%20Moondusk%20%5BTORISKINS%20free%5D.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "08e60c61813125b3": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/08e60c61813125b3.manicskin",
     "variants": [],
@@ -4269,6 +4300,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "0993abac46073672": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0993abac46073672.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "09967bcb25f465d7": {
@@ -4657,6 +4700,18 @@
       "iphone-portrait"
     ]
   },
+  "09f962c5d646bb74": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/09f962c5d646bb74.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "0a0622c3e7b2151d": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/0a0622c3e7b2151d.manicskin",
     "variants": [],
@@ -4946,6 +5001,18 @@
       "ipad-portrait"
     ]
   },
+  "0ae82f9b53e80be7": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0ae82f9b53e80be7.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "0b0018c380752f0b": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/0b0018c380752f0b.manicskin",
     "variants": [],
@@ -5123,6 +5190,18 @@
       "ipad-landscape",
       "iphone",
       "iphone-landscape"
+    ]
+  },
+  "0b5e7373c3d6e89e": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0b5e7373c3d6e89e.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "0b5e77a8cfd51aab": {
@@ -5367,6 +5446,18 @@
       "iphone-landscape"
     ]
   },
+  "0c16adb9156e215d": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0c16adb9156e215d.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "0c16dd11e96f7ab4": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/0c16dd11e96f7ab4.manicskin",
     "variants": [],
@@ -5496,6 +5587,18 @@
       "iphone-portrait"
     ]
   },
+  "0c48736392a57d6a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0c48736392a57d6a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "0c539d5014c142a7": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/0c539d5014c142a7.manicskin",
     "variants": [],
@@ -5513,11 +5616,6 @@
       "iphone-landscape",
       "iphone-portrait"
     ]
-  },
-  "0c59f26d0ed1dc05": {
-    "url": "https://raw.githubusercontent.com/jesseazizi/delta-skins/HEAD/DS/DS_skin.deltaskin",
-    "variants": [],
-    "dualScreen": true
   },
   "0c67eb9b13eafeab": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/0c67eb9b13eafeab.manicskin",
@@ -6335,6 +6433,18 @@
       "iphone-portrait"
     ]
   },
+  "0e54fa8d2cdbca6e": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0e54fa8d2cdbca6e.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "0e5728f047b099ce": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/0e5728f047b099ce.manicskin",
     "variants": [],
@@ -6342,6 +6452,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "0e5afa98ad8d5c59": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/0e5afa98ad8d5c59.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "0e624006b371e1bb": {
@@ -9325,12 +9447,36 @@
       "iphone-portrait"
     ]
   },
+  "15d3a6b0581ad367": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/15d3a6b0581ad367.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "15dd242edd355b11": {
     "url": "https://deltastyles.com/files/skins/551/%5BCRT%20GAMEPAD%5D%20%5BN64%5D%20%5BNO%20OVERSCAN%5D.deltaskin",
     "variants": [],
     "deviceSupport": [
       "iphone",
       "iphone-landscape"
+    ]
+  },
+  "15e4a0241052df86": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/15e4a0241052df86.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "15f12dac5e6dd5e5": {
@@ -10672,6 +10818,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "194058e7f05f79f7": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/194058e7f05f79f7.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "1945ba8ef6564ef5": {
@@ -12107,11 +12265,6 @@
       "iphone-landscape",
       "iphone-portrait"
     ]
-  },
-  "1c26f3a09c2a218a": {
-    "url": "https://deltastyles.com/files/skins/DS%20Thumbstick%20Classic.deltaskin",
-    "variants": [],
-    "dualScreen": true
   },
   "1c288bdf8b9a9be6": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/1c288bdf8b9a9be6.manicskin",
@@ -13774,7 +13927,15 @@
   "2085b9a9ada474a5": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2085b9a9ada474a5.manicskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
   },
   "20930908287ca9dd": {
     "url": "https://deltastyles.com/files/skins/465/MARIO%20KARTED%20-%20JOYSTICK.deltaskin",
@@ -13913,6 +14074,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror/20e7bff139782258.deltaskin",
     "variants": [],
     "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "20eeaea1f17859b1": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/20eeaea1f17859b1.manicskin",
+    "variants": [],
     "deviceSupport": [
       "ipad",
       "ipad-landscape",
@@ -14085,6 +14258,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/216281c1770872cb.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "216579fc6e22a718": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/216579fc6e22a718.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -15089,6 +15274,18 @@
       "ipad-portrait"
     ]
   },
+  "23f6d2e79cd9df37": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/23f6d2e79cd9df37.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "23f85d97e38fb4bf": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/23f85d97e38fb4bf.manicskin",
     "variants": [],
@@ -15269,15 +15466,22 @@
       "iphone-portrait"
     ]
   },
-  "24b69ee8687c84e5": {
-    "url": "https://deltastyles.com/files/skins/328%20UltraBlack%20NDS.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "24c88abe0d506478": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/24c88abe0d506478.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "24cb1549d7e8c825": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/24cb1549d7e8c825.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -15305,6 +15509,18 @@
     "url": "https://deltastyles.com/files/skins/157/HZN-gbc-pikachu-greenscreen.deltaskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "24dea16133a54f0a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/24dea16133a54f0a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -15775,6 +15991,18 @@
       "ipad-portrait"
     ]
   },
+  "25f5bd04fd0549b7": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/25f5bd04fd0549b7.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "25f8bd3e465563f2": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/25f8bd3e465563f2.manicskin",
     "variants": [],
@@ -16033,11 +16261,6 @@
       "ipad-portrait"
     ]
   },
-  "26a7526a8e47099c": {
-    "url": "https://deltastyles.com/files/skins/854/Touchpad%20and%20Buttons%20v6.0.1.zip",
-    "variants": [],
-    "dualScreen": true
-  },
   "26a8ffab3c3e4da1": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/26a8ffab3c3e4da1.manicskin",
     "variants": [],
@@ -16117,6 +16340,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/26cd9513c78409fc.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "26cde009b3dc0c87": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/26cde009b3dc0c87.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -16225,6 +16460,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/2714d480f3b10c8c.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "2715058ef0ad8675": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2715058ef0ad8675.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -16554,11 +16801,6 @@
       "ipad-landscape",
       "ipad-portrait"
     ]
-  },
-  "27b1006d23f795f9": {
-    "url": "https://deltastyles.com/files/skins/328%20Horizon%20Black%20NDS%20iPhone.deltaskin",
-    "variants": [],
-    "dualScreen": true
   },
   "27b1d48366988904": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/27b1d48366988904.manicskin",
@@ -16912,6 +17154,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "28a63fb55833d04e": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/28a63fb55833d04e.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "28ab5c1450c09e53": {
@@ -18297,6 +18551,14 @@
       "iphone-portrait"
     ]
   },
+  "2be8c6e8bf4f91a1": {
+    "url": "https://deltastyles.com/files/skins/863/arcade-mk2.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "iphone",
+      "iphone-portrait"
+    ]
+  },
   "2bf177723d55357a": {
     "url": "https://deltastyles.com/files/skins/559/snes-pocket-famicom-delta-ver2.deltaskin",
     "variants": [],
@@ -18785,7 +19047,15 @@
   "2cf0198c8fec0ef5": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2cf0198c8fec0ef5.manicskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
   },
   "2cf62edbdaf3d90c": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/2cf62edbdaf3d90c.manicskin",
@@ -19162,6 +19432,18 @@
       "iphone-portrait"
     ]
   },
+  "2debe65fcfbea88c": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2debe65fcfbea88c.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "2ded33e8889a1098": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2ded33e8889a1098.manicskin",
     "variants": [],
@@ -19298,6 +19580,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "2e49aa93ff3d25b5": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/2e49aa93ff3d25b5.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "2e4c2c1d5d44d281": {
@@ -20177,6 +20471,18 @@
       "iphone-portrait"
     ]
   },
+  "303f990e03e2e40f": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/303f990e03e2e40f.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "30412baf744cd260": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/30412baf744cd260.manicskin",
     "variants": [],
@@ -20692,6 +20998,18 @@
       "iphone-portrait"
     ]
   },
+  "323aec4e2412bed9": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/323aec4e2412bed9.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "323bd91b1ec4c224": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/323bd91b1ec4c224.manicskin",
     "variants": [],
@@ -20783,6 +21101,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "3264ce2354dda816": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/3264ce2354dda816.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "326719bcfdf68d37": {
@@ -20965,6 +21295,18 @@
     "dualScreen": true,
     "deviceSupport": [
       "iphone",
+      "iphone-portrait"
+    ]
+  },
+  "32eca77be2c405e2": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/32eca77be2c405e2.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
       "iphone-portrait"
     ]
   },
@@ -21158,6 +21500,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/335caf4b42feec43.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "336b6b04890649f7": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/336b6b04890649f7.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -21484,6 +21838,30 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "347779d7e6e8377a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/347779d7e6e8377a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "347b98e38823a38a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/347b98e38823a38a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "347cb5eb3beee266": {
@@ -21949,6 +22327,18 @@
       "iphone-portrait"
     ]
   },
+  "35fc8ac7c4efce5c": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/35fc8ac7c4efce5c.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "35fe0e6c5449dca5": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/35fe0e6c5449dca5.manicskin",
     "variants": [],
@@ -21988,7 +22378,15 @@
   "3619c57d61edc213": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/3619c57d61edc213.manicskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
   },
   "361cc844ab6a1378": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/361cc844ab6a1378.manicskin",
@@ -22546,11 +22944,6 @@
       "iphone-landscape",
       "iphone-portrait"
     ]
-  },
-  "374dae7ae1219fa7": {
-    "url": "https://deltastyles.com/files/skins/328%20Black%20NDS.deltaskin",
-    "variants": [],
-    "dualScreen": true
   },
   "3752816dd0814a20": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/3752816dd0814a20.manicskin",
@@ -23995,7 +24388,15 @@
   "3a4cf76c3d6646c9": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/3a4cf76c3d6646c9.manicskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
   },
   "3a520f033a4f05f8": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/3a520f033a4f05f8.manicskin",
@@ -24045,6 +24446,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/3a5e5bd6ea3e3534.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "3a5f13e34ccc3456": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/3a5f13e34ccc3456.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -24665,6 +25078,18 @@
     "dualScreen": true,
     "deviceSupport": [
       "iphone",
+      "iphone-portrait"
+    ]
+  },
+  "3bca6feee0de0a97": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/3bca6feee0de0a97.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
       "iphone-portrait"
     ]
   },
@@ -25339,6 +25764,18 @@
       "ipad-portrait"
     ]
   },
+  "3d12c070e9fe9760": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/3d12c070e9fe9760.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "3d1cc8f69bcba4d8": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/3d1cc8f69bcba4d8.manicskin",
     "variants": [],
@@ -25521,11 +25958,6 @@
       "iphone-landscape",
       "iphone-portrait"
     ]
-  },
-  "3dd58dd4e689a3fe": {
-    "url": "https://deltastyles.com/files/skins/506/Atomic%203DS.manicskin",
-    "variants": [],
-    "dualScreen": true
   },
   "3dd79eb0e52e04ed": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/3dd79eb0e52e04ed.manicskin",
@@ -29755,6 +30187,18 @@
       "ipad-portrait"
     ]
   },
+  "46ce0ce16155bd37": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/46ce0ce16155bd37.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "46d5e4f31243b2d6": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/46d5e4f31243b2d6.manicskin",
     "variants": [],
@@ -29845,11 +30289,6 @@
       "iphone-portrait"
     ]
   },
-  "4721517175ce432b": {
-    "url": "https://deltastyles.com/files/skins/NDS%20Purplegust%20%5BTORISKINS%20free%5D.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "47257c26fb64e715": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/47257c26fb64e715.manicskin",
     "variants": [],
@@ -29937,6 +30376,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/476c0105f04cf863.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "476e59ecb63d2692": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/476e59ecb63d2692.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -30670,6 +31121,18 @@
       "iphone-portrait"
     ]
   },
+  "49441d5f9b3563c1": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/49441d5f9b3563c1.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "494f852291aaab30": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror/494f852291aaab30.deltaskin",
     "variants": [],
@@ -30847,6 +31310,30 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "4995d6a765ef10e6": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/4995d6a765ef10e6.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "499a130818333358": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/499a130818333358.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "499e0a8a4572cb03": {
@@ -31113,6 +31600,18 @@
       "iphone-portrait"
     ]
   },
+  "49e98b59364fd78e": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/49e98b59364fd78e.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "49ec1b62bc15b8d4": {
     "url": "https://deltastyles.com/files/skins/598/DS%20Lite%20Pearl%20White.manicskin",
     "variants": [],
@@ -31288,6 +31787,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/4a39d8f977581f63.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "4a4c520e33f6e439": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/4a4c520e33f6e439.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -32259,11 +32770,6 @@
       "iphone-landscape",
       "iphone-portrait"
     ]
-  },
-  "4ce21e9df525a4eb": {
-    "url": "https://deltastyles.com/files/skins/328%20Black%20NDS%20alt.deltaskin",
-    "variants": [],
-    "dualScreen": true
   },
   "4ce43241f051b959": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/4ce43241f051b959.manicskin",
@@ -33935,6 +34441,18 @@
       "ipad-portrait"
     ]
   },
+  "5079da9e30eca671": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/5079da9e30eca671.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "5079feddec013c1d": {
     "url": "https://deltastyles.com/files/skins/WiiUDS_Portrait_Black.deltaskin",
     "variants": [],
@@ -34731,11 +35249,6 @@
       "iphone-portrait"
     ]
   },
-  "5217303103f99c0f": {
-    "url": "https://deltastyles.com/files/skins/468/%5B%20ICE%20-%20BLOCK%20%5D.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "52195a7b87c7feae": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/52195a7b87c7feae.manicskin",
     "variants": [],
@@ -35454,6 +35967,18 @@
       "ipad-portrait"
     ]
   },
+  "53e76046b5eda20f": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/53e76046b5eda20f.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "53e9b0ca4441e949": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/53e9b0ca4441e949.manicskin",
     "variants": [],
@@ -35931,6 +36456,18 @@
       "iphone-portrait"
     ]
   },
+  "554706330ccc14f7": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/554706330ccc14f7.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "554df235c28e3d76": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/554df235c28e3d76.manicskin",
     "variants": [],
@@ -35971,6 +36508,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/55a657b1164e8af8.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "55a8517a347bdae8": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/55a8517a347bdae8.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -37118,6 +37667,18 @@
       "iphone-portrait"
     ]
   },
+  "58455f9d6f2dcd1e": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/58455f9d6f2dcd1e.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "58557a490183b889": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/58557a490183b889.manicskin",
     "variants": [],
@@ -37290,11 +37851,6 @@
       "iphone-portrait"
     ]
   },
-  "58fdef59e8bd439c": {
-    "url": "https://deltastyles.com/files/skins/Light%20Grey%20DS.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "590374887f8a6c23": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/590374887f8a6c23.manicskin",
     "variants": [],
@@ -37432,11 +37988,6 @@
       "iphone-landscape",
       "iphone-portrait"
     ]
-  },
-  "5950b7a0ba2b7067": {
-    "url": "https://deltastyles.com/files/skins/NDS%20Solardark%20%5BTORISKINS%20supporter%5D.deltaskin",
-    "variants": [],
-    "dualScreen": true
   },
   "5958093791c4db0b": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/5958093791c4db0b.manicskin",
@@ -37847,6 +38398,18 @@
       "ipad-portrait"
     ]
   },
+  "5a1c9dff84ee4b66": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/5a1c9dff84ee4b66.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "5a1ec68163e4d896": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/5a1ec68163e4d896.manicskin",
     "variants": [],
@@ -38112,6 +38675,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/5af51ea66e7d08aa.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "5af528d3cad66263": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/5af528d3cad66263.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -40750,6 +41325,18 @@
       "iphone-portrait"
     ]
   },
+  "60b0bb9e2c464a12": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/60b0bb9e2c464a12.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "60b691f582adc395": {
     "url": "https://deltastyles.com/files/skins/738/Slider_DS_Red.deltaskin",
     "variants": [],
@@ -41158,6 +41745,18 @@
       "ipad-portrait"
     ]
   },
+  "61c0a4a0023c50a6": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/61c0a4a0023c50a6.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "61cbe16d91af0016": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/61cbe16d91af0016.manicskin",
     "variants": [],
@@ -41373,6 +41972,14 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "624c2f7de4eee7fb": {
+    "url": "https://deltastyles.com/files/skins/841/Seinfeld.deltaskin",
+    "variants": [],
+    "deviceSupport": [
+      "iphone",
+      "iphone-portrait"
     ]
   },
   "625d4743d051576d": {
@@ -42896,11 +43503,6 @@
       "iphone-portrait"
     ]
   },
-  "6498011501aaf985": {
-    "url": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro%20Manic%20EMU.zip",
-    "variants": [],
-    "dualScreen": true
-  },
   "649f4a9adc8799bd": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/649f4a9adc8799bd.manicskin",
     "variants": [],
@@ -43602,6 +44204,18 @@
       "iphone-portrait"
     ]
   },
+  "665b14c3793f5fcf": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/665b14c3793f5fcf.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "665d2feb68de31d1": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/665d2feb68de31d1.manicskin",
     "variants": [],
@@ -43645,11 +44259,6 @@
       "iphone-landscape",
       "iphone-portrait"
     ]
-  },
-  "6678674eb06c7fbc": {
-    "url": "https://deltastyles.com/files/skins/460/8BitDo%20Micro%20NDS%20Skin.deltaskin",
-    "variants": [],
-    "dualScreen": true
   },
   "667a48f9446ce9fb": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/667a48f9446ce9fb.manicskin",
@@ -43724,6 +44333,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "66c647ee74153033": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/66c647ee74153033.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "66cc226c1c02bae5": {
@@ -44253,6 +44874,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/6786376102043ce1.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "678e8e4296ed3af7": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/678e8e4296ed3af7.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -45419,7 +46052,15 @@
   "6a979f1f075b2710": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/6a979f1f075b2710.manicskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
   },
   "6a9fa50dbb283d79": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/6a9fa50dbb283d79.manicskin",
@@ -46318,6 +46959,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/6cf28c6c9a82dc79.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "6cf8a38b04eadfc2": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/6cf8a38b04eadfc2.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -47359,6 +48012,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "6fb1405ed9fdbf69": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/6fb1405ed9fdbf69.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "6fbb46e183945f1a": {
@@ -48693,6 +49358,18 @@
       "ipad-portrait"
     ]
   },
+  "72ffb2633c8e928a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/72ffb2633c8e928a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "7303a2f25d6bdbc2": {
     "url": "https://raw.githubusercontent.com/Polyphian/deltaEmu/HEAD/skins/NDS/DepthsUnibody.deltaskin",
     "variants": [],
@@ -48901,6 +49578,18 @@
       "ipad-portrait"
     ]
   },
+  "739cf436b6597e41": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/739cf436b6597e41.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "739ef705649faa91": {
     "url": "https://deltastyles.com/files/skins/Ignited-GBA.deltaskin",
     "variants": [],
@@ -49001,6 +49690,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/73efeddb21e370d4.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "73f2a3e22e6e304d": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/73f2a3e22e6e304d.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -49787,6 +50488,18 @@
       "ipad-portrait"
     ]
   },
+  "76124a422d656b36": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/76124a422d656b36.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "761ed9591c085456": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/761ed9591c085456.manicskin",
     "variants": [],
@@ -50241,6 +50954,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "7758f6ecc3508f1e": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/7758f6ecc3508f1e.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "775a4554b0281770": {
@@ -50897,6 +51622,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/79117e9565fd56b5.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "79140f7e014921da": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/79140f7e014921da.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -52839,6 +53576,18 @@
       "iphone-portrait"
     ]
   },
+  "7d9e9ee018def242": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/7d9e9ee018def242.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "7da9f365e9504fb2": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/7da9f365e9504fb2.manicskin",
     "variants": [],
@@ -53309,11 +54058,6 @@
       "iphone-portrait"
     ]
   },
-  "7ee5686b32526082": {
-    "url": "https://deltastyles.com/files/skins/a%20random%20ds%20skin.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "7ef1855bc7b7ba46": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/7ef1855bc7b7ba46.manicskin",
     "variants": [],
@@ -53473,6 +54217,18 @@
   },
   "7f70129d52e9e504": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/7f70129d52e9e504.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "7f71f99b7307d191": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/7f71f99b7307d191.manicskin",
     "variants": [],
     "deviceSupport": [
       "ipad",
@@ -53767,11 +54523,6 @@
       "iphone-portrait"
     ]
   },
-  "803d46f41866b94f": {
-    "url": "https://deltastyles.com/files/skins/857/Coleman_DS_AirPlay_TV_75-25%20Updated%20V2.zip",
-    "variants": [],
-    "dualScreen": true
-  },
   "8042915882239a3c": {
     "url": "https://deltastyles.com/files/skins/644/GBC LCD of taco by blibli_houdiban.deltaskin",
     "variants": [],
@@ -53865,6 +54616,18 @@
       "ipad-portrait"
     ]
   },
+  "806aa10c19d46508": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/806aa10c19d46508.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "806c6792439ebdb5": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/806c6792439ebdb5.manicskin",
     "variants": [],
@@ -53932,6 +54695,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/80b463a4e608da3b.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "80b46e43ca5675ba": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/80b46e43ca5675ba.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -54534,11 +55309,6 @@
       "iphone-landscape",
       "iphone-portrait"
     ]
-  },
-  "819bb367fd1eff8a": {
-    "url": "https://deltastyles.com/files/skins/804/GameWallah%20Pro%20-%20DS%20iPhone%2018%20Pro.zip",
-    "variants": [],
-    "dualScreen": true
   },
   "819e2c3c9b4957df": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/819e2c3c9b4957df.manicskin",
@@ -55403,7 +56173,15 @@
   "83345f641dc7b006": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/83345f641dc7b006.manicskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
   },
   "833e893bf0b11cc5": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/833e893bf0b11cc5.manicskin",
@@ -55460,6 +56238,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "8371193f9db14313": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/8371193f9db14313.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "83774a7a7ee2353c": {
@@ -55965,11 +56755,6 @@
       "iphone-portrait"
     ]
   },
-  "84d37f5a99b6f588": {
-    "url": "https://deltastyles.com/files/skins/806/GameWallah%20Pro%20Red%20Nostalgia%20-%20DS%20iPhone%20Duo%20Delta%20Emu%20.zip",
-    "variants": [],
-    "dualScreen": true
-  },
   "84d83612c60718b1": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/84d83612c60718b1.manicskin",
     "variants": [],
@@ -56059,11 +56844,6 @@
       "ipad-landscape",
       "ipad-portrait"
     ]
-  },
-  "856cd1a6f69fbf04": {
-    "url": "https://deltastyles.com/files/skins/548/Layton%20DS.manicskin",
-    "variants": [],
-    "dualScreen": true
   },
   "857393b6c0213b53": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/857393b6c0213b53.manicskin",
@@ -56186,6 +56966,18 @@
     "url": "https://deltastyles.com/files/skins/455/soolra_snes_blue.deltaskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "85d9cdfaf90c1ff2": {
+    "url": "https://deltastyles.com/files/skins/850/dxm-gbc.deltaskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -57961,6 +58753,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/8ae9b0e349826e72.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "8aebaf670ccc3614": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/8aebaf670ccc3614.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -60026,11 +60830,6 @@
       "iphone-portrait"
     ]
   },
-  "8e23cb31732520aa": {
-    "url": "https://deltastyles.com/files/skins/761/OverdeckDS-1.0.1.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "8e26988fb7a8cd9b": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/8e26988fb7a8cd9b.manicskin",
     "variants": [],
@@ -60110,7 +60909,15 @@
   "8e6e8e3ccf90ce69": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/8e6e8e3ccf90ce69.manicskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
   },
   "8e709335e340f594": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/8e709335e340f594.manicskin",
@@ -61357,7 +62164,15 @@
   "91570abe303c7821": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/91570abe303c7821.manicskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
   },
   "91599897858fc5b8": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/91599897858fc5b8.manicskin",
@@ -61474,11 +62289,6 @@
       "iphone-landscape",
       "iphone-portrait"
     ]
-  },
-  "919d3416445c759e": {
-    "url": "https://raw.githubusercontent.com/Polyphian/deltaEmu/HEAD/skins/NDS/N/LuxMax-noUtil.deltaskin",
-    "variants": [],
-    "dualScreen": true
   },
   "91b116c2df56ceda": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/91b116c2df56ceda.manicskin",
@@ -62757,6 +63567,18 @@
       "iphone-portrait"
     ]
   },
+  "951287f995bbebaf": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/951287f995bbebaf.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "9514d694cdcd7deb": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/9514d694cdcd7deb.manicskin",
     "variants": [],
@@ -62833,6 +63655,18 @@
     "url": "https://deltastyles.com/files/skins/455/soolra_snes_dark_gray.deltaskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "953d35a3029a5c35": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/953d35a3029a5c35.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -63049,6 +63883,18 @@
   },
   "95bf368504d7e40c": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/95bf368504d7e40c.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "95c62eb44820856a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/95c62eb44820856a.manicskin",
     "variants": [],
     "deviceSupport": [
       "ipad",
@@ -63953,6 +64799,18 @@
       "ipad-portrait"
     ]
   },
+  "97ed81195151ab01": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/97ed81195151ab01.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "97ee3a9fa4fa3326": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/97ee3a9fa4fa3326.manicskin",
     "variants": [],
@@ -64149,6 +65007,18 @@
   },
   "98b4e5adf01f4f7a": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/98b4e5adf01f4f7a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "98bdcb51677ab52e": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/98bdcb51677ab52e.manicskin",
     "variants": [],
     "deviceSupport": [
       "ipad",
@@ -64948,6 +65818,18 @@
       "ipad-portrait"
     ]
   },
+  "9a01d955c87815d6": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/9a01d955c87815d6.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "9a035d123993aa33": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/9a035d123993aa33.manicskin",
     "variants": [],
@@ -65632,6 +66514,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/9bf62404949b70d5.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "9bfc8f9594ec8d32": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/9bfc8f9594ec8d32.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -67403,6 +68297,18 @@
       "iphone-portrait"
     ]
   },
+  "a07655e81571f03a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/a07655e81571f03a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "a07876d74050170a": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-4/a07876d74050170a.manicskin",
     "variants": [],
@@ -67566,6 +68472,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "a0dd3b9809d2b8b7": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/a0dd3b9809d2b8b7.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "a0e0bc6982265e79": {
@@ -68177,6 +69095,18 @@
       "ipad-portrait"
     ]
   },
+  "a1c9c1c890342372": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/a1c9c1c890342372.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "a1cd13cf02661dfd": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/a1cd13cf02661dfd.manicskin",
     "variants": [],
@@ -68425,11 +69355,6 @@
       "ipad-landscape",
       "ipad-portrait"
     ]
-  },
-  "a2634f74831299a4": {
-    "url": "https://deltastyles.com/files/skins/768/pocketkart-ds.manicskin",
-    "variants": [],
-    "dualScreen": true
   },
   "a2765a705dedb414": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/a2765a705dedb414.manicskin",
@@ -68975,6 +69900,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/a36d1e885241cc30.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "a371470356e3b6d1": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/a371470356e3b6d1.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -70874,11 +71811,6 @@
       "iphone-portrait"
     ]
   },
-  "a8a0e424abe0e278": {
-    "url": "https://deltastyles.com/files/skins/429/Ambidex%20DS.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "a8aa4e8207b4da7b": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/a8aa4e8207b4da7b.manicskin",
     "variants": [],
@@ -71220,6 +72152,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/a9db78f592a8177c.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "a9e5acb566b9043c": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/a9e5acb566b9043c.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -73426,11 +74370,6 @@
       "iphone-portrait"
     ]
   },
-  "afff464685bef402": {
-    "url": "https://deltastyles.com/files/skins/720/delta_skin_project%204.zip",
-    "variants": [],
-    "dualScreen": true
-  },
   "b0036ff416b4c13d": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/b0036ff416b4c13d.manicskin",
     "variants": [],
@@ -74047,6 +74986,18 @@
   },
   "b13b73c0fef12ebf": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/b13b73c0fef12ebf.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "b13f0e3d7512d6fc": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/b13f0e3d7512d6fc.manicskin",
     "variants": [],
     "deviceSupport": [
       "ipad",
@@ -76137,6 +77088,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/b67a4f25bb670532.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "b67f1f05e14e8876": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/b67f1f05e14e8876.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -78285,11 +79248,6 @@
       "ipad-portrait"
     ]
   },
-  "bb0f04ab2a765018": {
-    "url": "https://deltastyles.com/files/skins/815/Retromash_iPadminiA20_H01Violet.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "bb118565e6ac6cf3": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/bb118565e6ac6cf3.manicskin",
     "variants": [],
@@ -78723,6 +79681,18 @@
       }
     ],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "bcd4eb560b342e8f": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/bcd4eb560b342e8f.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -81249,6 +82219,18 @@
       "iphone-portrait"
     ]
   },
+  "c33a7d60b4f25d1c": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/c33a7d60b4f25d1c.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "c34081bb0d545f91": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/c34081bb0d545f91.manicskin",
     "variants": [],
@@ -81442,6 +82424,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "c3b1a8185cbdb81e": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/c3b1a8185cbdb81e.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "c3ba8c30bb18d5a5": {
@@ -82512,11 +83506,6 @@
       "iphone-portrait"
     ]
   },
-  "c63636b14e790fd9": {
-    "url": "https://deltastyles.com/files/skins/535/BASICBOTTOM%202.zip",
-    "variants": [],
-    "dualScreen": true
-  },
   "c64a70d2c7e684f7": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/c64a70d2c7e684f7.manicskin",
     "variants": [],
@@ -82651,6 +83640,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/c6c5e6831082a76e.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "c6d6820e9be82969": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/c6d6820e9be82969.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -82979,7 +83980,15 @@
   "c7aaa81f89a1f9f6": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/c7aaa81f89a1f9f6.manicskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
   },
   "c7b3cae68710a243": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/c7b3cae68710a243.manicskin",
@@ -83222,6 +84231,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "c8a3b6e2cb1a2cee": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/c8a3b6e2cb1a2cee.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "c8a4bc37d62268f2": {
@@ -83872,11 +84893,6 @@
       "iphone-portrait"
     ]
   },
-  "ca74297ac1f26c32": {
-    "url": "https://deltastyles.com/files/skins/328%20AIR%20NDS.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "ca8b4fbc7117740e": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/ca8b4fbc7117740e.manicskin",
     "variants": [],
@@ -84169,6 +85185,18 @@
     "url": "https://deltastyles.com/files/skins/770/Symmetry-One-Advance-Hero-1.1.0.deltaskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "cb371b79b11ab470": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/cb371b79b11ab470.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -84833,11 +85861,6 @@
       "iphone-portrait"
     ]
   },
-  "cd9f0ab9aa18f522": {
-    "url": "https://raw.githubusercontent.com/jesseazizi/delta-skins/HEAD/DS/DS_skin_swapped.deltaskin",
-    "variants": [],
-    "dualScreen": true
-  },
   "cda49b78ef169e66": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-6/cda49b78ef169e66.manicskin",
     "variants": [],
@@ -85476,6 +86499,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "cf5f9490afb88409": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/cf5f9490afb88409.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "cf6491f4f1b5caa2": {
@@ -86152,6 +87187,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/d1c2b5ca2bfd5c4e.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "d1ca051b21f894d9": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/d1ca051b21f894d9.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -89241,6 +90288,18 @@
       "ipad-portrait"
     ]
   },
+  "d93dbe145e323a94": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/d93dbe145e323a94.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "d93f1964a90e96ce": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/d93f1964a90e96ce.manicskin",
     "variants": [],
@@ -90217,7 +91276,13 @@
   "db65c493db1beee2": {
     "url": "https://deltastyles.com/files/skins/842/PocketDS_Duo_Atomic.deltaskin",
     "variants": [],
-    "dualScreen": true
+    "dualScreen": true,
+    "deviceSupport": [
+      "ipad",
+      "ipad-portrait",
+      "iphone",
+      "iphone-portrait"
+    ]
   },
   "db699eaa521efaef": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/db699eaa521efaef.manicskin",
@@ -90495,11 +91560,6 @@
       "ipad-landscape",
       "ipad-portrait"
     ]
-  },
-  "dc20f3b2a66db2a0": {
-    "url": "https://deltastyles.com/files/skins/328%20Horizon%20White%20NDS%20iPhone.deltaskin",
-    "variants": [],
-    "dualScreen": true
   },
   "dc32d8e65a55174d": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/dc32d8e65a55174d.manicskin",
@@ -91189,6 +92249,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/de9fab00e60b3001.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "dea6163aeb4abd9e": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/dea6163aeb4abd9e.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -92241,6 +93313,18 @@
       "iphone-portrait"
     ]
   },
+  "e16027c362681326": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e16027c362681326.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "e160328b14ff4ebc": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/e160328b14ff4ebc.manicskin",
     "variants": [],
@@ -92311,6 +93395,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-2/e184e478e05bb628.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "e18a826570e3578d": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e18a826570e3578d.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -92779,6 +93875,18 @@
       "iphone-portrait"
     ]
   },
+  "e34c3f72b20f8f08": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e34c3f72b20f8f08.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "e3505ec8e77f6a4d": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/e3505ec8e77f6a4d.manicskin",
     "variants": [],
@@ -93071,6 +94179,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/e3ab5600433786ab.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "e3b318c9ab81e72a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e3b318c9ab81e72a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -93731,6 +94851,15 @@
       "ipad-portrait"
     ]
   },
+  "e4cab02c3013b969": {
+    "url": "https://deltastyles.com/files/skins/846/PSP%20Hi-Gloss%20-%20Piano%20Black%20-%20Duo%2016x9%20-%20Western%20X-O%20v2.deltaskin",
+    "variants": [],
+    "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "e4ccef0f3fbde57d": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-8/e4ccef0f3fbde57d.manicskin",
     "variants": [],
@@ -93852,6 +94981,18 @@
   },
   "e54ee14e348832e4": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/e54ee14e348832e4.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "e550e145bdd131d8": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e550e145bdd131d8.manicskin",
     "variants": [],
     "deviceSupport": [
       "ipad",
@@ -95678,6 +96819,18 @@
       "iphone-portrait"
     ]
   },
+  "e9a833e016b32242": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/e9a833e016b32242.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "e9aa689bf6d7bbce": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/e9aa689bf6d7bbce.manicskin",
     "variants": [],
@@ -96232,6 +97385,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "eb5df4d754b5fe79": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/eb5df4d754b5fe79.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "eb6ce31cb3761395": {
@@ -97216,6 +98381,18 @@
       "iphone-portrait"
     ]
   },
+  "edecde0a1a20f4b9": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/edecde0a1a20f4b9.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "edef5287d4bf1517": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-7/edef5287d4bf1517.manicskin",
     "variants": [],
@@ -98043,6 +99220,14 @@
       "iphone-portrait"
     ]
   },
+  "f01677742c638c76": {
+    "url": "https://deltastyles.com/files/skins/858/lwnga_gba_air_7x_physical_controller.deltaskin",
+    "variants": [],
+    "deviceSupport": [
+      "iphone",
+      "iphone-landscape"
+    ]
+  },
   "f01681af1ac652d0": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/f01681af1ac652d0.manicskin",
     "variants": [],
@@ -98355,6 +99540,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "f0b0c14a8deb254f": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/f0b0c14a8deb254f.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "f0b14ae98565430f": {
@@ -99120,6 +100317,18 @@
       "ipad",
       "ipad-landscape",
       "ipad-portrait"
+    ]
+  },
+  "f235eee80f00b4b4": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/f235eee80f00b4b4.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
     ]
   },
   "f23aa653019ee2a9": {
@@ -101132,6 +102341,18 @@
       "iphone-portrait"
     ]
   },
+  "f6fec4b8881b116a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/f6fec4b8881b116a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "f70a93b321e91acd": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-1/f70a93b321e91acd.manicskin",
     "variants": [],
@@ -102508,6 +103729,18 @@
       "iphone-portrait"
     ]
   },
+  "fa7245769693f4f9": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/fa7245769693f4f9.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "fa7b9b5339a8cd5b": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-5/fa7b9b5339a8cd5b.manicskin",
     "variants": [],
@@ -102731,6 +103964,18 @@
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/fb5c82a5fb005646.manicskin",
     "variants": [],
     "deviceSupport": [
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
+  "fb64d97e318fa20a": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/fb64d97e318fa20a.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
       "iphone",
       "iphone-landscape",
       "iphone-portrait"
@@ -102971,6 +104216,18 @@
       "ipad-portrait"
     ]
   },
+  "fc357bc580ce3c66": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/fc357bc580ce3c66.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
+      "iphone-portrait"
+    ]
+  },
   "fc427c81b9f4b0c8": {
     "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-3/fc427c81b9f4b0c8.manicskin",
     "variants": [],
@@ -103152,6 +104409,18 @@
     "variants": [],
     "deviceSupport": [
       "iphone",
+      "iphone-portrait"
+    ]
+  },
+  "fca56daec40a1bd9": {
+    "url": "https://github.com/Provenance-Emu/skins/releases/download/mirror-themameking-9/fca56daec40a1bd9.manicskin",
+    "variants": [],
+    "deviceSupport": [
+      "ipad",
+      "ipad-landscape",
+      "ipad-portrait",
+      "iphone",
+      "iphone-landscape",
       "iphone-portrait"
     ]
   },
